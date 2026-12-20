@@ -14,7 +14,7 @@
 		"features": [
 			{
 				"name": "Agile",
-				"text": "Vos déplacements sont silencieux, et vous pouvez dépenser un Espoir pour vous déplacer jusqu'à portée longue sans jet."
+				"text": "Vos déplacements sont silencieux, et vous pouvez dépenser un Espoir pour vous déplacer jusqu'à Longue portée sans jet."
 			},
 			{
 				"name": "Fragile",
@@ -106,7 +106,7 @@
 		"features": [
 			{
 				"name": "Coup handicapant",
-				"text": "Lorsque vous réussissez une attaque contre une cible à portée de mêlée, vous pouvez cocher un Stress pour la rendre temporairement Vulnérable."
+				"text": "Lorsque vous réussissez une attaque contre une cible en Mêlée, vous pouvez cocher un Stress pour la rendre temporairement Vulnérable."
 			},
 			{
 				"name": "Chasse en meute",
@@ -129,11 +129,11 @@
 		"features": [
 			{
 				"name": "Morsure venimeuse",
-				"text": "Lorsque vous réussissez une attaque contre une cible à portée de mêlée, elle devient temporairement Empoisonnée. Une créature Empoisonnée subit 1d10 dégâts physiques directs chaque fois qu'elle agit."
+				"text": "Lorsque vous réussissez une attaque contre une cible en Mêlée, elle devient temporairement Empoisonnée. Une créature Empoisonnée subit 1d10 dégâts physiques directs chaque fois qu'elle agit."
 			},
 			{
 				"name": "Tisseur de toile",
-				"text": "Vous pouvez créer une toile solide, utile tant pour l'aventure que pour le combat. La toile est assez résistante pour supporter une créature. Vous pouvez temporairement Entraver une cible à portée courte en réussissant un jet de Finesse contre elle."
+				"text": "Vous pouvez créer une toile solide, utile tant pour l'aventure que pour le combat. La toile est assez résistante pour supporter une créature. Vous pouvez temporairement Bloquer une cible à Courte portée en réussissant un jet de Finesse contre elle."
 			}
 		]
 	},
@@ -156,7 +156,7 @@
 			},
 			{
 				"name": "Boulet de canon",
-				"text": "Cochez un Stress pour permettre à un allié de vous lancer ou de vous projeter sur un adversaire. Pour cela, l'allié fait un jet d'attaque avec l'Agilité ou la Force (à son choix) contre une cible à portée courte. En cas de réussite, l'adversaire subit d12+2 dégâts physiques en utilisant la Compétence du lanceur. Vous pouvez dépenser un Espoir pour cibler un adversaire supplémentaire à portée très courte du premier. La deuxième cible subit la moitié des dégâts infligés à la première."
+				"text": "Cochez un Stress pour permettre à un allié de vous lancer ou de vous projeter sur un adversaire. Pour cela, l'allié fait un jet d'attaque avec l'Agilité ou la Force (à son choix) contre une cible à Courte portée. Sur un succès, l'adversaire subit d12+2 dégâts physiques en utilisant la Compétence du lanceur. Vous pouvez dépenser un Espoir pour cibler un adversaire supplémentaire à Très Courte portée du premier. La deuxième cible subit la moitié des dégâts infligés à la première."
 			}
 		]
 	},
@@ -179,7 +179,7 @@
 			},
 			{
 				"name": "Piétinement",
-				"text": "Cochez un Stress pour vous déplacer en ligne droite jusqu'à portée courte et attaquer toutes les cibles à portée de mêlée de cette ligne. Les cibles contre lesquelles vous réussissez subissent d8+1 dégâts physiques en utilisant votre Compétence et deviennent temporairement Vulnérables."
+				"text": "Cochez un Stress pour vous déplacer en ligne droite jusqu'à Courte portée et attaquer toutes les cibles en Mêlée de cette ligne. Les cibles contre lesquelles vous réussissez subissent d8+1 dégâts physiques en utilisant votre Compétence et deviennent temporairement Vulnérables."
 			}
 		]
 	},
@@ -198,11 +198,11 @@
 		"features": [
 			{
 				"name": "Véloce",
-				"text": "Dépensez un Espoir pour vous déplacer jusqu'à portée longue sans jet."
+				"text": "Dépensez un Espoir pour vous déplacer jusqu'à Longue portée sans jet."
 			},
 			{
 				"name": "Plaquage",
-				"text": "Cochez un Stress pour vous déplacer à portée de mêlée d'une cible et faire un jet d'attaque contre elle. En cas de réussite, vous gagnez un bonus de +2 à votre Compétence pour cette attaque et la cible doit cocher un Stress."
+				"text": "Cochez un Stress pour vous déplacer en Mêlée d'une cible et faire un jet d'attaque contre elle. Sur un succès, vous gagnez un bonus de +2 à votre Compétence pour cette attaque et la cible doit cocher un Stress."
 			}
 		]
 	},
@@ -244,11 +244,11 @@
 		"features": [
 			{
 				"name": "Frappe venimeuse",
-				"text": "Attaquez autant de cibles que vous le souhaitez à portée très courte. En cas de réussite, une cible est temporairement Empoisonnée. Une créature Empoisonnée subit 1d10 dégâts physiques directs chaque fois qu'elle agit."
+				"text": "Attaquez autant de cibles que vous le souhaitez à Très Courte portée. Sur un succès, une cible est temporairement Empoisonnée. Une créature Empoisonnée subit 1d10 dégâts physiques directs chaque fois qu'elle agit."
 			},
 			{
 				"name": "Sifflement d'avertissement",
-				"text": "Cochez un Stress pour forcer autant de cibles que vous le souhaitez à portée de mêlée à reculer à portée très courte."
+				"text": "Cochez un Stress pour forcer autant de cibles que vous le souhaitez en Mêlée à reculer à Très Courte portée."
 			}
 		]
 	},
@@ -393,7 +393,7 @@
 			},
 			{
 				"name": "Coup de mâchoire",
-				"text": "Lorsque vous réussissez une attaque contre une cible à portée de mêlée, vous pouvez dépenser un Espoir pour serrer cet adversaire entre vos mâchoires, le rendant temporairement Entravé et Vulnérable."
+				"text": "Lorsque vous réussissez une attaque contre une cible en Mêlée, vous pouvez dépenser un Espoir pour serrer cet adversaire entre vos mâchoires, le rendant temporairement Bloqué et Vulnérable."
 			}
 		]
 	},
@@ -413,7 +413,7 @@
 		"features": [
 			{
 				"name": "Maître de l'océan",
-				"text": "Vous pouvez respirer et vous déplacer naturellement sous l'eau. Lorsque vous réussissez une attaque contre une cible à portée de mêlée, vous pouvez l'Entraver temporairement."
+				"text": "Vous pouvez respirer et vous déplacer naturellement sous l'eau. Lorsque vous réussissez une attaque contre une cible en Mêlée, vous pouvez l'Bloquer temporairement."
 			},
 			{
 				"name": "Inflexible",
@@ -441,7 +441,7 @@
 			},
 			{
 				"name": "Démolition",
-				"text": "Dépensez un Espoir pour vous déplacer en ligne droite jusqu'à portée longue et attaquer toutes les cibles à portée de mêlée de cette ligne. Les cibles contre lesquelles vous réussissez subissent d8+10 dégâts physiques en utilisant votre Compétence et deviennent temporairement Vulnérables."
+				"text": "Dépensez un Espoir pour vous déplacer en ligne droite jusqu'à Longue portée et attaquer toutes les cibles en Mêlée de cette ligne. Les cibles contre lesquelles vous réussissez subissent d8+10 dégâts physiques en utilisant votre Compétence et deviennent temporairement Vulnérables."
 			},
 			{
 				"name": "Intrépide",
@@ -469,7 +469,7 @@
 			},
 			{
 				"name": "Rapace mortel",
-				"text": "Vous pouvez voler à volonté et vous déplacer jusqu'à portée longue dans le cadre de votre action. Lorsque vous vous déplacez en ligne droite depuis au moins la portée courte jusqu'à la portée de mêlée d'une cible et que vous l'attaquez dans la même action, vous pouvez relancer tous les dés de dégâts dont le résultat est inférieur à votre Compétence."
+				"text": "Vous pouvez voler à volonté et vous déplacer jusqu'à Longue portée dans le cadre de votre action. Lorsque vous vous déplacez en ligne droite depuis au moins la Courte portée jusqu'à la portée de mêlée d'une cible et que vous l'attaquez dans la même action, vous pouvez relancer tous les dés de dégâts dont le résultat est inférieur à votre Compétence."
 			}
 		]
 	},
@@ -519,11 +519,11 @@
 		"features": [
 			{
 				"name": "Coups dévastateurs",
-				"text": "Lorsque vous infligez des dégâts graves à une cible à portée de mêlée, vous pouvez cocher un Stress pour la forcer à cocher un Point de vie supplémentaire."
+				"text": "Lorsque vous infligez des dégâts graves à une cible en Mêlée, vous pouvez cocher un Stress pour la forcer à cocher un Point de vie supplémentaire."
 			},
 			{
 				"name": "Foulée massive",
-				"text": "Vous pouvez vous déplacer jusqu'à portée longue sans jet. Vous ignorez le terrain difficile (à la discrétion du MJ) en raison de votre taille."
+				"text": "Vous pouvez vous déplacer jusqu'à Longue portée sans jet. Vous ignorez le terrain difficile (à la discrétion du MJ) en raison de votre taille."
 			}
 		]
 	}

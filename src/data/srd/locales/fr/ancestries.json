@@ -18,7 +18,7 @@
 		],
 		"features": [
 			"Écailles : vos écailles forment une protection naturelle. Lorsque vous subiriez des dégâts graves, vous pouvez cocher un Stress pour cocher 1 Point de vie de moins.",
-			"Souffle élémentaire : choisissez un élément pour votre souffle (comme l'électricité, le feu ou la glace). Vous pouvez l'utiliser contre une cible ou un groupe de cibles à portée très courte, en le traitant comme une arme d'Instinct qui inflige des dégâts magiques d8 en utilisant votre Compétence."
+			"Souffle élémentaire : choisissez un élément pour votre souffle (comme l'électricité, le feu ou la glace). Vous pouvez l'utiliser contre une cible ou un groupe de cibles à Très Courte portée, en le traitant comme une arme d'Instinct qui inflige des dégâts magiques d8 en utilisant votre Compétence."
 		]
 	},
 	{
@@ -29,7 +29,7 @@
 		],
 		"features": [
 			"Peau épaisse : lorsque vous subissez des dégâts mineurs, vous pouvez cocher 2 Stress au lieu de cocher un Point de vie.",
-			"Endurance accrue : dépensez 3 Espoir pour diviser par deux les dégâts physiques subis."
+			"Endurance accrue : dépensez 3 Espoirs pour diviser par deux les dégâts physiques subis."
 		]
 	},
 	{
@@ -50,7 +50,7 @@
 			"Les Fées sont des créatures humanoïdes ailées aux traits d'insecte. Ces caractéristiques couvrent un large spectre, de l'humanoïde à l'insectoïde : certaines possèdent des bras supplémentaires, des yeux composés, des organes luminescents, un exosquelette de chitine ou des dards. En raison de leurs liens étroits avec le monde naturel, elles ont aussi fréquemment des attributs qui leur permettent de se fondre parmi diverses plantes. La taille moyenne d'une Fée va d'environ 2 à 5 pieds, mais certaines atteignent jusqu'à 7 pieds. Toutes les Fées possèdent des ailes membraneuses et passent chacune par un processus de métamorphose. Le processus et les changements diffèrent d'une Fée à l'autre, mais durant cette transformation, chaque individu manifeste l'apparence unique qu'il gardera tout au long du reste de sa vie, d'environ 50 ans."
 		],
 		"features": [
-			"Faiseur de chance : une fois par session, après qu'un allié consentant à portée courte ou vous-même avez fait un jet d'action, vous pouvez dépenser 3 Espoir pour relancer les dés de dualité.",
+			"Faiseur de chance : une fois par session, après qu'un allié consentant à Courte portée ou vous-même avez fait un jet d'action, vous pouvez dépenser 3 Espoirs pour relancer les dés de dualité.",
 			"Ailes : vous pouvez voler. En vol, vous pouvez cocher un Stress après qu'un adversaire vous a attaqué pour gagner un bonus de +2 à votre Esquive contre cette attaque."
 		]
 	},
@@ -61,8 +61,8 @@
 			"Les Faunes ressemblent à des chèvres humanoïdes aux cornes recourbées, aux pupilles carrées et aux sabots fendus. Bien que leur apparence puisse varier, la plupart ont un torse humanoïde et un bas du corps caprin couvert d'une fourrure dense. Le visage d'un Faune peut être plus caprin ou plus humain, et les formes d'oreilles et de cornes sont très variées. Les cornes des Faunes vont de courtes, à peine courbées, à beaucoup plus grandes, avec une nette spirale. Le Faune moyen mesure de 4 pieds à 6 pieds et demi, mais sa taille peut changer radicalement d'un instant à l'autre selon sa posture. La plupart des Faunes ont des membres proportionnellement longs, quelle que soit leur taille ou leur forme, et sont réputés pour leur capacité à porter de puissants coups de leurs sabots fendus. Les Faunes vivent environ 225 ans, et en vieillissant, leur apparence peut devenir de plus en plus caprine."
 		],
 		"features": [
-			"Bond caprin : vous pouvez bondir n'importe où à portée courte comme si vous vous déplaciez normalement, ce qui vous permet de franchir des obstacles, de sauter par-dessus des gouffres ou d'escalader des barrières avec aisance.",
-			"Ruade : lorsque vous réussissez une attaque contre une cible à portée de mêlée, vous pouvez cocher un Stress pour vous propulser d'un coup de sabot contre elle, infligeant 2d6 dégâts supplémentaires et repoussant soit vous-même, soit la cible à portée très courte."
+			"Bond caprin : vous pouvez bondir n'importe où à Courte portée comme si vous vous déplaciez normalement, ce qui vous permet de franchir des obstacles, de sauter par-dessus des gouffres ou d'escalader des barrières avec aisance.",
+			"Ruade : lorsque vous réussissez une attaque contre une cible en Mêlée, vous pouvez cocher un Stress pour vous propulser d'un coup de sabot contre elle, infligeant 2d6 dégâts supplémentaires et repoussant soit vous-même, soit la cible à Très Courte portée."
 		]
 	},
 	{
@@ -72,7 +72,7 @@
 			"Les Firbolgs sont des humanoïdes bovins que l'on reconnaît généralement à leur large nez et à leurs longues oreilles tombantes. Certains ont un visage mêlant humanoïde et bison, bœuf, vache ou autre bovidé. D'autres, souvent appelés minotaures, ont une tête qui ressemble entièrement à celle d'un bovin. Ce sont des créatures grandes et musclées, de 5 à 7 pieds environ, dotées d'une force remarquable quel que soit leur âge. Certains Firbolgs utilisent cette force pour charger leurs adversaires, une action particulièrement efficace pour ceux qui portent l'une des nombreuses variétés de cornes que l'on trouve couramment dans cette ascendance. Bien que leurs caractéristiques uniques puissent varier, tous les Firbolgs sont couverts de fourrure, aux couleurs soit sourdes et terreuses, soit variées et pastel, comme des roses et des bleus tendres. En moyenne, les Firbolgs vivent environ 150 ans."
 		],
 		"features": [
-			"Charge : lorsque vous réussissez un jet d'Agilité pour passer de la portée longue ou très longue à la portée de mêlée d'une ou de plusieurs cibles, vous pouvez cocher un Stress pour infliger 1d12 dégâts physiques à toutes les cibles à portée de mêlée.",
+			"Charge : lorsque vous réussissez un jet d'Agilité pour passer de la Longue portée ou très longue à la portée de mêlée d'une ou de plusieurs cibles, vous pouvez cocher un Stress pour infliger 1d12 dégâts physiques à toutes les cibles en Mêlée.",
 			"Imperturbable : lorsque vous cocheriez un Stress, lancez un d6. Sur un résultat de 6, ne le cochez pas."
 		]
 	},
@@ -83,7 +83,7 @@
 			"Les Fungrils ressemblent à des champignons humanoïdes. Leur apparence peut être plus humanoïde ou plus fongique, et ils existent dans un assortiment de couleurs, des tons terreux aux rouges, jaunes, violets et bleus vifs. Les Fungrils présentent une incroyable variété de corps, de visages et de membres, car il n'existe pas de forme commune parmi eux. Même leur taille varie, d'un minuscule 2 pieds à un stupéfiant 7 pieds. Si la durée de vie courante d'un Fungril est d'environ 300 ans, certains auraient vécu bien plus longtemps. Ils peuvent communiquer de façon non verbale, et beaucoup de membres de cette ascendance utilisent un réseau mycélien pour échanger des informations par voie chimique avec d'autres Fungrils sur de longues distances."
 		],
 		"features": [
-			"Réseau fungril : faites un jet d'Instinct (12) pour utiliser votre réseau mycélien et parler avec d'autres membres de votre ascendance. En cas de réussite, vous pouvez communiquer à n'importe quelle distance.",
+			"Réseau fungril : faites un jet d'Instinct (12) pour utiliser votre réseau mycélien et parler avec d'autres membres de votre ascendance. Sur un succès, vous pouvez communiquer à n'importe quelle distance.",
 			"Lien avec la mort : en touchant un cadavre mort récemment, vous pouvez cocher un Stress pour en extraire un souvenir lié à une émotion ou à une sensation précise de votre choix."
 		]
 	},
@@ -106,7 +106,7 @@
 		],
 		"features": [
 			"Endurance : gagnez un emplacement de Point de vie supplémentaire à la création du personnage.",
-			"Allonge : traitez toute arme, capacité, sort ou autre aptitude de portée de mêlée comme si elle avait une portée très courte."
+			"Allonge : traitez toute arme, capacité, sort ou autre aptitude de portée de mêlée comme si elle avait une Très Courte portée."
 		]
 	},
 	{
@@ -117,7 +117,7 @@
 		],
 		"features": [
 			"Pied sûr : vous ignorez le désavantage aux jets d'Agilité.",
-			"Sens du danger : une fois par repos, cochez un Stress pour forcer un adversaire à relancer une attaque contre vous ou contre un allié à portée très courte."
+			"Sens du danger : une fois par repos, cochez un Stress pour forcer un adversaire à relancer une attaque contre vous ou contre un allié à Très Courte portée."
 		]
 	},
 	{
@@ -160,8 +160,8 @@
 			"Les Kataris sont des humanoïdes félins aux griffes rétractiles, aux pupilles en fente verticale et aux hautes oreilles triangulaires. Ils peuvent aussi avoir de petites canines pointues, une fourrure douce et de longues vibrisses qui aident leur perception et leur orientation. Leurs oreilles peuvent pivoter de presque 180 degrés pour détecter les sons, ce qui accroît encore l'acuité de leurs sens. Les Kataris peuvent paraître plus ou moins félins ou humanoïdes, avec des attributs de chat sous la forme de poils, de vibrisses et d'un museau. Environ la moitié de la population katari a une queue. Leur peau et leur fourrure existent dans une large gamme de teintes et de motifs, notamment des couleurs unies, des tons d'écaille, des rayures de tigré et toute une variété de taches, de plaques, de marbrures ou de bandes. Leur taille va d'environ 3 pieds à 6 pieds et demi, et ils vivent environ 150 ans."
 		],
 		"features": [
-			"Instincts félins : lorsque vous faites un jet d'Agilité, vous pouvez dépenser 2 Espoir pour relancer votre dé d'Espoir.",
-			"Griffes rétractiles : faites un jet d'Agilité pour griffer une cible à portée de mêlée. En cas de réussite, elle devient temporairement Vulnérable."
+			"Instincts félins : lorsque vous faites un jet d'Agilité, vous pouvez dépenser 2 Espoirs pour relancer votre dé d'Espoir.",
+			"Griffes rétractiles : faites un jet d'Agilité pour griffer une cible en Mêlée. Sur un succès, elle devient temporairement Vulnérable."
 		]
 	},
 	{
@@ -172,7 +172,7 @@
 		],
 		"features": [
 			"Robuste : lorsqu'il vous reste 1 Point de vie, les attaques contre vous ont le désavantage.",
-			"Défenses : lorsque vous réussissez une attaque contre une cible à portée de mêlée, vous pouvez dépenser un Espoir pour l'encorner de vos défenses, infligeant 1d6 dégâts supplémentaires."
+			"Défenses : lorsque vous réussissez une attaque contre une cible en Mêlée, vous pouvez dépenser un Espoir pour l'encorner de vos défenses, infligeant 1d6 dégâts supplémentaires."
 		]
 	},
 	{
@@ -183,7 +183,7 @@
 		],
 		"features": [
 			"Amphibie : vous pouvez respirer et vous déplacer naturellement sous l'eau.",
-			"Longue langue : vous pouvez utiliser votre longue langue pour saisir des choses à portée courte. Cochez un Stress pour utiliser votre langue comme une arme de Finesse à portée courte qui inflige des dégâts physiques d12 en utilisant votre Compétence."
+			"Longue langue : vous pouvez utiliser votre longue langue pour saisir des choses à Courte portée. Cochez un Stress pour utiliser votre langue comme une arme de Finesse à Courte portée qui inflige des dégâts physiques d12 en utilisant votre Compétence."
 		]
 	},
 	{

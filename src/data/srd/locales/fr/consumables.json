@@ -46,7 +46,7 @@
 		"rarity": "Courant",
 		"name": "Potion de soin mineure",
 		"category": "Soin",
-		"text": "Effacez 1d4 PV."
+		"text": "Effacez 1d4 PB."
 	},
 	{
 		"id": "CN008",
@@ -67,7 +67,7 @@
 		"rarity": "Courant",
 		"name": "Feuilles de varik",
 		"category": "Utilitaire",
-		"text": "Vous pouvez manger ces feuilles jumelées pour gagner immédiatement 2 Espoir."
+		"text": "Vous pouvez manger ces feuilles jumelées pour gagner immédiatement 2 Espoirs."
 	},
 	{
 		"id": "CN011",
@@ -81,7 +81,7 @@
 		"rarity": "Courant",
 		"name": "Éclat arcanique instable",
 		"category": "Combat",
-		"text": "Vous pouvez faire un jet de Finesse pour lancer cet éclat sur un groupe d'adversaires à portée longue. Les cibles contre lesquelles vous réussissez subissent 1d20 dégâts magiques."
+		"text": "Vous pouvez faire un jet de Finesse pour lancer cet éclat sur un groupe d'adversaires à Longue portée. Les cibles contre lesquelles vous réussissez subissent 1d20 dégâts magiques."
 	},
 	{
 		"id": "CN013",
@@ -102,7 +102,7 @@
 		"rarity": "Peu courant",
 		"name": "Argile changeante",
 		"category": "Utilitaire",
-		"text": "Vous pouvez dépenser 1 Espoir pour utiliser cette argile et modifier votre visage au point de vous rendre méconnaissable jusqu'à votre prochain repos."
+		"text": "Vous pouvez dépenser un Espoir pour utiliser cette argile et modifier votre visage au point de vous rendre méconnaissable jusqu'à votre prochain repos."
 	},
 	{
 		"id": "CN016",
@@ -116,28 +116,28 @@
 		"rarity": "Peu courant",
 		"name": "Racine sauteuse",
 		"category": "Utilitaire",
-		"text": "Mangez cette racine pour bondir une fois jusqu'à portée longue sans avoir besoin de lancer les dés."
+		"text": "Mangez cette racine pour bondir une fois jusqu'à Longue portée sans avoir besoin de lancer les dés."
 	},
 	{
 		"id": "CN018",
 		"rarity": "Peu courant",
 		"name": "Poudre d'éclair",
 		"category": "Soin",
-		"text": "Cochez 1 Stress et effacez 1 PV."
+		"text": "Cochez un Stress et effacez un PB."
 	},
 	{
 		"id": "CN019",
 		"rarity": "Peu courant",
 		"name": "Potion de soin",
 		"category": "Soin",
-		"text": "Effacez 1d4+1 PV."
+		"text": "Effacez 1d4+un PB."
 	},
 	{
 		"id": "CN020",
 		"rarity": "Peu courant",
 		"name": "Potion d'endurance",
 		"category": "Soin",
-		"text": "Effacez 1d4+1 Stress."
+		"text": "Effacez 1d4+un Stress."
 	},
 	{
 		"id": "CN021",
@@ -165,7 +165,7 @@
 		"rarity": "Peu courant",
 		"name": "Éclat arcanique supérieur",
 		"category": "Combat",
-		"text": "Vous pouvez faire un jet de Finesse pour lancer cet éclat sur un groupe d'adversaires à portée longue. Les cibles contre lesquelles vous réussissez subissent 2d20 dégâts magiques."
+		"text": "Vous pouvez faire un jet de Finesse pour lancer cet éclat sur un groupe d'adversaires à Longue portée. Les cibles contre lesquelles vous réussissez subissent 2d20 dégâts magiques."
 	},
 	{
 		"id": "CN025",
@@ -214,7 +214,7 @@
 		"rarity": "Rare",
 		"name": "Sang de Yorgi",
 		"category": "Utilitaire",
-		"text": "Vous pouvez boire ce sang pour disparaître de l'endroit où vous vous trouvez et réapparaître immédiatement en un point que vous voyez à portée très longue."
+		"text": "Vous pouvez boire ce sang pour disparaître de l'endroit où vous vous trouvez et réapparaître immédiatement en un point que vous voyez à Très Longue portée."
 	},
 	{
 		"id": "CN032",
@@ -256,14 +256,14 @@
 		"rarity": "Rare",
 		"name": "Fusée de l'Espoir tenace",
 		"category": "Utilitaire",
-		"text": "Quand vous utilisez cette fusée, les alliés à portée courte lancent un d6 quand ils dépensent 1 Espoir. Sur un résultat de 6, ils obtiennent l'effet de cet Espoir sans le dépenser. La fusée dure jusqu'à la fin de la scène."
+		"text": "Quand vous utilisez cette fusée, les alliés à Courte portée lancent un d6 quand ils dépensent un Espoir. Sur un résultat de 6, ils obtiennent l'effet de cet Espoir sans le dépenser. La fusée dure jusqu'à la fin de la scène."
 	},
 	{
 		"id": "CN038",
 		"rarity": "Rare",
 		"name": "Éclat arcanique majeur",
 		"category": "Combat",
-		"text": "Vous pouvez faire un jet de Finesse pour lancer cet éclat sur un groupe d'adversaires à portée longue. Les cibles contre lesquelles vous réussissez subissent 4d20 dégâts magiques."
+		"text": "Vous pouvez faire un jet de Finesse pour lancer cet éclat sur un groupe d'adversaires à Longue portée. Les cibles contre lesquelles vous réussissez subissent 4d20 dégâts magiques."
 	},
 	{
 		"id": "CN039",
@@ -277,14 +277,14 @@
 		"rarity": "Rare",
 		"name": "Cercle du vide",
 		"category": "Utilitaire",
-		"text": "Cochez 1 Stress pour créer un vide qui s'étend jusqu'à portée longue. Aucune magie ne peut être lancée dans le vide, et les créatures qui s'y trouvent sont immunisées contre les dégâts magiques."
+		"text": "Cochez un Stress pour créer un vide qui s'étend jusqu'à Longue portée. Aucune magie ne peut être lancée dans le vide, et les créatures qui s'y trouvent sont immunisées contre les dégâts magiques."
 	},
 	{
 		"id": "CN041",
 		"rarity": "Rare",
 		"name": "Sève de l'arbre solaire",
 		"category": "Soin",
-		"text": "Consommez cette sève pour lancer un d6. Sur un résultat de 5-6, effacez 2 PV. Sur un résultat de 2-4, effacez 3 Stress. Sur un résultat de 1, vous voyez à travers le voile de la mort et revenez changé, gagnant une cicatrice."
+		"text": "Consommez cette sève pour lancer un d6. Sur un résultat de 5-6, effacez 2 PB. Sur un résultat de 2-4, effacez 3 Stress. Sur un résultat de 1, vous voyez à travers le voile de la mort et revenez changé, gagnant une cicatrice."
 	},
 	{
 		"id": "CN042",
@@ -298,7 +298,7 @@
 		"rarity": "Rare",
 		"name": "Potion de soin majeure",
 		"category": "Soin",
-		"text": "Effacez 1d4+2 PV."
+		"text": "Effacez 1d4+2 PB."
 	},
 	{
 		"id": "CN044",
@@ -326,21 +326,21 @@
 		"rarity": "Rare",
 		"name": "Jarre des voix perdues",
 		"category": "Combat",
-		"text": "Vous pouvez ouvrir cette jarre pour libérer un écho assourdissant de voix pendant un nombre de minutes égal à votre Instinct. Les créatures à portée longue qui ne sont pas préparées au bruit subissent 6d8 dégâts magiques."
+		"text": "Vous pouvez ouvrir cette jarre pour libérer un écho assourdissant de voix pendant un nombre de minutes égal à votre Instinct. Les créatures à Longue portée qui ne sont pas préparées au bruit subissent 6d8 dégâts magiques."
 	},
 	{
 		"id": "CN048",
 		"rarity": "Rare",
 		"name": "Thé de fleur-dragon",
 		"category": "Combat",
-		"text": "Vous pouvez boire ce thé pour libérer un souffle de feu. Faites un jet d'Instinct contre tous les adversaires devant vous à portée courte. Les cibles contre lesquelles vous réussissez subissent 2d20 dégâts physiques en utilisant votre Compétence."
+		"text": "Vous pouvez boire ce thé pour libérer un souffle de feu. Faites un jet d'Instinct contre tous les adversaires devant vous à Courte portée. Les cibles contre lesquelles vous réussissez subissent 2d20 dégâts physiques en utilisant votre Compétence."
 	},
 	{
 		"id": "CN049",
 		"rarity": "Légendaire",
 		"name": "Graine de pont",
 		"category": "Utilitaire",
-		"text": "D'épaisses lianes poussent depuis votre position jusqu'à un point de votre choix à portée longue, vous permettant de les escalader ou de les traverser. Les lianes se dissipent à votre prochain repos."
+		"text": "D'épaisses lianes poussent depuis votre position jusqu'à un point de votre choix à Longue portée, vous permettant de les escalader ou de les traverser. Les lianes se dissipent à votre prochain repos."
 	},
 	{
 		"id": "CN050",
@@ -354,7 +354,7 @@
 		"rarity": "Légendaire",
 		"name": "Festin de Xuria",
 		"category": "Soin",
-		"text": "Vous pouvez manger ce repas pour effacer tous vos PV et tout votre Stress et gagner 1d4 Espoir."
+		"text": "Vous pouvez manger ce repas pour effacer tous vos PB et tout votre Stress et gagner 1d4 Espoirs."
 	},
 	{
 		"id": "CN052",
@@ -389,14 +389,14 @@
 		"rarity": "Légendaire",
 		"name": "Mousse douce",
 		"category": "Soin",
-		"text": "Vous pouvez consommer cette mousse pendant un repos pour effacer 1d10 PV ou 1d10 Stress."
+		"text": "Vous pouvez consommer cette mousse pendant un repos pour effacer 1d10 PB ou 1d10 Stress."
 	},
 	{
 		"id": "CN057",
 		"rarity": "Légendaire",
 		"name": "Orbe aveuglant",
 		"category": "Combat",
-		"text": "Vous pouvez activer cet orbe pour créer un éclat de lumière vive. Toutes les cibles à portée courte deviennent Vulnérables jusqu'à ce qu'elles cochent des PV."
+		"text": "Vous pouvez activer cet orbe pour créer un éclat de lumière vive. Toutes les cibles à Courte portée deviennent Vulnérables jusqu'à ce qu'elles cochent des PB."
 	},
 	{
 		"id": "CN058",
@@ -410,13 +410,13 @@
 		"rarity": "Légendaire",
 		"name": "Miroir de Marigold",
 		"category": "Utilitaire",
-		"text": "Quand vous subissez des dégâts, vous pouvez dépenser 1 Espoir pour annuler ces dégâts, après quoi le miroir se brise."
+		"text": "Quand vous subissez des dégâts, vous pouvez dépenser un Espoir pour annuler ces dégâts, après quoi le miroir se brise."
 	},
 	{
 		"id": "CN060",
 		"rarity": "Légendaire",
 		"name": "Goutte d'étoile",
 		"category": "Combat",
-		"text": "Vous pouvez utiliser cette goutte d'étoile pour invoquer une pluie de comètes qui inflige 8d20 dégâts physiques à toutes les cibles à portée très longue."
+		"text": "Vous pouvez utiliser cette goutte d'étoile pour invoquer une pluie de comètes qui inflige 8d20 dégâts physiques à toutes les cibles à Très Longue portée."
 	}
 ]

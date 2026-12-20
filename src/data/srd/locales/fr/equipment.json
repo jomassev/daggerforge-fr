@@ -343,22 +343,22 @@
 		{
 			"id": "WP069",
 			"name": "Rapière",
-			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher 1 Stress pour cibler une autre créature à portée"
+			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée"
 		},
 		{
 			"id": "WP070",
 			"name": "Rapière (améliorée)",
-			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher 1 Stress pour cibler une autre créature à portée"
+			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée"
 		},
 		{
 			"id": "WP071",
 			"name": "Rapière (avancée)",
-			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher 1 Stress pour cibler une autre créature à portée"
+			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée"
 		},
 		{
 			"id": "WP072",
 			"name": "Rapière (légendaire)",
-			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher 1 Stress pour cibler une autre créature à portée"
+			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée"
 		},
 		{
 			"id": "WP073",
@@ -503,22 +503,22 @@
 		{
 			"id": "WP101",
 			"name": "Grappin",
-			"feature": "À crochet : en cas d'attaque réussie, vous pouvez attirer la cible à portée de mêlée"
+			"feature": "À crochet : en cas d'attaque réussie, vous pouvez attirer la cible en Mêlée"
 		},
 		{
 			"id": "WP102",
 			"name": "Grappin (amélioré)",
-			"feature": "À crochet : en cas d'attaque réussie, vous pouvez attirer la cible à portée de mêlée"
+			"feature": "À crochet : en cas d'attaque réussie, vous pouvez attirer la cible en Mêlée"
 		},
 		{
 			"id": "WP103",
 			"name": "Grappin (avancé)",
-			"feature": "À crochet : en cas d'attaque réussie, vous pouvez attirer la cible à portée de mêlée"
+			"feature": "À crochet : en cas d'attaque réussie, vous pouvez attirer la cible en Mêlée"
 		},
 		{
 			"id": "WP104",
 			"name": "Grappin (légendaire)",
-			"feature": "À crochet : en cas d'attaque réussie, vous pouvez attirer la cible à portée de mêlée"
+			"feature": "À crochet : en cas d'attaque réussie, vous pouvez attirer la cible en Mêlée"
 		},
 		{
 			"id": "WP105",
@@ -563,7 +563,7 @@
 		{
 			"id": "WP113",
 			"name": "Épée courte",
-			"feature": "Jumelé : +2 aux dégâts de l'arme principale contre les cibles à portée de mêlée"
+			"feature": "Jumelé : +2 aux dégâts de l'arme principale contre les cibles en Mêlée"
 		},
 		{
 			"id": "WP114",
@@ -623,22 +623,22 @@
 		{
 			"id": "WP125",
 			"name": "Fouet",
-			"feature": "Sursaut : cochez 1 Stress pour faire claquer le fouet et repousser tous les adversaires à portée de mêlée jusqu'à portée courte"
+			"feature": "Sursaut : cochez un Stress pour faire claquer le fouet et repousser tous les adversaires en Mêlée jusqu'à Courte portée"
 		},
 		{
 			"id": "WP126",
 			"name": "Fouet (amélioré)",
-			"feature": "Sursaut : cochez 1 Stress pour faire claquer le fouet et repousser tous les adversaires à portée de mêlée jusqu'à portée courte"
+			"feature": "Sursaut : cochez un Stress pour faire claquer le fouet et repousser tous les adversaires en Mêlée jusqu'à Courte portée"
 		},
 		{
 			"id": "WP127",
 			"name": "Fouet (avancé)",
-			"feature": "Sursaut : cochez 1 Stress pour faire claquer le fouet et repousser tous les adversaires à portée de mêlée jusqu'à portée courte"
+			"feature": "Sursaut : cochez un Stress pour faire claquer le fouet et repousser tous les adversaires en Mêlée jusqu'à Courte portée"
 		},
 		{
 			"id": "WP128",
 			"name": "Fouet (légendaire)",
-			"feature": "Sursaut : cochez 1 Stress pour faire claquer le fouet et repousser tous les adversaires à portée de mêlée jusqu'à portée courte"
+			"feature": "Sursaut : cochez un Stress pour faire claquer le fouet et repousser tous les adversaires en Mêlée jusqu'à Courte portée"
 		},
 		{
 			"id": "WP129",
@@ -648,37 +648,37 @@
 		{
 			"id": "WP130",
 			"name": "Hache de Fortunis",
-			"feature": "Chanceux : en cas d'attaque ratée, vous pouvez cocher 1 Stress pour relancer votre attaque"
+			"feature": "Chanceux : en cas d'attaque ratée, vous pouvez cocher un Stress pour relancer votre attaque"
 		},
 		{
 			"id": "WP131",
 			"name": "Revolver à poudre noire",
-			"feature": "Rechargement : après une attaque, lancez un d6. Sur un 1, vous devez cocher 1 Stress pour recharger avant de tirer à nouveau"
+			"feature": "Rechargement : après une attaque, lancez un d6. Sur un 1, vous devez cocher un Stress pour recharger avant de tirer à nouveau"
 		},
 		{
 			"id": "WP132",
 			"name": "Fouet à lames",
-			"feature": "Rapide : cochez 1 Stress pour cibler une autre créature à portée"
+			"feature": "Rapide : cochez un Stress pour cibler une autre créature à portée"
 		},
 		{
 			"id": "WP133",
 			"name": "Anlace bénie",
-			"feature": "Guérison : pendant un temps mort, effacez automatiquement 1 PV"
+			"feature": "Guérison : pendant un temps mort, effacez automatiquement un PB"
 		},
 		{
 			"id": "WP134",
 			"name": "Bâton de sang",
-			"feature": "Douloureux : à chaque attaque réussie, vous devez cocher 1 Stress"
+			"feature": "Douloureux : à chaque attaque réussie, vous devez cocher un Stress"
 		},
 		{
 			"id": "WP135",
 			"name": "Tromblon",
-			"feature": "Rechargement : après une attaque, lancez un d6. Sur un 1, vous devez cocher 1 Stress pour recharger"
+			"feature": "Rechargement : après une attaque, lancez un d6. Sur un 1, vous devez cocher un Stress pour recharger"
 		},
 		{
 			"id": "WP136",
 			"name": "Bouclier de bravoure",
-			"feature": "Abri : quand vous cochez un emplacement d'armure, cela réduit les dégâts pour vous et pour tous les alliés à portée de mêlée qui ont subi les mêmes dégâts"
+			"feature": "Abri : quand vous cochez un emplacement d'armure, cela réduit les dégâts pour vous et pour tous les alliés en Mêlée qui ont subi les mêmes dégâts"
 		},
 		{
 			"id": "WP137",
@@ -703,7 +703,7 @@
 		{
 			"id": "WP141",
 			"name": "Dague dévorante",
-			"feature": "Effrayant : en cas d'attaque réussie, la cible doit cocher 1 Stress"
+			"feature": "Effrayant : en cas d'attaque réussie, la cible doit cocher un Stress"
 		},
 		{
 			"id": "WP142",
@@ -713,7 +713,7 @@
 		{
 			"id": "WP143",
 			"name": "Épée à double lame",
-			"feature": "Rapide : cochez 1 Stress pour cibler une autre créature à portée"
+			"feature": "Rapide : cochez un Stress pour cibler une autre créature à portée"
 		},
 		{
 			"id": "WP144",
@@ -738,11 +738,11 @@
 		{
 			"id": "WP148",
 			"name": "Bâton de feu",
-			"feature": "Brûlant : quand vous obtenez un 6 sur un dé de dégâts, la cible doit cocher 1 Stress"
+			"feature": "Brûlant : quand vous obtenez un 6 sur un dé de dégâts, la cible doit cocher un Stress"
 		},
 		{
 			"id": "WP149",
-			"name": "Lame de scintillemouche",
+			"name": "Lame de volcillant",
 			"feature": "Aile acérée : gagnez un bonus aux jets de dégâts égal à votre Agilité"
 		},
 		{
@@ -778,17 +778,17 @@
 		{
 			"id": "WP156",
 			"name": "Marteau d'Exota",
-			"feature": "Éruptif : en cas d'attaque réussie, tous les autres adversaires à portée très courte doivent réussir un jet de réaction (14) ou subir la moitié des dégâts"
+			"feature": "Éruptif : en cas d'attaque réussie, tous les autres adversaires à Très Courte portée doivent réussir un jet de réaction (14) ou subir la moitié des dégâts"
 		},
 		{
 			"id": "WP157",
 			"name": "Marteau du courroux",
-			"feature": "Dévastateur : avant un jet d'attaque, cochez 1 Stress pour utiliser un d20 comme dé de dégâts"
+			"feature": "Dévastateur : avant un jet d'attaque, cochez un Stress pour utiliser un d20 comme dé de dégâts"
 		},
 		{
 			"id": "WP158",
 			"name": "Canon de poing",
-			"feature": "Rechargement : après une attaque, lancez un d6. Sur un 1, cochez 1 Stress pour recharger"
+			"feature": "Rechargement : après une attaque, lancez un d6. Sur un 1, cochez un Stress pour recharger"
 		},
 		{
 			"id": "WP159",
@@ -798,12 +798,12 @@
 		{
 			"id": "WP160",
 			"name": "Fusil d'Ilmari",
-			"feature": "Rechargement : après une attaque, lancez un d6. Sur un 1, cochez 1 Stress pour recharger"
+			"feature": "Rechargement : après une attaque, lancez un d6. Sur un 1, cochez un Stress pour recharger"
 		},
 		{
 			"id": "WP161",
 			"name": "Gantelet d'impact",
-			"feature": "Percutant : en cas d'attaque réussie, dépensez 1 Espoir pour repousser la cible à portée longue"
+			"feature": "Percutant : en cas d'attaque réussie, dépensez un Espoir pour repousser la cible à Longue portée"
 		},
 		{
 			"id": "WP162",
@@ -818,7 +818,7 @@
 		{
 			"id": "WP164",
 			"name": "Griffes de poing",
-			"feature": "Double effet : quand vous attaquez avec votre arme principale, vous pouvez infliger des dégâts à une autre cible à portée de mêlée"
+			"feature": "Double effet : quand vous attaquez avec votre arme principale, vous pouvez infliger des dégâts à une autre cible en Mêlée"
 		},
 		{
 			"id": "WP165",
@@ -833,12 +833,12 @@
 		{
 			"id": "WP167",
 			"name": "Revolver du magus",
-			"feature": "Rechargement : après une attaque, lancez un d6. Sur un 1, cochez 1 Stress pour recharger"
+			"feature": "Rechargement : après une attaque, lancez un d6. Sur un 1, cochez un Stress pour recharger"
 		},
 		{
 			"id": "WP168",
 			"name": "Coutelas de Méridien",
-			"feature": "Duel : quand aucune autre créature ne se trouve à portée courte de la cible, vous avez l'avantage aux jets d'attaque contre elle"
+			"feature": "Duel : quand aucune autre créature ne se trouve à Courte portée de la cible, vous avez l'avantage aux jets d'attaque contre elle"
 		},
 		{
 			"id": "WP169",
@@ -853,7 +853,7 @@
 		{
 			"id": "WP171",
 			"name": "Gantelet motorisé",
-			"feature": "Chargé : cochez 1 Stress pour gagner un bonus de +1 à la Compétence lors d'une attaque avec l'arme principale"
+			"feature": "Chargé : cochez un Stress pour gagner un bonus de +1 à la Compétence lors d'une attaque avec l'arme principale"
 		},
 		{
 			"id": "WP172",
@@ -873,27 +873,27 @@
 		{
 			"id": "WP175",
 			"name": "Haches ricochet",
-			"feature": "Rebondissant : cochez 1 Stress ou plus pour toucher autant de cibles supplémentaires à portée"
+			"feature": "Rebondissant : cochez un Stress ou plus pour toucher autant de cibles supplémentaires à portée"
 		},
 		{
 			"id": "WP176",
 			"name": "Runes de ruine",
-			"feature": "Douloureux : à chaque attaque réussie, vous devez cocher 1 Stress"
+			"feature": "Douloureux : à chaque attaque réussie, vous devez cocher un Stress"
 		},
 		{
 			"id": "WP177",
 			"name": "Sceptre d'Elias",
-			"feature": "Revigorant : en cas d'attaque réussie, lancez un d4 ; sur un 4, effacez 1 Stress"
+			"feature": "Revigorant : en cas d'attaque réussie, lancez un d4 ; sur un 4, effacez un Stress"
 		},
 		{
 			"id": "WP178",
 			"name": "Gantelets siphonneurs",
-			"feature": "Vampirique : en cas d'attaque réussie, lancez un d6 ; sur un 6, effacez 1 PV ou 1 Stress"
+			"feature": "Vampirique : en cas d'attaque réussie, lancez un d6 ; sur un 6, effacez un PB ou un Stress"
 		},
 		{
 			"id": "WP179",
 			"name": "Hache-masse",
-			"feature": "Destructeur : -1 à l'Agilité ; en cas d'attaque réussie, tous les adversaires à portée très courte doivent cocher 1 Stress"
+			"feature": "Destructeur : -1 à l'Agilité ; en cas d'attaque réussie, tous les adversaires à Très Courte portée doivent cocher un Stress"
 		},
 		{
 			"id": "WP180",
@@ -903,17 +903,17 @@
 		{
 			"id": "WP181",
 			"name": "Bouclier à pointes",
-			"feature": "Double usage : +1 à la valeur d'armure ; +1 aux dégâts de l'arme principale à portée de mêlée"
+			"feature": "Double usage : +1 à la valeur d'armure ; +1 aux dégâts de l'arme principale en Mêlée"
 		},
 		{
 			"id": "WP182",
 			"name": "Hallebarde d'acier forgé",
-			"feature": "Effrayant : en cas d'attaque réussie, la cible doit cocher 1 Stress"
+			"feature": "Effrayant : en cas d'attaque réussie, la cible doit cocher un Stress"
 		},
 		{
 			"id": "WP183",
 			"name": "Lame à corde oscillante",
-			"feature": "Agrippant : en cas d'attaque réussie, dépensez 1 Espoir pour entraver la cible ou l'attirer à portée de mêlée"
+			"feature": "Agrippant : en cas d'attaque réussie, dépensez un Espoir pour bloquer la cible ou l'attirer en Mêlée"
 		},
 		{
 			"id": "WP184",
@@ -933,12 +933,12 @@
 		{
 			"id": "WP187",
 			"name": "Épée large d'Urok",
-			"feature": "Mortel : quand vous infligez des dégâts graves, la cible doit cocher 1 PV supplémentaire"
+			"feature": "Mortel : quand vous infligez des dégâts graves, la cible doit cocher un PB supplémentaire"
 		},
 		{
 			"id": "WP188",
 			"name": "Baguette d'ensorcellement",
-			"feature": "Persuasif : avant un jet de Présence, cochez 1 Stress pour gagner un bonus de +2 au résultat"
+			"feature": "Persuasif : avant un jet de Présence, cochez un Stress pour gagner un bonus de +2 au résultat"
 		},
 		{
 			"id": "WP189",
@@ -1060,7 +1060,7 @@
 		{
 			"id": "AR020",
 			"name": "Armure en écailles de dragon",
-			"feature": "Impénétrable : une fois par repos court, quand vous devriez cocher votre dernier PV, vous pouvez cocher 1 Stress à la place"
+			"feature": "Impénétrable : une fois par repos court, quand vous devriez cocher votre dernier PB, vous pouvez cocher un Stress à la place"
 		},
 		{
 			"id": "AR021",
@@ -1075,7 +1075,7 @@
 		{
 			"id": "AR023",
 			"name": "Armure tissée de braises",
-			"feature": "Brûlant : quand un adversaire vous attaque à portée de mêlée, il coche 1 Stress"
+			"feature": "Brûlant : quand un adversaire vous attaque en Mêlée, il coche un Stress"
 		},
 		{
 			"id": "AR024",
@@ -1100,12 +1100,12 @@
 		{
 			"id": "AR028",
 			"name": "Armure de rose sauvage",
-			"feature": "Plein d'espoir : quand vous devriez dépenser 1 Espoir, vous pouvez cocher un emplacement d'armure à la place"
+			"feature": "Plein d'espoir : quand vous devriez dépenser un Espoir, vous pouvez cocher un emplacement d'armure à la place"
 		},
 		{
 			"id": "AR029",
 			"name": "Runes de fortification",
-			"feature": "Douloureux : chaque fois que vous cochez un emplacement d'armure, vous devez cocher 1 Stress"
+			"feature": "Douloureux : chaque fois que vous cochez un emplacement d'armure, vous devez cocher un Stress"
 		},
 		{
 			"id": "AR030",
@@ -1120,7 +1120,7 @@
 		{
 			"id": "AR032",
 			"name": "Armure de plates à pointes",
-			"feature": "Acéré : en cas d'attaque réussie contre une cible à portée de mêlée, ajoutez un d4 au jet de dégâts"
+			"feature": "Acéré : en cas d'attaque réussie contre une cible en Mêlée, ajoutez un d4 au jet de dégâts"
 		},
 		{
 			"id": "AR033",
@@ -1130,29 +1130,29 @@
 		{
 			"id": "AR034",
 			"name": "Armure d'opale de Veritas",
-			"feature": "Quête de vérité : cette armure brille quand une autre créature à portée courte ment"
+			"feature": "Quête de vérité : cette armure brille quand une autre créature à Courte portée ment"
 		}
 	],
 	"wheelchairs": [
 		{
 			"id": "WH001",
 			"name": "Fauteuil roulant à châssis léger",
-			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher 1 Stress pour cibler une autre créature à portée."
+			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
 		},
 		{
 			"id": "WH002",
 			"name": "Fauteuil roulant à châssis léger (amélioré)",
-			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher 1 Stress pour cibler une autre créature à portée."
+			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
 		},
 		{
 			"id": "WH003",
 			"name": "Fauteuil roulant à châssis léger (avancé)",
-			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher 1 Stress pour cibler une autre créature à portée."
+			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
 		},
 		{
 			"id": "WH004",
 			"name": "Fauteuil roulant à châssis léger (légendaire)",
-			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher 1 Stress pour cibler une autre créature à portée."
+			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
 		},
 		{
 			"id": "WH005",

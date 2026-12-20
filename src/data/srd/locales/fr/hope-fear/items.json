@@ -39,21 +39,21 @@
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Broche",
-		"text": "En cas d'attaque d'arme réussie, vous pouvez repousser votre cible jusqu'à portée courte de sa position."
+		"text": "En cas d'attaque d'arme réussie, vous pouvez repousser votre cible jusqu'à Courte portée de sa position."
 	},
 	{
 		"id": "HF-IT007",
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Chausse-trappes",
-		"text": "Vous pouvez répandre ces chausse-trappes sur une zone à portée très courte autour de vous. Une créature qui se précipite à travers cette zone doit cocher 1 Stress."
+		"text": "Vous pouvez répandre ces chausse-trappes sur une zone à Très Courte portée autour de vous. Une créature qui se précipite à travers cette zone doit cocher un Stress."
 	},
 	{
 		"id": "HF-IT008",
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Pièce du tricheur",
-		"text": "Quand vous lancez cette pièce, vous pouvez dépenser 1 Espoir pour déterminer sur quelle face elle retombe."
+		"text": "Quand vous lancez cette pièce, vous pouvez dépenser un Espoir pour déterminer sur quelle face elle retombe."
 	},
 	{
 		"id": "HF-IT009",
@@ -74,14 +74,14 @@
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Relique de communion",
-		"text": "Une fois par repos, vous pouvez dépenser 1 Espoir pour utiliser l'Expérience d'un allié comme si c'était la vôtre. Vous ne pouvez porter qu'une seule relique."
+		"text": "Une fois par repos, vous pouvez dépenser un Espoir pour utiliser l'Expérience d'un allié comme si c'était la vôtre. Vous ne pouvez porter qu'une seule relique."
 	},
 	{
 		"id": "HF-IT012",
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Monture du creuset",
-		"text": "Ces lunettes révèlent les points faibles des objets et des créatures. Trois fois par repos, vous pouvez dépenser 1 Espoir pour avoir l'avantage sur un jet d'attaque."
+		"text": "Ces lunettes révèlent les points faibles des objets et des créatures. Trois fois par repos, vous pouvez dépenser un Espoir pour avoir l'avantage sur un jet d'attaque."
 	},
 	{
 		"id": "HF-IT013",
@@ -137,7 +137,7 @@
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Sac à dos de Gadiman",
-		"text": "Une fois par repos, vous pouvez dépenser 1 Espoir pour faire apparaître dans cette sacoche un objet ordinaire d'au plus un pied cube."
+		"text": "Une fois par repos, vous pouvez dépenser un Espoir pour faire apparaître dans cette sacoche un objet ordinaire d'au plus un pied cube."
 	},
 	{
 		"id": "HF-IT021",
@@ -151,7 +151,7 @@
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Gants de célérité",
-		"text": "Quand vous devriez cocher 1 Stress pour recharger une arme, vous ne le cochez pas."
+		"text": "Quand vous devriez cocher un Stress pour recharger une arme, vous ne le cochez pas."
 	},
 	{
 		"id": "HF-IT023",
@@ -172,14 +172,14 @@
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Cloche du gardien des tombes",
-		"text": "Cette cloche sonne quand un fantôme ou une créature morte-vivante se déplace à portée longue d'elle."
+		"text": "Cette cloche sonne quand un fantôme ou une créature morte-vivante se déplace à Longue portée d'elle."
 	},
 	{
 		"id": "HF-IT026",
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Heaume du héros",
-		"text": "Quand vous réussissez une attaque de façon critique, tous les alliés à portée courte gagnent 1 Espoir."
+		"text": "Quand vous réussissez une attaque de façon critique, tous les alliés à Courte portée gagnent un Espoir."
 	},
 	{
 		"id": "HF-IT027",
@@ -193,14 +193,14 @@
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Périapte de l'insomniaque",
-		"text": "Quand vous prenez un repos sans effacer de PV ni de Stress, vous gagnez un bonus de +2 aux jets d'attaque et de dégâts jusqu'à votre prochain repos."
+		"text": "Quand vous prenez un repos sans effacer de PB ni de Stress, vous gagnez un bonus de +2 aux jets d'attaque et de dégâts jusqu'à votre prochain repos."
 	},
 	{
 		"id": "HF-IT029",
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Pendentif à la dague de fer",
-		"text": "Une fois par long repos, vous pouvez dépenser 1 Espoir pour dire à ce pendentif le nom d'une créature. Le pendentif vous attire doucement vers l'emplacement actuel de cette créature jusqu'à votre prochain long repos."
+		"text": "Une fois par long repos, vous pouvez dépenser un Espoir pour dire à ce pendentif le nom d'une créature. Le pendentif vous attire doucement vers l'emplacement actuel de cette créature jusqu'à votre prochain long repos."
 	},
 	{
 		"id": "HF-IT030",
@@ -221,7 +221,7 @@
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Bracelets de repoussement",
-		"text": "En cas d'attaque d'arme réussie, vous pouvez repousser votre cible jusqu'à portée courte de sa position."
+		"text": "En cas d'attaque d'arme réussie, vous pouvez repousser votre cible jusqu'à Courte portée de sa position."
 	},
 	{
 		"id": "HF-IT033",
@@ -249,7 +249,7 @@
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Mitaines de patte de taupe",
-		"text": "Dépensez 1 Espoir pour nager dans la terre comme si c'était de l'eau pendant les 10 prochaines minutes."
+		"text": "Dépensez un Espoir pour nager dans la terre comme si c'était de l'eau pendant les 10 prochaines minutes."
 	},
 	{
 		"id": "HF-IT037",
@@ -263,14 +263,14 @@
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Anneau du chasseur de nuit",
-		"text": "Dépensez 1 Espoir pour activer la gemme de cet anneau jusqu'à la fin de la scène. Tant qu'elle est active, la gemme change de couleur pour indiquer la proximité d'un trésor caché : couleurs chaudes pour près, couleurs froides pour loin."
+		"text": "Dépensez un Espoir pour activer la gemme de cet anneau jusqu'à la fin de la scène. Tant qu'elle est active, la gemme change de couleur pour indiquer la proximité d'un trésor caché : couleurs chaudes pour près, couleurs froides pour loin."
 	},
 	{
 		"id": "HF-IT039",
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Diadème du phobophage",
-		"text": "Quand le MJ dépense 1 Peur, lancez un d4. Une fois par scène, sur un résultat de 4, vous effacez 1 Stress."
+		"text": "Quand le MJ dépense une Peur, lancez un d4. Une fois par scène, sur un résultat de 4, vous effacez un Stress."
 	},
 	{
 		"id": "HF-IT040",
@@ -284,7 +284,7 @@
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Châle de plumes",
-		"text": "Si un adversaire vous attaque à portée de mêlée, il doit réussir un jet de réaction (12) ou cocher 1 PV."
+		"text": "Si un adversaire vous attaque en Mêlée, il doit réussir un jet de réaction (12) ou cocher un PB."
 	},
 	{
 		"id": "HF-IT042",
@@ -347,7 +347,7 @@
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Diadèmes des âmes jumelles",
-		"text": "Deux créatures peuvent porter cette paire de diadèmes. Vous pouvez dépenser 1 Espoir pour échanger votre place avec celui qui porte l'autre diadème."
+		"text": "Deux créatures peuvent porter cette paire de diadèmes. Vous pouvez dépenser un Espoir pour échanger votre place avec celui qui porte l'autre diadème."
 	},
 	{
 		"id": "HF-IT051",
@@ -396,7 +396,7 @@
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Pendentif de distorsion",
-		"text": "Une fois par repos, cochez 1 Stress pour vous téléporter à un endroit que vous voyez clairement."
+		"text": "Une fois par repos, cochez un Stress pour vous téléporter à un endroit que vous voyez clairement."
 	},
 	{
 		"id": "HF-IT058",

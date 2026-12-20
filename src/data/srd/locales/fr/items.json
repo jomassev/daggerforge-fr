@@ -4,7 +4,7 @@
 		"rarity": "Courant",
 		"name": "Literie de qualité",
 		"subtype": "Général",
-		"text": "Pendant un temps mort, vous effacez automatiquement 1 Stress."
+		"text": "Pendant un temps mort, vous effacez automatiquement un Stress."
 	},
 	{
 		"id": "IT002",
@@ -74,7 +74,7 @@
 		"rarity": "Courant",
 		"name": "Pierre de glamour",
 		"subtype": "Général",
-		"text": "Activez cette pierre de la taille d'un galet pour mémoriser l'apparence d'une personne que vous voyez. Dépensez 1 Espoir pour recréer magiquement cette apparence sur vous sous forme d'illusion."
+		"text": "Activez cette pierre de la taille d'un galet pour mémoriser l'apparence d'une personne que vous voyez. Dépensez un Espoir pour recréer magiquement cette apparence sur vous sous forme d'illusion."
 	},
 	{
 		"id": "IT012",
@@ -116,7 +116,7 @@
 		"rarity": "Peu courant",
 		"name": "Prisme arcanique",
 		"subtype": "Général",
-		"text": "Placez ce prisme à l'endroit de votre choix et activez-le. Tous les alliés à portée courte du prisme gagnent un bonus de +1 à leurs jets d'incantation. Tant qu'il est activé, le prisme ne peut pas être déplacé. Une fois désactivé, il ne peut pas être réactivé avant votre prochain long repos."
+		"text": "Placez ce prisme à l'endroit de votre choix et activez-le. Tous les alliés à Courte portée du prisme gagnent un bonus de +1 à leurs jets d'incantation. Tant qu'il est activé, le prisme ne peut pas être déplacé. Une fois désactivé, il ne peut pas être réactivé avant votre prochain long repos."
 	},
 	{
 		"id": "IT018",
@@ -165,7 +165,7 @@
 		"rarity": "Peu courant",
 		"name": "Recette de fiole de fumée noire",
 		"subtype": "Recette",
-		"text": "Lors d'un temps mort, vous pouvez cocher 1 Stress pour confectionner une fiole de fumée noire."
+		"text": "Lors d'un temps mort, vous pouvez cocher un Stress pour confectionner une fiole de fumée noire."
 	},
 	{
 		"id": "IT025",
@@ -186,14 +186,14 @@
 		"rarity": "Rare",
 		"name": "Planeur",
 		"subtype": "Général",
-		"text": "Pendant une chute, vous pouvez cocher 1 Stress pour déployer ce petit parachute et atterrir en douceur."
+		"text": "Pendant une chute, vous pouvez cocher un Stress pour déployer ce petit parachute et atterrir en douceur."
 	},
 	{
 		"id": "IT028",
 		"rarity": "Rare",
 		"name": "Anneau de silence",
 		"subtype": "Général",
-		"text": "Dépensez 1 Espoir pour activer cet anneau. Vos pas sont silencieux jusqu'à votre prochain repos."
+		"text": "Dépensez un Espoir pour activer cet anneau. Vos pas sont silencieux jusqu'à votre prochain repos."
 	},
 	{
 		"id": "IT029",
@@ -242,7 +242,7 @@
 		"rarity": "Rare",
 		"name": "Charme de lame de vent",
 		"subtype": "Accessoire d'arme",
-		"text": "Vous pouvez fixer ce charme sur une arme à portée de mêlée. Trois fois par repos, vous pouvez activer le charme et attaquer une cible à portée courte."
+		"text": "Vous pouvez fixer ce charme sur une arme en Mêlée. Trois fois par repos, vous pouvez activer le charme et attaquer une cible à Courte portée."
 	},
 	{
 		"id": "IT036",
@@ -256,7 +256,7 @@
 		"rarity": "Rare",
 		"name": "Chaîne du parangon",
 		"subtype": "Général",
-		"text": "Lors d'un temps mort, vous pouvez méditer sur un idéal ou un principe qui vous est cher et concentrer votre volonté dans cette chaîne. Une fois par long repos, vous pouvez dépenser 1 Espoir pour lancer un d20 comme dé d'Espoir pour les jets qui s'accordent directement avec ce principe."
+		"text": "Lors d'un temps mort, vous pouvez méditer sur un idéal ou un principe qui vous est cher et concentrer votre volonté dans cette chaîne. Une fois par long repos, vous pouvez dépenser un Espoir pour lancer un d20 comme dé d'Espoir pour les jets qui s'accordent directement avec ce principe."
 	},
 	{
 		"id": "IT038",
@@ -270,7 +270,7 @@
 		"rarity": "Rare",
 		"name": "Médaillon du gardien d'Espoir",
 		"subtype": "Général",
-		"text": "Pendant un long repos, si vous avez 6 Espoir, vous pouvez dépenser 1 Espoir pour imprégner ce médaillon de votre détermination débordante. Quand vous avez 0 Espoir, vous pouvez utiliser le médaillon pour gagner immédiatement 1 Espoir. Le médaillon doit être imprégné à nouveau avant de pouvoir être utilisé ainsi une autre fois."
+		"text": "Pendant un long repos, si vous avez 6 Espoirs, vous pouvez dépenser un Espoir pour imprégner ce médaillon de votre détermination débordante. Quand vous avez 0 Espoir, vous pouvez utiliser le médaillon pour gagner immédiatement un Espoir. Le médaillon doit être imprégné à nouveau avant de pouvoir être utilisé ainsi une autre fois."
 	},
 	{
 		"id": "IT040",
@@ -331,9 +331,9 @@
 	{
 		"id": "IT048",
 		"rarity": "Rare",
-		"name": "Pendentif de scintillemouche",
+		"name": "Pendentif de volcillant",
 		"subtype": "Accessoire d'arme",
-		"text": "Tant que vous portez ce pendentif, vos armes à portée de mêlée qui infligent des dégâts physiques prennent un éclat gazeux et peuvent attaquer des cibles à portée très courte."
+		"text": "Tant que vous portez ce pendentif, vos armes en Mêlée qui infligent des dégâts physiques prennent un éclat gazeux et peuvent attaquer des cibles à Très Courte portée."
 	},
 	{
 		"id": "IT049",
@@ -361,7 +361,7 @@
 		"rarity": "Légendaire",
 		"name": "Éclat de mémoire",
 		"subtype": "Général",
-		"text": "Une fois par long repos, vous pouvez dépenser 2 Espoir pour rappeler une carte de domaine de votre Caveau au lieu de payer son coût de rappel."
+		"text": "Une fois par long repos, vous pouvez dépenser 2 Espoirs pour rappeler une carte de domaine de votre Caveau au lieu de payer son coût de rappel."
 	},
 	{
 		"id": "IT053",
@@ -410,13 +410,13 @@
 		"rarity": "Légendaire",
 		"name": "Anneau de résolution inébranlable",
 		"subtype": "Général",
-		"text": "Une fois par session, quand le MJ dépense 1 Peur, vous pouvez dépenser 4 Espoir pour annuler les effets de cette Peur dépensée."
+		"text": "Une fois par session, quand le MJ dépense une Peur, vous pouvez dépenser 4 Espoirs pour annuler les effets de cette Peur dépensée."
 	},
 	{
 		"id": "IT060",
 		"rarity": "Légendaire",
 		"name": "Ceinture d'unité",
 		"subtype": "Général",
-		"text": "Une fois par session, vous pouvez dépenser 5 Espoir pour mener un jet d'équipe avec trois PJ au lieu de deux."
+		"text": "Une fois par session, vous pouvez dépenser 5 Espoirs pour mener un jet d'équipe avec trois PJ au lieu de deux."
 	}
 ]

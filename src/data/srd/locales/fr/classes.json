@@ -13,7 +13,7 @@
 			"suggestedArmor": "Armure de gambison"
 		},
 		"items": "Un roman d'amour ou une lettre jamais ouverte",
-		"hopeFeature": "Faire une scène : dépensez 3 Espoir pour Distraire temporairement une cible à portée courte ; elle subit un malus de -2 à sa Difficulté.",
+		"hopeFeature": "Faire une scène : dépensez 3 Espoirs pour Distraire temporairement une cible à Courte portée ; elle subit un malus de -2 à sa Difficulté.",
 		"classFeatures": [
 			{
 				"name": "Ralliement",
@@ -45,7 +45,7 @@
 			"suggestedArmor": "Armure de cuir"
 		},
 		"items": "Un petit sac de cailloux et d'os ou un étrange pendentif trouvé dans la terre",
-		"hopeFeature": "Évolution : dépensez 3 Espoir pour vous transformer en Forme bestiale sans cocher de Stress. Dans ce cas, choisissez un trait à augmenter de +1 jusqu'à ce que vous quittiez cette Forme bestiale.",
+		"hopeFeature": "Évolution : dépensez 3 Espoirs pour vous transformer en Forme bestiale sans cocher de Stress. Dans ce cas, choisissez un trait à augmenter de +1 jusqu'à ce que vous quittiez cette Forme bestiale.",
 		"classFeatures": [
 			{
 				"name": "Forme bestiale",
@@ -81,11 +81,11 @@
 			"suggestedArmor": "Cotte de mailles"
 		},
 		"items": "Un totem de votre mentor ou une clé secrète",
-		"hopeFeature": "Rempart de première ligne : dépensez 3 Espoir pour effacer 2 emplacements d'armure.",
+		"hopeFeature": "Rempart de première ligne : dépensez 3 Espoirs pour effacer 2 emplacements d'armure.",
 		"classFeatures": [
 			{
 				"name": "Inarrêtable",
-				"description": "Une fois par long repos, vous pouvez devenir Inarrêtable. Vous gagnez un dé d'inarrêtable (d4 au niveau 1, d6 au niveau 5). Placez-le sur votre feuille de personnage, la valeur 1 vers le haut. Après un jet de dégâts qui inflige 1 Point de vie ou plus à une cible, augmentez la valeur du dé de un. Lorsque la valeur dépasserait son maximum ou que la scène prend fin, retirez le dé et cessez d'être Inarrêtable. Tant que vous êtes Inarrêtable : réduisez la gravité des dégâts physiques d'un seuil ; ajoutez la valeur actuelle du dé à votre jet de dégâts ; vous ne pouvez pas être Entravé ni Vulnérable."
+				"description": "Une fois par long repos, vous pouvez devenir Inarrêtable. Vous gagnez un dé d'inarrêtable (d4 au niveau 1, d6 au niveau 5). Placez-le sur votre feuille de personnage, la valeur 1 vers le haut. Après un jet de dégâts qui inflige 1 Point de vie ou plus à une cible, augmentez la valeur du dé de un. Lorsque la valeur dépasserait son maximum ou que la scène prend fin, retirez le dé et cessez d'être Inarrêtable. Tant que vous êtes Inarrêtable : réduisez la gravité des dégâts physiques d'un seuil ; ajoutez la valeur actuelle du dé à votre jet de dégâts ; vous ne pouvez pas être Bloqué ni Vulnérable."
 			}
 		],
 		"backgroundQuestions": [
@@ -113,11 +113,11 @@
 			"suggestedArmor": "Armure de cuir"
 		},
 		"items": "Un trophée de votre première proie ou une boussole apparemment cassée",
-		"hopeFeature": "Les tenir à distance : dépensez 3 Espoir lorsque vous réussissez une attaque avec une arme pour utiliser ce même jet contre deux adversaires supplémentaires à portée de l'attaque.",
+		"hopeFeature": "Les tenir à distance : dépensez 3 Espoirs lorsque vous réussissez une attaque avec une arme pour utiliser ce même jet contre deux adversaires supplémentaires à portée de l'attaque.",
 		"classFeatures": [
 			{
 				"name": "Traque du rôdeur",
-				"description": "Dépensez un Espoir et attaquez une cible. En cas de réussite, infligez les dégâts normaux de votre attaque et faites temporairement de la cible votre Proie. Jusqu'à la fin de cette capacité ou jusqu'à ce que vous choisissiez une autre créature comme Proie, vous bénéficiez des avantages suivants contre elle : vous savez précisément dans quelle direction elle se trouve ; lorsque vous lui infligez des dégâts, elle doit cocher un Stress ; lorsque vous ratez une attaque contre elle, vous pouvez mettre fin à votre Traque du rôdeur pour relancer vos dés de dualité."
+				"description": "Dépensez un Espoir et attaquez une cible. Sur un succès, infligez les dégâts normaux de votre attaque et faites temporairement de la cible votre Proie. Jusqu'à la fin de cette capacité ou jusqu'à ce que vous choisissiez une autre créature comme Proie, vous bénéficiez des avantages suivants contre elle : vous savez précisément dans quelle direction elle se trouve ; lorsque vous lui infligez des dégâts, elle doit cocher un Stress ; lorsque vous ratez une attaque contre elle, vous pouvez mettre fin à votre Traque du rôdeur pour relancer vos dés de dualité."
 			}
 		],
 		"backgroundQuestions": [
@@ -145,7 +145,7 @@
 			"suggestedArmor": "Armure de gambison"
 		},
 		"items": "Un jeu d'outils de faussaire ou un grappin",
-		"hopeFeature": "Esquive du voleur : dépensez 3 Espoir pour gagner un bonus de +2 à votre Esquive jusqu'à la prochaine fois qu'une attaque vous touche. Sinon, ce bonus dure jusqu'à votre prochain repos.",
+		"hopeFeature": "Esquive du voleur : dépensez 3 Espoirs pour gagner un bonus de +2 à votre Esquive jusqu'à la prochaine fois qu'une attaque vous touche. Sinon, ce bonus dure jusqu'à votre prochain repos.",
 		"classFeatures": [
 			{
 				"name": "Camouflé",
@@ -153,7 +153,7 @@
 			},
 			{
 				"name": "Attaque sournoise",
-				"description": "Lorsque vous réussissez une attaque alors que vous êtes Camouflé ou qu'un allié se trouve à portée de mêlée de votre cible, ajoutez à votre jet de dégâts un nombre de d6 égal à votre rang. (Rang 1 au niveau 1, rang 2 aux niveaux 2 à 4, rang 3 aux niveaux 5 à 7, rang 4 aux niveaux 8 à 10.)"
+				"description": "Lorsque vous réussissez une attaque alors que vous êtes Camouflé ou qu'un allié se trouve en Mêlée de votre cible, ajoutez à votre jet de dégâts un nombre de d6 égal à votre rang. (Rang 1 au niveau 1, rang 2 aux niveaux 2 à 4, rang 3 aux niveaux 5 à 7, rang 4 aux niveaux 8 à 10.)"
 			}
 		],
 		"backgroundQuestions": [
@@ -181,11 +181,11 @@
 			"suggestedArmor": "Cotte de mailles"
 		},
 		"items": "Un fagot d'offrandes ou le sceau de votre dieu",
-		"hopeFeature": "Soutien vital : dépensez 3 Espoir pour effacer un Point de vie d'un allié à portée courte.",
+		"hopeFeature": "Soutien vital : dépensez 3 Espoirs pour effacer un Point de vie d'un allié à Courte portée.",
 		"classFeatures": [
 			{
 				"name": "Dés de prière",
-				"description": "Au début de chaque session, lancez un nombre de d4 égal au trait d'incantation de votre sous-classe et placez-les sur votre feuille de personnage. Ce sont vos dés de prière. Vous pouvez dépenser autant de dés de prière que vous le souhaitez pour vous aider ou aider un allié à portée longue. Utilisez la valeur d'un dé dépensé pour réduire des dégâts subis, l'ajouter au résultat d'un jet après qu'il a été effectué, ou gagner un nombre d'Espoir égal au résultat. À la fin de chaque session, effacez tous les dés de prière non dépensés."
+				"description": "Au début de chaque session, lancez un nombre de d4 égal au trait d'incantation de votre sous-classe et placez-les sur votre feuille de personnage. Ce sont vos dés de prière. Vous pouvez dépenser autant de dés de prière que vous le souhaitez pour vous aider ou aider un allié à Longue portée. Utilisez la valeur d'un dé dépensé pour réduire des dégâts subis, l'ajouter au résultat d'un jet après qu'il a été effectué, ou gagner un nombre d'Espoir égal au résultat. À la fin de chaque session, effacez tous les dés de prière non dépensés."
 			}
 		],
 		"backgroundQuestions": [
@@ -213,15 +213,15 @@
 			"suggestedArmor": "Armure de gambison"
 		},
 		"items": "Une orbe chuchotante ou un héritage de famille",
-		"hopeFeature": "Magie instable : dépensez 3 Espoir pour relancer autant de vos dés de dégâts que vous le souhaitez lors d'une attaque qui inflige des dégâts magiques.",
+		"hopeFeature": "Magie instable : dépensez 3 Espoirs pour relancer autant de vos dés de dégâts que vous le souhaitez lors d'une attaque qui inflige des dégâts magiques.",
 		"classFeatures": [
 			{
 				"name": "Sens arcanique",
-				"description": "Vous pouvez détecter la présence de personnes et d'objets magiques à portée courte."
+				"description": "Vous pouvez détecter la présence de personnes et d'objets magiques à Courte portée."
 			},
 			{
 				"name": "Illusion mineure",
-				"description": "Faites un jet d'incantation (10). En cas de réussite, vous créez une illusion visuelle mineure, pas plus grande que vous, à portée courte. Cette illusion est convaincante pour quiconque se trouve à portée courte ou au-delà."
+				"description": "Faites un jet d'incantation (10). Sur un succès, vous créez une illusion visuelle mineure, pas plus grande que vous, à Courte portée. Cette illusion est convaincante pour quiconque se trouve à Courte portée ou au-delà."
 			},
 			{
 				"name": "Canaliser le pouvoir brut",
@@ -253,11 +253,11 @@
 			"suggestedArmor": "Cotte de mailles"
 		},
 		"items": "Le portrait d'un amour ou une pierre à aiguiser",
-		"hopeFeature": "Pas de quartier : dépensez 3 Espoir pour gagner un bonus de +1 à vos jets d'attaque jusqu'à votre prochain repos.",
+		"hopeFeature": "Pas de quartier : dépensez 3 Espoirs pour gagner un bonus de +1 à vos jets d'attaque jusqu'à votre prochain repos.",
 		"classFeatures": [
 			{
 				"name": "Attaque d'opportunité",
-				"description": "Si un adversaire à portée de mêlée tente de quitter cette portée, faites un jet de réaction avec un trait de votre choix contre sa Difficulté. En cas de réussite, choisissez un effet ; en cas de réussite critique, choisissez-en deux : il ne peut pas quitter sa position ; vous lui infligez des dégâts égaux à ceux de votre arme principale ; ou vous vous déplacez avec lui."
+				"description": "Si un adversaire en Mêlée tente de quitter cette portée, faites un jet de réaction avec un trait de votre choix contre sa Difficulté. Sur un succès, choisissez un effet ; sur un succès critique, choisissez-en deux : il ne peut pas quitter sa position ; vous lui infligez des dégâts égaux à ceux de votre arme principale ; ou vous vous déplacez avec lui."
 			},
 			{
 				"name": "Entraînement au combat",
@@ -289,7 +289,7 @@
 			"suggestedArmor": "Armure de cuir"
 		},
 		"items": "Un livre que vous essayez de traduire ou un minuscule familier élémentaire inoffensif",
-		"hopeFeature": "Pas cette fois : dépensez 3 Espoir pour forcer un adversaire à portée longue à relancer un jet d'attaque ou de dégâts.",
+		"hopeFeature": "Pas cette fois : dépensez 3 Espoirs pour forcer un adversaire à Longue portée à relancer un jet d'attaque ou de dégâts.",
 		"classFeatures": [
 			{
 				"name": "Prestidigitation",

@@ -76,7 +76,7 @@
 		"features": [
 			{
 				"name": "Crocs",
-				"description": "Faites une attaque avec un trait de votre choix pour mordre une cible à portée de mêlée. En cas de réussite, infligez **d6** dégâts physiques en utilisant votre Compétence."
+				"description": "Faites une attaque avec un trait de votre choix pour mordre une cible en Mêlée. Sur un succès, infligez **d6** dégâts physiques en utilisant votre Compétence."
 			},
 			{
 				"name": "Se nourrir",
@@ -97,7 +97,7 @@
 			},
 			{
 				"name": "Furie hurlante",
-				"description": "Lorsque vous cochez votre dernier Stress sous Forme de loup, vous entrez en furie. Lancez un nombre de **d20** égal à votre rang et infligez ce total en dégâts physiques à toutes les créatures à portée très courte, puis quittez la Forme de loup."
+				"description": "Lorsque vous cochez votre dernier Stress sous Forme de loup, vous entrez en furie. Lancez un nombre de **d20** égal à votre rang et infligez ce total en dégâts physiques à toutes les créatures à Très Courte portée, puis quittez la Forme de loup."
 			}
 		]
 	}

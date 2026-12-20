@@ -45,7 +45,7 @@
 		"specialization": [
 			{
 				"name": "Compendium des poisons",
-				"description": "Vous connaissez aussi ces poisons :\n• **Liane de minuit :** la cible a le désavantage aux jets d'attaque jusqu'à ce qu'elle coche un Stress pour mettre fin à cette condition.\n• **Racine de gorgone :** la cible devient temporairement _Entravée_."
+				"description": "Vous connaissez aussi ces poisons :\n• **Liane de minuit :** la cible a le désavantage aux jets d'attaque jusqu'à ce qu'elle coche un Stress pour mettre fin à cette condition.\n• **Racine de gorgone :** la cible devient temporairement _Bloquée_."
 			},
 			{
 				"name": "Crocs jumeaux",
@@ -72,17 +72,17 @@
 			},
 			{
 				"name": "Écrasement",
-				"description": "Lorsque vous réussissez une attaque contre une cible, vous pouvez **dépenser un Espoir** pour projeter la cible à portée courte ou la forcer à cocher un Stress."
+				"description": "Lorsque vous réussissez une attaque contre une cible, vous pouvez **dépenser un Espoir** pour projeter la cible à Courte portée ou la forcer à cocher un Stress."
 			}
 		],
 		"specialization": [
 			{
 				"name": "Encerclé",
-				"description": "Lorsque vous faites une attaque avec une arme de mêlée, vous pouvez **dépenser autant d'Espoir que vous le souhaitez** pour cibler un nombre égal de créatures supplémentaires à portée de mêlée."
+				"description": "Lorsque vous faites une attaque avec une arme de mêlée, vous pouvez **dépenser autant d'Espoir que vous le souhaitez** pour cibler un nombre égal de créatures supplémentaires en Mêlée."
 			},
 			{
 				"name": "Œil pour œil",
-				"description": "Une fois par repos, lorsqu'un adversaire à portée de mêlée vous force à cocher un nombre quelconque de Points de vie, vous pouvez **cocher un Stress** pour le forcer à cocher le même nombre de Points de vie."
+				"description": "Une fois par repos, lorsqu'un adversaire en Mêlée vous force à cocher un nombre quelconque de Points de vie, vous pouvez **cocher un Stress** pour le forcer à cocher le même nombre de Points de vie."
 			}
 		],
 		"mastery": [
@@ -111,7 +111,7 @@
 			},
 			{
 				"name": "Canon de concentration",
-				"description": "**Dépensez une Concentration** pour faire un jet d'Instinct contre un adversaire à portée longue. En cas de réussite, infligez **d20+3** dégâts magiques en utilisant votre Compétence."
+				"description": "**Dépensez une Concentration** pour faire un jet d'Instinct contre un adversaire à Longue portée. Sur un succès, infligez **d20+3** dégâts magiques en utilisant votre Compétence."
 			}
 		],
 		"mastery": [
@@ -141,7 +141,7 @@
 		"specialization": [
 			{
 				"name": "Invocation déchirante",
-				"description": "Lorsqu'un adversaire vous cible, vous ou un allié à portée très courte, avec une attaque, vous pouvez **dépenser une Faveur** pour lui donner le désavantage au jet. Si l'adversaire rate le jet, il doit aussi cocher un Stress."
+				"description": "Lorsqu'un adversaire vous cible, vous ou un allié à Très Courte portée, avec une attaque, vous pouvez **dépenser une Faveur** pour lui donner le désavantage au jet. Si l'adversaire rate le jet, il doit aussi cocher un Stress."
 			},
 			{
 				"name": "Réceptacle de dégâts",
@@ -155,7 +155,7 @@
 			},
 			{
 				"name": "Fléau épuisant",
-				"description": "Lorsqu'un adversaire vous cible, vous ou un allié à portée très courte, avec une attaque, vous pouvez **dépenser une Faveur** pour l'_Épuiser_. Dans ce cas, il doit cocher un Stress et vous pouvez effacer un Stress. Tant qu'elle est _Épuisée_, la cible utilise un **d12** au lieu d'un d20 pour ses jets d'attaque (y compris avec avantage ou désavantage) jusqu'à ce qu'elle rate un jet."
+				"description": "Lorsqu'un adversaire vous cible, vous ou un allié à Très Courte portée, avec une attaque, vous pouvez **dépenser une Faveur** pour l'_Épuiser_. Dans ce cas, il doit cocher un Stress et vous pouvez effacer un Stress. Tant qu'elle est _Épuisée_, la cible utilise un **d12** au lieu d'un d20 pour ses jets d'attaque (y compris avec avantage ou désavantage) jusqu'à ce qu'elle rate un jet."
 			}
 		]
 	},
@@ -175,7 +175,7 @@
 		"specialization": [
 			{
 				"name": "Allonge menaçante",
-				"description": "**Dépensez une Faveur** pour augmenter la portée de votre arme principale d'un cran (de mêlée à très courte, ou de très courte à courte, par exemple), jusqu'à un maximum de portée très longue. Cet effet prend fin lorsque vous réussissez une attaque avec cette arme."
+				"description": "**Dépensez une Faveur** pour augmenter la portée de votre arme principale d'un cran (de mêlée à très courte, ou de très courte à courte, par exemple), jusqu'à un maximum de Très Longue portée. Cet effet prend fin lorsque vous réussissez une attaque avec cette arme."
 			},
 			{
 				"name": "Affaiblir mes ennemis",
@@ -189,7 +189,7 @@
 			},
 			{
 				"name": "Courroux d'outre-monde",
-				"description": "Une fois par repos, lorsque vous subissez des dégâts, vous pouvez **dépenser autant de Faveurs que vous le souhaitez** pour lancer autant de dés de patron et cibler un nombre de créatures à portée courte égal au résultat le plus élevé. Chaque cible doit cocher un Point de vie."
+				"description": "Une fois par repos, lorsque vous subissez des dégâts, vous pouvez **dépenser autant de Faveurs que vous le souhaitez** pour lancer autant de dés de patron et cibler un nombre de créatures à Courte portée égal au résultat le plus élevé. Chaque cible doit cocher un Point de vie."
 			}
 		]
 	},
@@ -209,7 +209,7 @@
 		"specialization": [
 			{
 				"name": "Marcher entre les mondes",
-				"description": "Dans un moment de calme, faites un **jet d'incantation (13)**. Une fois par repos, en cas de réussite, vous pouvez **cocher un Stress** pour franchir le voile de la mort et converser avec les esprits des environs. Placez sur cette carte un nombre de jetons égal à votre trait d'incantation et retirez-en un chaque fois qu'un esprit répond à une question. Lorsque le dernier jeton est retiré ou à la fin de la scène, vous revenez dans le Royaume mortel au même endroit que celui que vous avez quitté."
+				"description": "Dans un moment de calme, faites un **jet d'incantation (13)**. Une fois par repos, sur un succès, vous pouvez **cocher un Stress** pour franchir le voile de la mort et converser avec les esprits des environs. Placez sur cette carte un nombre de jetons égal à votre trait d'incantation et retirez-en un chaque fois qu'un esprit répond à une question. Lorsque le dernier jeton est retiré ou à la fin de la scène, vous revenez dans le Royaume mortel au même endroit que celui que vous avez quitté."
 			},
 			{
 				"name": "Malédiction irritante",
@@ -219,7 +219,7 @@
 		"mastery": [
 			{
 				"name": "Cercle de pouvoir",
-				"description": "Une fois par repos, tracez sur le sol un cercle délimitant une zone à portée très courte autour de vous, et placez sur cette carte un nombre de jetons égal à votre trait d'incantation. Tant que vous êtes dans ce cercle, vous et vos alliés gagnez un bonus de +2 aux seuils de dégâts, aux jets d'attaque et à l'Esquive. Retirez un jeton chaque fois que vous ou un allié dans le cercle faites un jet d'action ou esquivez une attaque. Ce sort dure jusqu'à ce que le dernier jeton soit retiré ou que vous quittiez le cercle."
+				"description": "Une fois par repos, tracez sur le sol un cercle délimitant une zone à Très Courte portée autour de vous, et placez sur cette carte un nombre de jetons égal à votre trait d'incantation. Tant que vous êtes dans ce cercle, vous et vos alliés gagnez un bonus de +2 aux seuils de dégâts, aux jets d'attaque et à l'Esquive. Retirez un jeton chaque fois que vous ou un allié dans le cercle faites un jet d'action ou esquivez une attaque. Ce sort dure jusqu'à ce que le dernier jeton soit retiré ou que vous quittiez le cercle."
 			}
 		]
 	},
@@ -228,18 +228,18 @@
 		"foundation": [
 			{
 				"name": "Glamour de la nuit",
-				"description": "Faites un **jet d'incantation (13)** pour vous draper d'un _Glamour_, une façade envoûtante. Tant que vous êtes sous _Glamour_, vous avez l'avantage aux jets qui exploitent votre apparence illusoire. De plus, les adversaires à portée courte doivent cocher un Stress pour vous attaquer.\n\nÀ moins de **cocher un Stress** pour maintenir votre _Glamour_, il se dissipe lorsque vous cochez un Point de vie ou infligez des dégâts."
+				"description": "Faites un **jet d'incantation (13)** pour vous draper d'un _Glamour_, une façade envoûtante. Tant que vous êtes sous _Glamour_, vous avez l'avantage aux jets qui exploitent votre apparence illusoire. De plus, les adversaires à Courte portée doivent cocher un Stress pour vous attaquer.\n\nÀ moins de **cocher un Stress** pour maintenir votre _Glamour_, il se dissipe lorsque vous cochez un Point de vie ou infligez des dégâts."
 			}
 		],
 		"spellcastTrait": "Instinct",
 		"specialization": [
 			{
 				"name": "Rayon de lune",
-				"description": "Une fois par session, vous pouvez faire surgir une colonne de clair de lune qui illumine la zone à portée courte jusqu'à la fin de la scène. Baignés dans ce clair de lune, vous et vos alliés gagnez un bonus de +1 aux **jets d'incantation** et pouvez voir à travers les illusions."
+				"description": "Une fois par session, vous pouvez faire surgir une colonne de clair de lune qui illumine la zone à Courte portée jusqu'à la fin de la scène. Baignés dans ce clair de lune, vous et vos alliés gagnez un bonus de +1 aux **jets d'incantation** et pouvez voir à travers les illusions."
 			},
 			{
 				"name": "Courroux de la pâle lumière",
-				"description": "Lorsqu'une créature _Maudite_ à portée très longue rate une attaque, elle doit cocher un Stress."
+				"description": "Lorsqu'une créature _Maudite_ à Très Longue portée rate une attaque, elle doit cocher un Stress."
 			}
 		],
 		"mastery": [

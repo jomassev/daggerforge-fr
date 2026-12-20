@@ -7,7 +7,7 @@
 			"Tous les Aetheris ont une « aura sacrée » qui peut se manifester volontairement, par exemple lorsqu'ils invoquent leur pouvoir, ou involontairement, par exemple lorsqu'ils ressentent de l'exaltation ou d'autres émotions fortes. Lorsqu'ils font surgir cet éclat, leurs yeux et leur corps peuvent briller, leurs marques peuvent devenir plus visibles ou se déplacer sur leur peau, ou un halo peut apparaître au-dessus ou autour de leur tête. Ces halos sont aussi uniques qu'une empreinte digitale et peuvent présenter des ressemblances avec ceux d'autres membres de la famille. Peut-être en raison de leur lignée angélique, les Aetheris vivent généralement 350 ans et conservent un éclat juvénile même en vieillissant."
 		],
 		"features": [
-			"Aura sacrée : une fois par long repos, lorsqu'un allié à portée courte obtient un résultat avec la Peur, vous pouvez le transformer en résultat avec l'Espoir.",
+			"Aura sacrée : une fois par long repos, lorsqu'un allié à Courte portée obtient un résultat avec la Peur, vous pouvez le transformer en résultat avec l'Espoir.",
 			"Ailes célestes : vous avez des ailes qui vous permettent de voler. Une fois par scène en vol, vous pouvez **dépenser un Espoir** au lieu de cocher un emplacement d'armure."
 		]
 	},
@@ -42,8 +42,8 @@
 			"Les Gnomes sont généralement de petits humanoïdes à la tête conique, capables de se téléporter sur de courtes distances. Si le Gnome moyen mesure environ 3 pieds, ses bras proportionnellement longs et ses grandes mains lui donnent une allonge étendue pour sa taille. En revanche, leur charpente carrée s'accompagne d'un torse et de jambes plus courts. Outre ces caractéristiques, les Gnomes se reconnaissent facilement à leurs oreilles doucement pointues et à leurs grands yeux. Leur tête est grande, et sa forme conique varie selon les familles. Les Gnomes héritent aussi de leurs parents leur capacité de téléportation mineure, chaque famille présentant ses propres manifestations lorsqu'elle disparaît et réapparaît. Ces effets peuvent comprendre de petits nuages de fumée, des particules de lumière, ou simplement l'impression de s'évaporer dans l'air. Les Gnomes saisissent et tiennent des objets dès leur plus jeune âge, et leurs mains restent adroites tout au long de leur vie de 200 ans, même lorsque leur corps a ralenti avec l'âge."
 		],
 		"features": [
-			"Doigts agiles : lorsque vous faites un jet de Finesse, vous pouvez **dépenser 2 Espoir** pour relancer votre dé d'Espoir.",
-			"Pas scintillant : une fois par scène, vous pouvez vous téléporter vers un autre point que vous voyez à portée longue."
+			"Doigts agiles : lorsque vous faites un jet de Finesse, vous pouvez **dépenser 2 Espoirs** pour relancer votre dé d'Espoir.",
+			"Pas scintillant : une fois par scène, vous pouvez vous téléporter vers un autre point que vous voyez à Longue portée."
 		]
 	},
 	{
@@ -54,8 +54,8 @@
 			"Les membres du Peuple du ciel naissent sous forme de volutes d'air ou de petits nuages, souvent difficiles à voir et à tenir. Tant qu'ils n'ont pas mûri et ne sont pas devenus plus solides, on les garde dans des bocaux et autres récipients du même genre. Bien que leur apparence devienne plus humanoïde durant l'adolescence, leur corps reste souple, et certains adultes peuvent ajuster leur forme tout au long de leur vie, au prix de temps et d'efforts. Ils vivent environ 300 ans, et lorsqu'ils rendent leur dernier souffle, ils se dissipent dans l'air."
 		],
 		"features": [
-			"Rafale : **cochez un Stress** pour faire surgir une bourrasque qui vous emporte, vous ou un allié à portée très courte, jusqu'à portée très longue. De plus, vous pouvez toujours contrôler la vitesse de votre chute.",
-			"Œil du cyclone : **dépensez 2 Espoir** pour accorder à vous-même ou à un allié à portée de mêlée un bonus de +1 à l'Esquive jusqu'à ce que vous subissiez des dégâts graves ou que vous utilisiez de nouveau cette capacité."
+			"Rafale : **cochez un Stress** pour faire surgir une bourrasque qui vous emporte, vous ou un allié à Très Courte portée, jusqu'à Très Longue portée. De plus, vous pouvez toujours contrôler la vitesse de votre chute.",
+			"Œil du cyclone : **dépensez 2 Espoirs** pour accorder à vous-même ou à un allié en Mêlée un bonus de +1 à l'Esquive jusqu'à ce que vous subissiez des dégâts graves ou que vous utilisiez de nouveau cette capacité."
 		]
 	},
 	{
@@ -67,7 +67,7 @@
 		],
 		"features": [
 			"Amphibie : vous pouvez respirer et vous déplacer naturellement sous l'eau.",
-			"Source de vie : une fois par repos, lorsque vous avez accès à une petite quantité d'eau, vous pouvez **cocher un Stress** pour effacer un Point de vie de vous-même ou d'un allié à portée très courte."
+			"Source de vie : une fois par repos, lorsque vous avez accès à une petite quantité d'eau, vous pouvez **cocher un Stress** pour effacer un Point de vie de vous-même ou d'un allié à Très Courte portée."
 		]
 	}
 ]

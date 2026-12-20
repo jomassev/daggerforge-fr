@@ -6,7 +6,7 @@
 			"Les assassins sont des maîtres de l'art d'infliger des blessures mortelles par des frappes précises. Contrairement à ceux pour qui la violence n'est qu'un moyen, les assassins font de la mort un métier. Beaucoup de membres de cette classe estiment que leur art est honorable, voire sacré, et certains rejoignent des guildes pour perfectionner leur savoir-faire, définir leurs convictions et gagner de l'argent. Des gens de tous horizons engagent des assassins pour leurs talents : souverains puissants cherchant à éviter une guerre totale, chefs d'entreprise désireux d'éliminer la concurrence, et même gens ordinaires espérant régler une vengeance. Souvent, l'assassin est le dernier recours pour tuer ceux que l'on croyait jusque-là impossibles à tuer. Si certains de ces professionnels de la mort anéantiront quiconque se trouve sur leur chemin pour de bonnes raisons ou pour le bon prix, d'autres suivent un code moral strict ou des règles personnelles qui dictent leurs cibles. Ceux qui deviennent la cible d'un assassin peuvent se compter parmi les morts."
 		],
 		"items": "Une liste de noms dont plusieurs sont rayés, ou une lame rouillée gravée d'un insigne",
-		"hopeFeature": "Détermination mortelle : **dépensez 3 Espoir** pour effacer 2 Stress.",
+		"hopeFeature": "Détermination mortelle : **dépensez 3 Espoirs** pour effacer 2 Stress.",
 		"classFeatures": [
 			{
 				"name": "Condamné à mort",
@@ -35,7 +35,7 @@
 			"Experts du combat à mains nues, les bagarreurs transforment leur corps en armes mortelles. Qu'ils aient appris par un entraînement formel, auprès d'un mentor, ou combat après combat, le processus est toujours rigoureux, car les bagarreurs développent leur corps et leur esprit pour qu'ils agissent comme un seul. Les bagarreurs sont appréciés pour leur puissance et leur polyvalence et rejoignent généralement un groupe ou une cause lorsque le besoin ou l'envie s'en fait sentir. Puisque leur corps est leur arme la plus redoutable, ils cherchent en général de nouveaux défis ou des partenaires d'entraînement réguliers afin d'entretenir leurs talents et d'ajouter de nouvelles techniques à leur répertoire. Bien qu'ils puissent paraître inoffensifs à ceux qui ont l'habitude d'ennemis armés jusqu'aux dents, les bagarreurs accomplissent souvent plus à mains nues qu'un soldat moyen avec une épée."
 		],
 		"items": "Des bandages de main offerts par un mentor ou un livre sur votre passe-temps secret",
-		"hopeFeature": "Se mettre en garde : **dépensez 3 Espoir** pour intimider une cible à portée courte, la rendant temporairement _Vulnérable_.",
+		"hopeFeature": "Se mettre en garde : **dépensez 3 Espoirs** pour intimider une cible à Courte portée, la rendant temporairement _Vulnérable_.",
 		"classFeatures": [
 			{
 				"name": "Je suis l'arme",
@@ -64,7 +64,7 @@
 			"Ceux qui ont échangé leur vie, voire leur âme, auprès d'un patron venu d'ailleurs contre un pouvoir extraordinaire sont appelés occultistes. Souvent, ces mortels ont atteint un point de désespoir qui les pousse à ce sacrifice : ils espèrent se protéger eux-mêmes ou protéger un être cher, aider leur communauté, chercher vengeance, accroître leur statut ou servir autrement leurs ambitions. Les puissantes entités qu'ils implorent sont aussi variées que les occultistes eux-mêmes : dieux, esprits, démons ou autres êtres inconnus même du mortel qui conclut le pacte. Chaque entité possède sa propre sphère d'influence qui définit son pouvoir surnaturel, et celles qui collectionnent les âmes sont rarement réputées pour leur bienveillance. Le pouvoir d'un occultiste se définit donc par la relation qu'il entretient avec son bienfaiteur. Malgré leur magie terrifiante, les occultistes peuvent découvrir que quelqu'un ou quelque chose d'autre tire leurs ficelles."
 		],
 		"items": "Une sculpture symbolisant votre patron ou une bague que vous ne pouvez pas retirer",
-		"hopeFeature": "Bienfait du patron : lorsque vous ratez un jet, vous pouvez **dépenser 3 Espoir** pour le relancer avec avantage.",
+		"hopeFeature": "Bienfait du patron : lorsque vous ratez un jet, vous pouvez **dépenser 3 Espoirs** pour le relancer avec avantage.",
 		"classFeatures": [
 			{
 				"name": "Pacte du patron",
@@ -93,11 +93,11 @@
 			"Les sorcières sont des praticiennes de la magie qui communient avec les forces de la nature et avec des entités de royaumes lointains. Ces lanceuses de sorts appellent le pouvoir par le savoir-faire, mêlant le tangible et l'éphémère en lançant des sorts, en murmurant des incantations, en créant des talismans, en tissant des illusions et en entretenant d'autres pratiques personnelles. Elles peuvent protéger leurs alliés et nuire à leurs ennemis en invoquant de puissantes forces qui les dépassent : êtres surnaturels tels que des ancêtres, des divinités ou des aspects de la nature. Souvent, leur savoir magique leur est transmis par ces entités ou par de nombreuses générations de praticiennes réunies en petits groupes appelés cercles. Les sorcières sont fréquemment craintes et incomprises, car leurs méthodes peuvent paraître mystérieuses, étranges, voire macabres aux non-initiés. Quelle que soit la voie qu'elle emprunte, une sorcière foule sans crainte la frontière entre lumière et ombre."
 		],
 		"items": "Un petit animal de compagnie inoffensif ou une pierre de divination",
-		"hopeFeature": "Charme de la sorcière : lorsque vous ou un allié à portée longue ratez un jet d'action, vous pouvez **dépenser 3 Espoir** pour le transformer en réussite avec la Peur.",
+		"hopeFeature": "Charme de la sorcière : lorsque vous ou un allié à Longue portée ratez un jet d'action, vous pouvez **dépenser 3 Espoirs** pour le transformer en réussite avec la Peur.",
 		"classFeatures": [
 			{
 				"name": "Maléfice",
-				"description": "**Cochez un Stress** pour _Maudire_ temporairement une cible à portée longue. Tant qu'elle est _Maudite_, la cible subit un malus à ses jets de dégâts et à sa Difficulté égal à votre rang. Le nombre maximal de créatures que vous pouvez _Maudire_ à la fois est égal à votre trait d'incantation."
+				"description": "**Cochez un Stress** pour _Maudire_ temporairement une cible à Longue portée. Tant qu'elle est _Maudite_, la cible subit un malus à ses jets de dégâts et à sa Difficulté égal à votre rang. Le nombre maximal de créatures que vous pouvez _Maudire_ à la fois est égal à votre trait d'incantation."
 			},
 			{
 				"name": "Communion",
