@@ -1,0 +1,1198 @@
+{
+	"weapons": [
+		{
+			"id": "WP001",
+			"name": "Gantelets arcaniques",
+			"feature": null
+		},
+		{
+			"id": "WP002",
+			"name": "Gantelets arcaniques (améliorés)",
+			"feature": null
+		},
+		{
+			"id": "WP003",
+			"name": "Gantelets arcaniques (avancés)",
+			"feature": null
+		},
+		{
+			"id": "WP004",
+			"name": "Gantelets arcaniques (légendaires)",
+			"feature": null
+		},
+		{
+			"id": "WP005",
+			"name": "Hache de guerre",
+			"feature": null
+		},
+		{
+			"id": "WP006",
+			"name": "Hache de guerre (améliorée)",
+			"feature": null
+		},
+		{
+			"id": "WP007",
+			"name": "Hache de guerre (avancée)",
+			"feature": null
+		},
+		{
+			"id": "WP008",
+			"name": "Hache de guerre (légendaire)",
+			"feature": null
+		},
+		{
+			"id": "WP009",
+			"name": "Épée large",
+			"feature": "Fiable : +1 aux jets d'attaque"
+		},
+		{
+			"id": "WP010",
+			"name": "Épée large (améliorée)",
+			"feature": "Fiable : +1 aux jets d'attaque"
+		},
+		{
+			"id": "WP011",
+			"name": "Épée large (avancée)",
+			"feature": "Fiable : +1 aux jets d'attaque"
+		},
+		{
+			"id": "WP012",
+			"name": "Épée large (légendaire)",
+			"feature": "Fiable : +1 aux jets d'attaque"
+		},
+		{
+			"id": "WP013",
+			"name": "Arbalète",
+			"feature": null
+		},
+		{
+			"id": "WP014",
+			"name": "Arbalète (améliorée)",
+			"feature": null
+		},
+		{
+			"id": "WP015",
+			"name": "Arbalète (avancée)",
+			"feature": null
+		},
+		{
+			"id": "WP016",
+			"name": "Arbalète (légendaire)",
+			"feature": null
+		},
+		{
+			"id": "WP017",
+			"name": "Coutelas",
+			"feature": null
+		},
+		{
+			"id": "WP018",
+			"name": "Coutelas (amélioré)",
+			"feature": null
+		},
+		{
+			"id": "WP019",
+			"name": "Coutelas (avancé)",
+			"feature": null
+		},
+		{
+			"id": "WP020",
+			"name": "Coutelas (légendaire)",
+			"feature": null
+		},
+		{
+			"id": "WP021",
+			"name": "Dague",
+			"feature": null
+		},
+		{
+			"id": "WP022",
+			"name": "Dague (améliorée)",
+			"feature": null
+		},
+		{
+			"id": "WP023",
+			"name": "Dague (avancée)",
+			"feature": null
+		},
+		{
+			"id": "WP024",
+			"name": "Dague (légendaire)",
+			"feature": null
+		},
+		{
+			"id": "WP025",
+			"name": "Bâton double",
+			"feature": null
+		},
+		{
+			"id": "WP026",
+			"name": "Bâton double (amélioré)",
+			"feature": null
+		},
+		{
+			"id": "WP027",
+			"name": "Bâton double (avancé)",
+			"feature": null
+		},
+		{
+			"id": "WP028",
+			"name": "Bâton double (légendaire)",
+			"feature": null
+		},
+		{
+			"id": "WP029",
+			"name": "Anneaux lumineux",
+			"feature": null
+		},
+		{
+			"id": "WP030",
+			"name": "Anneaux lumineux (améliorés)",
+			"feature": null
+		},
+		{
+			"id": "WP031",
+			"name": "Anneaux lumineux (avancés)",
+			"feature": null
+		},
+		{
+			"id": "WP032",
+			"name": "Anneaux lumineux (légendaires)",
+			"feature": null
+		},
+		{
+			"id": "WP033",
+			"name": "Grand bâton",
+			"feature": "Puissant : en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+		},
+		{
+			"id": "WP034",
+			"name": "Grand bâton (amélioré)",
+			"feature": "Puissant : en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+		},
+		{
+			"id": "WP035",
+			"name": "Grand bâton (avancé)",
+			"feature": "Puissant : en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+		},
+		{
+			"id": "WP036",
+			"name": "Grand bâton (légendaire)",
+			"feature": "Puissant : en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+		},
+		{
+			"id": "WP037",
+			"name": "Espadon",
+			"feature": "Massif : -1 à l'Esquive ; en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+		},
+		{
+			"id": "WP038",
+			"name": "Espadon (amélioré)",
+			"feature": "Massif : -1 à l'Esquive ; en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+		},
+		{
+			"id": "WP039",
+			"name": "Espadon (avancé)",
+			"feature": "Massif : -1 à l'Esquive ; en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+		},
+		{
+			"id": "WP040",
+			"name": "Espadon (légendaire)",
+			"feature": "Massif : -1 à l'Esquive ; en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+		},
+		{
+			"id": "WP041",
+			"name": "Hallebarde",
+			"feature": "Encombrant : -1 à la Finesse"
+		},
+		{
+			"id": "WP042",
+			"name": "Hallebarde (améliorée)",
+			"feature": "Encombrant : -1 à la Finesse"
+		},
+		{
+			"id": "WP043",
+			"name": "Hallebarde (avancée)",
+			"feature": "Encombrant : -1 à la Finesse"
+		},
+		{
+			"id": "WP044",
+			"name": "Hallebarde (légendaire)",
+			"feature": "Encombrant : -1 à la Finesse"
+		},
+		{
+			"id": "WP045",
+			"name": "Hache consacrée",
+			"feature": null
+		},
+		{
+			"id": "WP046",
+			"name": "Hache consacrée (améliorée)",
+			"feature": null
+		},
+		{
+			"id": "WP047",
+			"name": "Hache consacrée (avancée)",
+			"feature": null
+		},
+		{
+			"id": "WP048",
+			"name": "Hache consacrée (légendaire)",
+			"feature": null
+		},
+		{
+			"id": "WP049",
+			"name": "Runes de main",
+			"feature": null
+		},
+		{
+			"id": "WP050",
+			"name": "Runes de main (améliorées)",
+			"feature": null
+		},
+		{
+			"id": "WP051",
+			"name": "Runes de main (avancées)",
+			"feature": null
+		},
+		{
+			"id": "WP052",
+			"name": "Runes de main (légendaires)",
+			"feature": null
+		},
+		{
+			"id": "WP053",
+			"name": "Arc long",
+			"feature": "Encombrant : -1 à la Finesse"
+		},
+		{
+			"id": "WP054",
+			"name": "Arc long (amélioré)",
+			"feature": "Encombrant : -1 à la Finesse"
+		},
+		{
+			"id": "WP055",
+			"name": "Arc long (avancé)",
+			"feature": "Encombrant : -1 à la Finesse"
+		},
+		{
+			"id": "WP056",
+			"name": "Arc long (légendaire)",
+			"feature": "Encombrant : -1 à la Finesse"
+		},
+		{
+			"id": "WP057",
+			"name": "Épée longue",
+			"feature": null
+		},
+		{
+			"id": "WP058",
+			"name": "Épée longue (améliorée)",
+			"feature": null
+		},
+		{
+			"id": "WP059",
+			"name": "Épée longue (avancée)",
+			"feature": null
+		},
+		{
+			"id": "WP060",
+			"name": "Épée longue (légendaire)",
+			"feature": null
+		},
+		{
+			"id": "WP061",
+			"name": "Masse d'armes",
+			"feature": null
+		},
+		{
+			"id": "WP062",
+			"name": "Masse d'armes (améliorée)",
+			"feature": null
+		},
+		{
+			"id": "WP063",
+			"name": "Masse d'armes (avancée)",
+			"feature": null
+		},
+		{
+			"id": "WP064",
+			"name": "Masse d'armes (légendaire)",
+			"feature": null
+		},
+		{
+			"id": "WP065",
+			"name": "Bâton de combat",
+			"feature": null
+		},
+		{
+			"id": "WP066",
+			"name": "Bâton de combat (amélioré)",
+			"feature": null
+		},
+		{
+			"id": "WP067",
+			"name": "Bâton de combat (avancé)",
+			"feature": null
+		},
+		{
+			"id": "WP068",
+			"name": "Bâton de combat (légendaire)",
+			"feature": null
+		},
+		{
+			"id": "WP069",
+			"name": "Rapière",
+			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée"
+		},
+		{
+			"id": "WP070",
+			"name": "Rapière (améliorée)",
+			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée"
+		},
+		{
+			"id": "WP071",
+			"name": "Rapière (avancée)",
+			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée"
+		},
+		{
+			"id": "WP072",
+			"name": "Rapière (légendaire)",
+			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée"
+		},
+		{
+			"id": "WP073",
+			"name": "Lame boomerang",
+			"feature": "Retour : lorsque cette arme est lancée à portée, elle réapparaît dans votre main juste après l'attaque"
+		},
+		{
+			"id": "WP074",
+			"name": "Lame boomerang (améliorée)",
+			"feature": "Retour : lorsque cette arme est lancée à portée, elle réapparaît dans votre main juste après l'attaque"
+		},
+		{
+			"id": "WP075",
+			"name": "Lame boomerang (avancée)",
+			"feature": "Retour : lorsque cette arme est lancée à portée, elle réapparaît dans votre main juste après l'attaque"
+		},
+		{
+			"id": "WP076",
+			"name": "Lame boomerang (légendaire)",
+			"feature": "Retour : lorsque cette arme est lancée à portée, elle réapparaît dans votre main juste après l'attaque"
+		},
+		{
+			"id": "WP077",
+			"name": "Sceptre",
+			"feature": "Polyvalent : utilisable aussi avec Présence, Mêlée, d8"
+		},
+		{
+			"id": "WP078",
+			"name": "Sceptre (amélioré)",
+			"feature": "Polyvalent : utilisable aussi avec Présence, Mêlée, d8+3"
+		},
+		{
+			"id": "WP079",
+			"name": "Sceptre (avancé)",
+			"feature": "Polyvalent : utilisable aussi avec Présence, Mêlée, d8+4"
+		},
+		{
+			"id": "WP080",
+			"name": "Sceptre (légendaire)",
+			"feature": "Polyvalent : utilisable aussi avec Présence, Mêlée, d8+6"
+		},
+		{
+			"id": "WP081",
+			"name": "Arc court",
+			"feature": null
+		},
+		{
+			"id": "WP082",
+			"name": "Arc court (amélioré)",
+			"feature": null
+		},
+		{
+			"id": "WP083",
+			"name": "Arc court (avancé)",
+			"feature": null
+		},
+		{
+			"id": "WP084",
+			"name": "Arc court (légendaire)",
+			"feature": null
+		},
+		{
+			"id": "WP085",
+			"name": "Bâton court",
+			"feature": null
+		},
+		{
+			"id": "WP086",
+			"name": "Bâton court (amélioré)",
+			"feature": null
+		},
+		{
+			"id": "WP087",
+			"name": "Bâton court (avancé)",
+			"feature": null
+		},
+		{
+			"id": "WP088",
+			"name": "Bâton court (légendaire)",
+			"feature": null
+		},
+		{
+			"id": "WP089",
+			"name": "Lance",
+			"feature": null
+		},
+		{
+			"id": "WP090",
+			"name": "Lance (améliorée)",
+			"feature": null
+		},
+		{
+			"id": "WP091",
+			"name": "Lance (avancée)",
+			"feature": null
+		},
+		{
+			"id": "WP092",
+			"name": "Lance (légendaire)",
+			"feature": null
+		},
+		{
+			"id": "WP093",
+			"name": "Baguette",
+			"feature": null
+		},
+		{
+			"id": "WP094",
+			"name": "Baguette (améliorée)",
+			"feature": null
+		},
+		{
+			"id": "WP095",
+			"name": "Baguette (avancée)",
+			"feature": null
+		},
+		{
+			"id": "WP096",
+			"name": "Baguette (légendaire)",
+			"feature": null
+		},
+		{
+			"id": "WP097",
+			"name": "Marteau de guerre",
+			"feature": "Lourd : -1 à l'Esquive"
+		},
+		{
+			"id": "WP098",
+			"name": "Marteau de guerre (amélioré)",
+			"feature": "Lourd : -1 à l'Esquive"
+		},
+		{
+			"id": "WP099",
+			"name": "Marteau de guerre (avancé)",
+			"feature": "Lourd : -1 à l'Esquive"
+		},
+		{
+			"id": "WP100",
+			"name": "Marteau de guerre (légendaire)",
+			"feature": "Lourd : -1 à l'Esquive"
+		},
+		{
+			"id": "WP101",
+			"name": "Grappin",
+			"feature": "À crochet : en cas d'attaque réussie, vous pouvez attirer la cible en Mêlée"
+		},
+		{
+			"id": "WP102",
+			"name": "Grappin (amélioré)",
+			"feature": "À crochet : en cas d'attaque réussie, vous pouvez attirer la cible en Mêlée"
+		},
+		{
+			"id": "WP103",
+			"name": "Grappin (avancé)",
+			"feature": "À crochet : en cas d'attaque réussie, vous pouvez attirer la cible en Mêlée"
+		},
+		{
+			"id": "WP104",
+			"name": "Grappin (légendaire)",
+			"feature": "À crochet : en cas d'attaque réussie, vous pouvez attirer la cible en Mêlée"
+		},
+		{
+			"id": "WP105",
+			"name": "Arbalète de poing",
+			"feature": null
+		},
+		{
+			"id": "WP106",
+			"name": "Arbalète de poing (améliorée)",
+			"feature": null
+		},
+		{
+			"id": "WP107",
+			"name": "Arbalète de poing (avancée)",
+			"feature": null
+		},
+		{
+			"id": "WP108",
+			"name": "Arbalète de poing (légendaire)",
+			"feature": null
+		},
+		{
+			"id": "WP109",
+			"name": "Bouclier rond",
+			"feature": "Protecteur : +1 à la valeur d'armure"
+		},
+		{
+			"id": "WP110",
+			"name": "Bouclier rond (amélioré)",
+			"feature": "Protecteur : +2 à la valeur d'armure"
+		},
+		{
+			"id": "WP111",
+			"name": "Bouclier rond (avancé)",
+			"feature": "Protecteur : +3 à la valeur d'armure"
+		},
+		{
+			"id": "WP112",
+			"name": "Bouclier rond (légendaire)",
+			"feature": "Protecteur : +4 à la valeur d'armure"
+		},
+		{
+			"id": "WP113",
+			"name": "Épée courte",
+			"feature": "Jumelé : +2 aux dégâts de l'arme principale contre les cibles en Mêlée"
+		},
+		{
+			"id": "WP114",
+			"name": "Épée courte (améliorée)",
+			"feature": "Jumelé : +3 aux dégâts de l'arme principale"
+		},
+		{
+			"id": "WP115",
+			"name": "Épée courte (avancée)",
+			"feature": "Jumelé : +4 aux dégâts de l'arme principale"
+		},
+		{
+			"id": "WP116",
+			"name": "Épée courte (légendaire)",
+			"feature": "Jumelé : +5 aux dégâts de l'arme principale"
+		},
+		{
+			"id": "WP117",
+			"name": "Petite dague",
+			"feature": "Jumelé : +2 aux dégâts de l'arme principale"
+		},
+		{
+			"id": "WP118",
+			"name": "Petite dague (améliorée)",
+			"feature": "Jumelé : +3 aux dégâts de l'arme principale"
+		},
+		{
+			"id": "WP119",
+			"name": "Petite dague (avancée)",
+			"feature": "Jumelé : +4 aux dégâts de l'arme principale"
+		},
+		{
+			"id": "WP120",
+			"name": "Petite dague (légendaire)",
+			"feature": "Jumelé : +5 aux dégâts de l'arme principale"
+		},
+		{
+			"id": "WP121",
+			"name": "Pavois",
+			"feature": "Barrière : +2 à la valeur d'armure ; -1 à l'Esquive"
+		},
+		{
+			"id": "WP122",
+			"name": "Pavois (amélioré)",
+			"feature": "Barrière : +3 à la valeur d'armure ; -1 à l'Esquive"
+		},
+		{
+			"id": "WP123",
+			"name": "Pavois (avancé)",
+			"feature": "Barrière : +4 à la valeur d'armure ; -1 à l'Esquive"
+		},
+		{
+			"id": "WP124",
+			"name": "Pavois (légendaire)",
+			"feature": "Barrière : +5 à la valeur d'armure ; -1 à l'Esquive"
+		},
+		{
+			"id": "WP125",
+			"name": "Fouet",
+			"feature": "Sursaut : cochez un Stress pour faire claquer le fouet et repousser tous les adversaires en Mêlée jusqu'à Courte portée"
+		},
+		{
+			"id": "WP126",
+			"name": "Fouet (amélioré)",
+			"feature": "Sursaut : cochez un Stress pour faire claquer le fouet et repousser tous les adversaires en Mêlée jusqu'à Courte portée"
+		},
+		{
+			"id": "WP127",
+			"name": "Fouet (avancé)",
+			"feature": "Sursaut : cochez un Stress pour faire claquer le fouet et repousser tous les adversaires en Mêlée jusqu'à Courte portée"
+		},
+		{
+			"id": "WP128",
+			"name": "Fouet (légendaire)",
+			"feature": "Sursaut : cochez un Stress pour faire claquer le fouet et repousser tous les adversaires en Mêlée jusqu'à Courte portée"
+		},
+		{
+			"id": "WP129",
+			"name": "Arc d'Aantari",
+			"feature": "Fiable : +1 aux jets d'attaque"
+		},
+		{
+			"id": "WP130",
+			"name": "Hache de Fortunis",
+			"feature": "Chanceux : en cas d'attaque ratée, vous pouvez cocher un Stress pour relancer votre attaque"
+		},
+		{
+			"id": "WP131",
+			"name": "Revolver à poudre noire",
+			"feature": "Rechargement : après une attaque, lancez un d6. Sur un 1, vous devez cocher un Stress pour recharger avant de tirer à nouveau"
+		},
+		{
+			"id": "WP132",
+			"name": "Fouet à lames",
+			"feature": "Rapide : cochez un Stress pour cibler une autre créature à portée"
+		},
+		{
+			"id": "WP133",
+			"name": "Anlace bénie",
+			"feature": "Guérison : pendant un temps mort, effacez automatiquement un PB"
+		},
+		{
+			"id": "WP134",
+			"name": "Bâton de sang",
+			"feature": "Douloureux : à chaque attaque réussie, vous devez cocher un Stress"
+		},
+		{
+			"id": "WP135",
+			"name": "Tromblon",
+			"feature": "Rechargement : après une attaque, lancez un d6. Sur un 1, vous devez cocher un Stress pour recharger"
+		},
+		{
+			"id": "WP136",
+			"name": "Bouclier de bravoure",
+			"feature": "Abri : quand vous cochez un emplacement d'armure, cela réduit les dégâts pour vous et pour tous les alliés en Mêlée qui ont subi les mêmes dégâts"
+		},
+		{
+			"id": "WP137",
+			"name": "Épée de bravoure",
+			"feature": "Brave : -1 à l'Esquive ; +3 au seuil de dégâts graves"
+		},
+		{
+			"id": "WP138",
+			"name": "Targe",
+			"feature": "Déviation : quand on vous attaque, cochez un emplacement d'armure pour gagner un bonus à l'Esquive égal à votre valeur d'armure"
+		},
+		{
+			"id": "WP139",
+			"name": "Épée d'incantation",
+			"feature": "Polyvalent : utilisable aussi avec Savoir, Longue, d6+3"
+		},
+		{
+			"id": "WP140",
+			"name": "Dague courbe",
+			"feature": "Dentelé : quand vous obtenez un 1 sur un dé de dégâts, il inflige 8 dégâts à la place"
+		},
+		{
+			"id": "WP141",
+			"name": "Dague dévorante",
+			"feature": "Effrayant : en cas d'attaque réussie, la cible doit cocher un Stress"
+		},
+		{
+			"id": "WP142",
+			"name": "Double fléau",
+			"feature": "Puissant : en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+		},
+		{
+			"id": "WP143",
+			"name": "Épée à double lame",
+			"feature": "Rapide : cochez un Stress pour cibler une autre créature à portée"
+		},
+		{
+			"id": "WP144",
+			"name": "Lame de l'ego",
+			"feature": "Prétentieux : vous devez avoir une Présence de 0 ou moins pour utiliser cette arme"
+		},
+		{
+			"id": "WP145",
+			"name": "Arc des anciens",
+			"feature": "Puissant : en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+		},
+		{
+			"id": "WP146",
+			"name": "Arme d'hast allongée",
+			"feature": "Long : l'attaque de cette arme cible tous les adversaires alignés à portée"
+		},
+		{
+			"id": "WP147",
+			"name": "Arc de crin fin",
+			"feature": "Fiable : +1 aux jets d'attaque"
+		},
+		{
+			"id": "WP148",
+			"name": "Bâton de feu",
+			"feature": "Brûlant : quand vous obtenez un 6 sur un dé de dégâts, la cible doit cocher un Stress"
+		},
+		{
+			"id": "WP149",
+			"name": "Lame de volcillant",
+			"feature": "Aile acérée : gagnez un bonus aux jets de dégâts égal à votre Agilité"
+		},
+		{
+			"id": "WP150",
+			"name": "Éclats de lame flottants",
+			"feature": "Puissant : en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+		},
+		{
+			"id": "WP151",
+			"name": "Gants de fusion",
+			"feature": "Lié : gagnez un bonus aux jets de dégâts égal à votre niveau"
+		},
+		{
+			"id": "WP152",
+			"name": "Lame fantôme",
+			"feature": "Surnaturel : en cas d'attaque réussie, vous pouvez infliger des dégâts physiques ou magiques"
+		},
+		{
+			"id": "WP153",
+			"name": "Arc doré",
+			"feature": "Autocorrecteur : quand vous obtenez un 1 sur un dé de dégâts, il inflige 6 dégâts à la place"
+		},
+		{
+			"id": "WP154",
+			"name": "Fauchon doré",
+			"feature": "Puissant : en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+		},
+		{
+			"id": "WP155",
+			"name": "Grand arc",
+			"feature": "Puissant : en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+		},
+		{
+			"id": "WP156",
+			"name": "Marteau d'Exota",
+			"feature": "Éruptif : en cas d'attaque réussie, tous les autres adversaires à Très Courte portée doivent réussir un jet de réaction (14) ou subir la moitié des dégâts"
+		},
+		{
+			"id": "WP157",
+			"name": "Marteau du courroux",
+			"feature": "Dévastateur : avant un jet d'attaque, cochez un Stress pour utiliser un d20 comme dé de dégâts"
+		},
+		{
+			"id": "WP158",
+			"name": "Canon de poing",
+			"feature": "Rechargement : après une attaque, lancez un d6. Sur un 1, cochez un Stress pour recharger"
+		},
+		{
+			"id": "WP159",
+			"name": "Fronde à main",
+			"feature": "Polyvalent : utilisable aussi avec Finesse, Courte, d8+4"
+		},
+		{
+			"id": "WP160",
+			"name": "Fusil d'Ilmari",
+			"feature": "Rechargement : après une attaque, lancez un d6. Sur un 1, cochez un Stress pour recharger"
+		},
+		{
+			"id": "WP161",
+			"name": "Gantelet d'impact",
+			"feature": "Percutant : en cas d'attaque réussie, dépensez un Espoir pour repousser la cible à Longue portée"
+		},
+		{
+			"id": "WP162",
+			"name": "Bâton des gardiens",
+			"feature": "Fiable : +1 aux jets d'attaque"
+		},
+		{
+			"id": "WP163",
+			"name": "Lames de poing",
+			"feature": "Brutal : quand vous obtenez la valeur maximale sur un dé de dégâts, lancez un dé de dégâts supplémentaire"
+		},
+		{
+			"id": "WP164",
+			"name": "Griffes de poing",
+			"feature": "Double effet : quand vous attaquez avec votre arme principale, vous pouvez infliger des dégâts à une autre cible en Mêlée"
+		},
+		{
+			"id": "WP165",
+			"name": "Hache labrys",
+			"feature": "Protecteur : +1 à la valeur d'armure"
+		},
+		{
+			"id": "WP166",
+			"name": "Orbe de mage",
+			"feature": "Puissant : en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+		},
+		{
+			"id": "WP167",
+			"name": "Revolver du magus",
+			"feature": "Rechargement : après une attaque, lancez un d6. Sur un 1, cochez un Stress pour recharger"
+		},
+		{
+			"id": "WP168",
+			"name": "Coutelas de Méridien",
+			"feature": "Duel : quand aucune autre créature ne se trouve à Courte portée de la cible, vous avez l'avantage aux jets d'attaque contre elle"
+		},
+		{
+			"id": "WP169",
+			"name": "Faux de Midas",
+			"feature": "Cupide : dépensez une poignée d'or pour gagner un bonus de +1 à la Compétence sur un jet de dégâts"
+		},
+		{
+			"id": "WP170",
+			"name": "Dague de parade",
+			"feature": "Parade : quand on vous attaque, lancez les dés de dégâts de cette arme ; les valeurs de dés identiques sont retirées des dégâts de l'attaquant avant le total"
+		},
+		{
+			"id": "WP171",
+			"name": "Gantelet motorisé",
+			"feature": "Chargé : cochez un Stress pour gagner un bonus de +1 à la Compétence lors d'une attaque avec l'arme principale"
+		},
+		{
+			"id": "WP172",
+			"name": "Éclat d'amorce",
+			"feature": "Verrouillé : en cas d'attaque réussie, votre prochaine attaque avec votre arme principale contre la même cible réussit automatiquement"
+		},
+		{
+			"id": "WP173",
+			"name": "Sabre rétractable",
+			"feature": "Rétractable : la lame peut se dissimuler dans la poignée pour éviter d'être repérée"
+		},
+		{
+			"id": "WP174",
+			"name": "Hache boomerang",
+			"feature": "Retour : lorsqu'elle est lancée à portée, elle réapparaît dans votre main juste après l'attaque"
+		},
+		{
+			"id": "WP175",
+			"name": "Haches ricochet",
+			"feature": "Rebondissant : cochez un Stress ou plus pour toucher autant de cibles supplémentaires à portée"
+		},
+		{
+			"id": "WP176",
+			"name": "Runes de ruine",
+			"feature": "Douloureux : à chaque attaque réussie, vous devez cocher un Stress"
+		},
+		{
+			"id": "WP177",
+			"name": "Sceptre d'Elias",
+			"feature": "Revigorant : en cas d'attaque réussie, lancez un d4 ; sur un 4, effacez un Stress"
+		},
+		{
+			"id": "WP178",
+			"name": "Gantelets siphonneurs",
+			"feature": "Vampirique : en cas d'attaque réussie, lancez un d6 ; sur un 6, effacez un PB ou un Stress"
+		},
+		{
+			"id": "WP179",
+			"name": "Hache-masse",
+			"feature": "Destructeur : -1 à l'Agilité ; en cas d'attaque réussie, tous les adversaires à Très Courte portée doivent cocher un Stress"
+		},
+		{
+			"id": "WP180",
+			"name": "Arc hérissé de pointes",
+			"feature": "Polyvalent : utilisable aussi avec Agilité, Mêlée, d10+5"
+		},
+		{
+			"id": "WP181",
+			"name": "Bouclier à pointes",
+			"feature": "Double usage : +1 à la valeur d'armure ; +1 aux dégâts de l'arme principale en Mêlée"
+		},
+		{
+			"id": "WP182",
+			"name": "Hallebarde d'acier forgé",
+			"feature": "Effrayant : en cas d'attaque réussie, la cible doit cocher un Stress"
+		},
+		{
+			"id": "WP183",
+			"name": "Lame à corde oscillante",
+			"feature": "Agrippant : en cas d'attaque réussie, dépensez un Espoir pour bloquer la cible ou l'attirer en Mêlée"
+		},
+		{
+			"id": "WP184",
+			"name": "Épée de lumière et de flamme",
+			"feature": "Incandescent : cette arme tranche les matériaux solides"
+		},
+		{
+			"id": "WP185",
+			"name": "Lames-serres",
+			"feature": "Brutal : quand vous obtenez la valeur maximale sur un dé de dégâts, lancez un dé de dégâts supplémentaire"
+		},
+		{
+			"id": "WP186",
+			"name": "Arc-chardon",
+			"feature": "Fiable : +1 aux jets d'attaque"
+		},
+		{
+			"id": "WP187",
+			"name": "Épée large d'Urok",
+			"feature": "Mortel : quand vous infligez des dégâts graves, la cible doit cocher un PB supplémentaire"
+		},
+		{
+			"id": "WP188",
+			"name": "Baguette d'ensorcellement",
+			"feature": "Persuasif : avant un jet de Présence, cochez un Stress pour gagner un bonus de +2 au résultat"
+		},
+		{
+			"id": "WP189",
+			"name": "Baguette d'Essek",
+			"feature": "Distorsion temporelle : vous pouvez choisir la cible de votre attaque après avoir fait votre jet d'attaque"
+		},
+		{
+			"id": "WP190",
+			"name": "Faux de guerre",
+			"feature": "Fiable : +1 aux jets d'attaque"
+		},
+		{
+			"id": "WP191",
+			"name": "Pendentif de Widogast",
+			"feature": "Distorsion temporelle : vous choisissez la cible de votre attaque après avoir fait votre jet d'attaque"
+		},
+		{
+			"id": "WP192",
+			"name": "Arc de sang de Yutari",
+			"feature": "Brutal : quand vous obtenez la valeur maximale sur un dé de dégâts, lancez un dé de dégâts supplémentaire"
+		}
+	],
+	"armor": [
+		{
+			"id": "AR001",
+			"name": "Armure de gambison",
+			"feature": "Souple : +1 à l'Esquive"
+		},
+		{
+			"id": "AR002",
+			"name": "Armure de gambison (améliorée)",
+			"feature": "Souple : +1 à l'Esquive"
+		},
+		{
+			"id": "AR003",
+			"name": "Armure de gambison (avancée)",
+			"feature": "Souple : +1 à l'Esquive"
+		},
+		{
+			"id": "AR004",
+			"name": "Armure de gambison (légendaire)",
+			"feature": "Souple : +1 à l'Esquive"
+		},
+		{
+			"id": "AR005",
+			"name": "Armure de cuir",
+			"feature": null
+		},
+		{
+			"id": "AR006",
+			"name": "Armure de cuir (améliorée)",
+			"feature": null
+		},
+		{
+			"id": "AR007",
+			"name": "Armure de cuir (avancée)",
+			"feature": null
+		},
+		{
+			"id": "AR008",
+			"name": "Armure de cuir (légendaire)",
+			"feature": null
+		},
+		{
+			"id": "AR009",
+			"name": "Cotte de mailles",
+			"feature": "Lourd : -1 à l'Esquive"
+		},
+		{
+			"id": "AR010",
+			"name": "Cotte de mailles (améliorée)",
+			"feature": "Lourd : -1 à l'Esquive"
+		},
+		{
+			"id": "AR011",
+			"name": "Cotte de mailles (avancée)",
+			"feature": "Lourd : -1 à l'Esquive"
+		},
+		{
+			"id": "AR012",
+			"name": "Cotte de mailles (légendaire)",
+			"feature": "Lourd : -1 à l'Esquive"
+		},
+		{
+			"id": "AR013",
+			"name": "Armure de plates complète",
+			"feature": "Très lourd : -2 à l'Esquive ; -1 à l'Agilité"
+		},
+		{
+			"id": "AR014",
+			"name": "Armure de plates complète (améliorée)",
+			"feature": "Très lourd : -2 à l'Esquive ; -1 à l'Agilité"
+		},
+		{
+			"id": "AR015",
+			"name": "Armure de plates complète (avancée)",
+			"feature": "Très lourd : -2 à l'Esquive ; -1 à l'Agilité"
+		},
+		{
+			"id": "AR016",
+			"name": "Armure de plates complète (légendaire)",
+			"feature": "Très lourd : -2 à l'Esquive ; -1 à l'Agilité"
+		},
+		{
+			"id": "AR017",
+			"name": "Armure raffinée de Bellamoi",
+			"feature": "Doré : +1 à la Présence"
+		},
+		{
+			"id": "AR018",
+			"name": "Armure de Bladefare",
+			"feature": "Physique : vous ne pouvez pas cocher d'emplacement d'armure pour réduire les dégâts magiques"
+		},
+		{
+			"id": "AR019",
+			"name": "Armure de canalisation",
+			"feature": "Canalisation : +1 aux jets d'incantation"
+		},
+		{
+			"id": "AR020",
+			"name": "Armure en écailles de dragon",
+			"feature": "Impénétrable : une fois par repos court, quand vous devriez cocher votre dernier PB, vous pouvez cocher un Stress à la place"
+		},
+		{
+			"id": "AR021",
+			"name": "Chaîne de soie de Dunamis",
+			"feature": "Ralentissement du temps : cochez un emplacement d'armure pour lancer un d4 et ajouter son résultat en bonus à votre Esquive contre une attaque entrante"
+		},
+		{
+			"id": "AR022",
+			"name": "Cotte de mailles d'Elundrie",
+			"feature": "Protégé : vous réduisez les dégâts magiques entrants de votre valeur d'armure avant de les comparer à vos seuils de dégâts"
+		},
+		{
+			"id": "AR023",
+			"name": "Armure tissée de braises",
+			"feature": "Brûlant : quand un adversaire vous attaque en Mêlée, il coche un Stress"
+		},
+		{
+			"id": "AR024",
+			"name": "Armure entièrement fortifiée",
+			"feature": "Fortifié : quand vous cochez un emplacement d'armure, vous réduisez la gravité d'une attaque de deux seuils au lieu d'un"
+		},
+		{
+			"id": "AR025",
+			"name": "Armure de Harrowbone",
+			"feature": "Résilient : avant de cocher votre dernier emplacement d'armure, lancez un d6 ; sur un 6, réduisez la gravité d'un seuil sans cocher d'emplacement d'armure"
+		},
+		{
+			"id": "AR026",
+			"name": "Plastron d'arbre de fer",
+			"feature": "Renforcé : quand vous cochez votre dernier emplacement d'armure, augmentez vos seuils de dégâts de +2 jusqu'à ce que vous effaciez au moins 1 emplacement d'armure"
+		},
+		{
+			"id": "AR027",
+			"name": "Cape de Monett",
+			"feature": "Magique : vous ne pouvez pas cocher d'emplacement d'armure pour réduire les dégâts physiques"
+		},
+		{
+			"id": "AR028",
+			"name": "Armure de rose sauvage",
+			"feature": "Plein d'espoir : quand vous devriez dépenser un Espoir, vous pouvez cocher un emplacement d'armure à la place"
+		},
+		{
+			"id": "AR029",
+			"name": "Runes de fortification",
+			"feature": "Douloureux : chaque fois que vous cochez un emplacement d'armure, vous devez cocher un Stress"
+		},
+		{
+			"id": "AR030",
+			"name": "Armure flottante de Runetan",
+			"feature": "Changeant : quand vous êtes la cible d'une attaque, cochez un emplacement d'armure pour donner le désavantage au jet d'attaque contre vous"
+		},
+		{
+			"id": "AR031",
+			"name": "Cotte de mailles du sauveur",
+			"feature": "Pénible : -1 à tous les traits du personnage et à l'Esquive"
+		},
+		{
+			"id": "AR032",
+			"name": "Armure de plates à pointes",
+			"feature": "Acéré : en cas d'attaque réussie contre une cible en Mêlée, ajoutez un d4 au jet de dégâts"
+		},
+		{
+			"id": "AR033",
+			"name": "Armure souple de Tyris",
+			"feature": "Silencieux : vous gagnez un bonus de +2 aux jets pour vous déplacer silencieusement"
+		},
+		{
+			"id": "AR034",
+			"name": "Armure d'opale de Veritas",
+			"feature": "Quête de vérité : cette armure brille quand une autre créature à Courte portée ment"
+		}
+	],
+	"wheelchairs": [
+		{
+			"id": "WH001",
+			"name": "Fauteuil roulant à châssis léger",
+			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
+		},
+		{
+			"id": "WH002",
+			"name": "Fauteuil roulant à châssis léger (amélioré)",
+			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
+		},
+		{
+			"id": "WH003",
+			"name": "Fauteuil roulant à châssis léger (avancé)",
+			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
+		},
+		{
+			"id": "WH004",
+			"name": "Fauteuil roulant à châssis léger (légendaire)",
+			"feature": "Rapide : quand vous effectuez une attaque, vous pouvez cocher un Stress pour cibler une autre créature à portée."
+		},
+		{
+			"id": "WH005",
+			"name": "Fauteuil roulant à châssis lourd",
+			"feature": "Lourd : -1 à l'Esquive."
+		},
+		{
+			"id": "WH006",
+			"name": "Fauteuil roulant à châssis lourd (amélioré)",
+			"feature": "Lourd : -1 à l'Esquive."
+		},
+		{
+			"id": "WH007",
+			"name": "Fauteuil roulant à châssis lourd (avancé)",
+			"feature": "Lourd : -1 à l'Esquive."
+		},
+		{
+			"id": "WH008",
+			"name": "Fauteuil roulant à châssis lourd (légendaire)",
+			"feature": "Lourd : -1 à l'Esquive."
+		},
+		{
+			"id": "WH009",
+			"name": "Fauteuil roulant à châssis arcanique",
+			"feature": "Fiable : +1 aux jets d'attaque."
+		},
+		{
+			"id": "WH010",
+			"name": "Fauteuil roulant à châssis arcanique (amélioré)",
+			"feature": "Fiable : +1 aux jets d'attaque."
+		},
+		{
+			"id": "WH011",
+			"name": "Fauteuil roulant à châssis arcanique (avancé)",
+			"feature": "Fiable : +1 aux jets d'attaque."
+		},
+		{
+			"id": "WH012",
+			"name": "Fauteuil roulant à châssis arcanique (légendaire)",
+			"feature": "Fiable : +1 aux jets d'attaque."
+		}
+	]
+}
