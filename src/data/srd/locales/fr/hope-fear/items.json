@@ -340,7 +340,7 @@
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Chapeau du sorcier",
-		"text": "Ce chapeau conique bleu est couvert d'étoiles d'argent. Une fois par repos, vous pouvez lancer un sort de votre Caveau dont le coût de rappel est inférieur ou égal à votre rang. Cela ne fonctionne pas pour les cartes placées définitivement dans le Caveau."
+		"text": "Ce chapeau conique bleu est couvert d'étoiles d'argent. Une fois par repos, vous pouvez lancer un sort de votre caveau dont le coût de rappel est inférieur ou égal à votre palier. Cela ne fonctionne pas pour les cartes placées définitivement dans le caveau."
 	},
 	{
 		"id": "HF-IT050",
@@ -354,7 +354,7 @@
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Sanctuaire temporel",
-		"text": "Un PJ qui prend un repos dans le sanctuaire temporel peut choisir un mouvement de temps mort supplémentaire."
+		"text": "Un PJ qui prend un repos dans le sanctuaire temporel peut choisir un acte de pause supplémentaire."
 	},
 	{
 		"id": "HF-IT052",
@@ -368,7 +368,7 @@
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Pendentif du gardien du temps",
-		"text": "Vous pouvez choisir un mouvement de temps mort supplémentaire à chaque repos."
+		"text": "Vous pouvez choisir un acte de pause supplémentaire à chaque repos."
 	},
 	{
 		"id": "HF-IT054",

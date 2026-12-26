@@ -8,7 +8,7 @@
 		],
 		"features": [
 			"Aura sacrée : une fois par long repos, lorsqu'un allié à Courte portée obtient un résultat avec la Peur, vous pouvez le transformer en résultat avec l'Espoir.",
-			"Ailes célestes : vous avez des ailes qui vous permettent de voler. Une fois par scène en vol, vous pouvez **dépenser un Espoir** au lieu de cocher un emplacement d'armure."
+			"Ailes célestes : vous avez des ailes qui vous permettent de voler. Une fois par scène en vol, vous pouvez **dépenser un Espoir** au lieu de cocher un Emplacement d'armure."
 		]
 	},
 	{
@@ -55,7 +55,7 @@
 		],
 		"features": [
 			"Rafale : **cochez un Stress** pour faire surgir une bourrasque qui vous emporte, vous ou un allié à Très Courte portée, jusqu'à Très Longue portée. De plus, vous pouvez toujours contrôler la vitesse de votre chute.",
-			"Œil du cyclone : **dépensez 2 Espoirs** pour accorder à vous-même ou à un allié en Mêlée un bonus de +1 à l'Esquive jusqu'à ce que vous subissiez des dégâts graves ou que vous utilisiez de nouveau cette capacité."
+			"Œil du cyclone : **dépensez 2 Espoirs** pour accorder à vous-même ou à un allié en Mêlée un bonus de +1 à l'Esquive jusqu'à ce que vous subissiez des dégâts Graves ou que vous utilisiez de nouveau cette capacité."
 		]
 	},
 	{
@@ -67,7 +67,7 @@
 		],
 		"features": [
 			"Amphibie : vous pouvez respirer et vous déplacer naturellement sous l'eau.",
-			"Source de vie : une fois par repos, lorsque vous avez accès à une petite quantité d'eau, vous pouvez **cocher un Stress** pour effacer un Point de vie de vous-même ou d'un allié à Très Courte portée."
+			"Source de vie : une fois par repos, lorsque vous avez accès à une petite quantité d'eau, vous pouvez **cocher un Stress** pour effacer un Point de Blessure de vous-même ou d'un allié à Très Courte portée."
 		]
 	}
 ]

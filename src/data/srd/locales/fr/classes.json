@@ -17,7 +17,7 @@
 		"classFeatures": [
 			{
 				"name": "Ralliement",
-				"description": "Une fois par session, décrivez comment vous ralliez le groupe et donnez-vous, ainsi qu'à chacun de vos alliés, un dé de ralliement. Au niveau 1, votre dé de ralliement est un d6. Un PJ peut dépenser son dé de ralliement pour le lancer et ajouter le résultat à son jet d'action, son jet de réaction ou son jet de dégâts, ou pour effacer un nombre de Stress égal au résultat. À la fin de chaque session, effacez tous les dés de ralliement non dépensés. Au niveau 5, votre dé de ralliement passe à un d8."
+				"description": "Une fois par session, décrivez comment vous ralliez le groupe et donnez-vous, ainsi qu'à chacun de vos alliés, un dé de Ralliement. Au niveau 1, votre dé de Ralliement est un d6. Un PJ peut dépenser son dé de Ralliement pour le lancer et ajouter le résultat à son jet d'action, son jet de réaction ou son jet de dégâts, ou pour effacer un nombre de Stress égal au résultat. À la fin de chaque session, effacez tous les dés de Ralliement non dépensés. Au niveau 5, votre dé de Ralliement passe à un d8."
 			}
 		],
 		"backgroundQuestions": [
@@ -49,10 +49,10 @@
 		"classFeatures": [
 			{
 				"name": "Forme bestiale",
-				"description": "Cochez un Stress pour vous transformer magiquement en une créature de votre rang ou inférieur de la liste des Formes bestiales. Vous pouvez quitter cette forme à tout moment. Transformé, vous ne pouvez pas utiliser d'armes ni lancer de sorts de cartes de domaine, mais vous pouvez toujours utiliser vos autres capacités. Les sorts lancés avant votre transformation restent actifs et durent leur durée normale, et vous pouvez parler et communiquer normalement. De plus, vous bénéficiez des capacités de la Forme bestiale, ajoutez son bonus d'Esquive à votre Esquive et utilisez le trait indiqué dans ses statistiques pour votre attaque. Sous Forme bestiale, votre armure fait partie de votre corps et vous cochez les emplacements d'armure comme d'habitude ; lorsque vous quittez la forme, ces emplacements restent cochés. Si vous cochez votre dernier Point de vie, vous quittez automatiquement cette forme."
+				"description": "Cochez un Stress pour vous transformer magiquement en une créature de votre palier ou inférieur de la liste des Formes bestiales. Vous pouvez quitter cette forme à tout moment. Transformé, vous ne pouvez pas utiliser d'armes ni lancer de sorts de cartes de domaine, mais vous pouvez toujours utiliser vos autres capacités. Les sorts lancés avant votre transformation restent actifs et durent leur durée normale, et vous pouvez parler et communiquer normalement. De plus, vous bénéficiez des capacités de la Forme bestiale, ajoutez son bonus d'Esquive à votre Esquive et utilisez le trait indiqué dans ses statistiques pour votre attaque. Sous Forme bestiale, votre armure fait partie de votre corps et vous cochez les Emplacements d'armure comme d'habitude ; lorsque vous quittez la forme, ces emplacements restent cochés. Si vous cochez votre dernier Point de Blessure, vous quittez automatiquement cette forme."
 			},
 			{
-				"name": "Toucher sauvage",
+				"name": "Contact naturel",
 				"description": "Vous pouvez produire à volonté des effets inoffensifs et discrets liés à la nature, comme faire croître rapidement une fleur, invoquer une légère bourrasque ou allumer un feu de camp."
 			}
 		],
@@ -81,11 +81,11 @@
 			"suggestedArmor": "Cotte de mailles"
 		},
 		"items": "Un totem de votre mentor ou une clé secrète",
-		"hopeFeature": "Rempart de première ligne : dépensez 3 Espoirs pour effacer 2 emplacements d'armure.",
+		"hopeFeature": "Tank en première ligne : dépensez 3 Espoirs pour effacer 2 Emplacements d'armure.",
 		"classFeatures": [
 			{
 				"name": "Inarrêtable",
-				"description": "Une fois par long repos, vous pouvez devenir Inarrêtable. Vous gagnez un dé d'inarrêtable (d4 au niveau 1, d6 au niveau 5). Placez-le sur votre feuille de personnage, la valeur 1 vers le haut. Après un jet de dégâts qui inflige 1 Point de vie ou plus à une cible, augmentez la valeur du dé de un. Lorsque la valeur dépasserait son maximum ou que la scène prend fin, retirez le dé et cessez d'être Inarrêtable. Tant que vous êtes Inarrêtable : réduisez la gravité des dégâts physiques d'un seuil ; ajoutez la valeur actuelle du dé à votre jet de dégâts ; vous ne pouvez pas être Bloqué ni Vulnérable."
+				"description": "Une fois par long repos, vous pouvez devenir Inarrêtable. Vous gagnez un dé d'inarrêtable (d4 au niveau 1, d6 au niveau 5). Placez-le sur votre feuille de personnage, la valeur 1 vers le haut. Après un jet de dégâts qui inflige 1 Point de Blessure ou plus à une cible, augmentez la valeur du dé de un. Lorsque la valeur dépasserait son maximum ou que la scène prend fin, retirez le dé et cessez d'être Inarrêtable. Tant que vous êtes Inarrêtable : réduisez la gravité des dégâts physiques d'un seuil ; ajoutez la valeur actuelle du dé à votre jet de dégâts ; vous ne pouvez pas être Bloqué ni Vulnérable."
 			}
 		],
 		"backgroundQuestions": [
@@ -113,11 +113,11 @@
 			"suggestedArmor": "Armure de cuir"
 		},
 		"items": "Un trophée de votre première proie ou une boussole apparemment cassée",
-		"hopeFeature": "Les tenir à distance : dépensez 3 Espoirs lorsque vous réussissez une attaque avec une arme pour utiliser ce même jet contre deux adversaires supplémentaires à portée de l'attaque.",
+		"hopeFeature": "N’avancez pas : dépensez 3 Espoirs lorsque vous réussissez une attaque avec une arme pour utiliser ce même jet contre deux adversaires supplémentaires à portée de l'attaque.",
 		"classFeatures": [
 			{
-				"name": "Traque du rôdeur",
-				"description": "Dépensez un Espoir et attaquez une cible. Sur un succès, infligez les dégâts normaux de votre attaque et faites temporairement de la cible votre Proie. Jusqu'à la fin de cette capacité ou jusqu'à ce que vous choisissiez une autre créature comme Proie, vous bénéficiez des avantages suivants contre elle : vous savez précisément dans quelle direction elle se trouve ; lorsque vous lui infligez des dégâts, elle doit cocher un Stress ; lorsque vous ratez une attaque contre elle, vous pouvez mettre fin à votre Traque du rôdeur pour relancer vos dés de dualité."
+				"name": "Proie du rôdeur",
+				"description": "Dépensez un Espoir et attaquez une cible. Sur un succès, infligez les dégâts normaux de votre attaque et faites temporairement de la cible votre Proie. Jusqu'à la fin de cette capacité ou jusqu'à ce que vous choisissiez une autre créature comme Proie, vous bénéficiez des avantages suivants contre elle : vous savez précisément dans quelle direction elle se trouve ; lorsque vous lui infligez des dégâts, elle doit cocher un Stress ; lorsque vous ratez une attaque contre elle, vous pouvez mettre fin à votre Traque du rôdeur pour relancer vos dés de Dualité."
 			}
 		],
 		"backgroundQuestions": [
@@ -133,7 +133,7 @@
 	},
 	{
 		"id": "class-rogue",
-		"name": "Voleur",
+		"name": "Roublard",
 		"description": [
 			"Les voleurs sont des fripons, souvent dans l'attitude comme dans la pratique. Généralement connus comme des menteurs et des larrons, les meilleurs d'entre eux traversent le monde dans l'anonymat. Usant de leur esprit vif et de leurs lames, ils dupent leurs ennemis par la manipulation sociale aussi aisément qu'ils crochètent des serrures, escaladent des fenêtres ou portent des coups bas.",
 			"Ces maîtres de l'art magique manipulent l'ombre et le mouvement, ajoutant à leur répertoire une panoplie d'outils aussi utiles que mortels. Les voleurs fondent fréquemment des guildes pour rencontrer de futurs complices, se faire engager et perfectionner leurs talents secrets, prouvant qu'il existe un honneur parmi les voleurs pour qui sait où chercher."
@@ -145,7 +145,7 @@
 			"suggestedArmor": "Armure de gambison"
 		},
 		"items": "Un jeu d'outils de faussaire ou un grappin",
-		"hopeFeature": "Esquive du voleur : dépensez 3 Espoirs pour gagner un bonus de +2 à votre Esquive jusqu'à la prochaine fois qu'une attaque vous touche. Sinon, ce bonus dure jusqu'à votre prochain repos.",
+		"hopeFeature": "Esquive du roublard : dépensez 3 Espoirs pour gagner un bonus de +2 à votre Esquive jusqu'à la prochaine fois qu'une attaque vous touche. Sinon, ce bonus dure jusqu'à votre prochain repos.",
 		"classFeatures": [
 			{
 				"name": "Camouflé",
@@ -153,7 +153,7 @@
 			},
 			{
 				"name": "Attaque sournoise",
-				"description": "Lorsque vous réussissez une attaque alors que vous êtes Camouflé ou qu'un allié se trouve en Mêlée de votre cible, ajoutez à votre jet de dégâts un nombre de d6 égal à votre rang. (Rang 1 au niveau 1, rang 2 aux niveaux 2 à 4, rang 3 aux niveaux 5 à 7, rang 4 aux niveaux 8 à 10.)"
+				"description": "Lorsque vous réussissez une attaque alors que vous êtes Camouflé ou qu'un allié se trouve en Mêlée de votre cible, ajoutez à votre jet de dégâts un nombre de d6 égal à votre palier. (Palier 1 au niveau 1, palier 2 aux niveaux 2 à 4, palier 3 aux niveaux 5 à 7, palier 4 aux niveaux 8 à 10.)"
 			}
 		],
 		"backgroundQuestions": [
@@ -181,10 +181,10 @@
 			"suggestedArmor": "Cotte de mailles"
 		},
 		"items": "Un fagot d'offrandes ou le sceau de votre dieu",
-		"hopeFeature": "Soutien vital : dépensez 3 Espoirs pour effacer un Point de vie d'un allié à Courte portée.",
+		"hopeFeature": "Soutien vital : dépensez 3 Espoirs pour effacer un Point de Blessure d'un allié à Courte portée.",
 		"classFeatures": [
 			{
-				"name": "Dés de prière",
+				"name": "Dés de Prière",
 				"description": "Au début de chaque session, lancez un nombre de d4 égal au trait d'incantation de votre sous-classe et placez-les sur votre feuille de personnage. Ce sont vos dés de prière. Vous pouvez dépenser autant de dés de prière que vous le souhaitez pour vous aider ou aider un allié à Longue portée. Utilisez la valeur d'un dé dépensé pour réduire des dégâts subis, l'ajouter au résultat d'un jet après qu'il a été effectué, ou gagner un nombre d'Espoir égal au résultat. À la fin de chaque session, effacez tous les dés de prière non dépensés."
 			}
 		],
@@ -201,7 +201,7 @@
 	},
 	{
 		"id": "class-sorcerer",
-		"name": "Sorcier",
+		"name": "Ensorceleur",
 		"description": [
 			"Tous les utilisateurs de magie innée ne choisissent pas de perfectionner leur art, mais ceux qui le font peuvent devenir de puissants sorciers. Les dons de ces manieurs de magie se transmettent de famille en famille, même si celle-ci l'ignore ou rechigne à les pratiquer. Les capacités d'un sorcier peuvent aller de l'élémentaire à l'illusoire et bien au-delà, et de nombreux praticiens se regroupent en collectifs selon leurs talents.",
 			"Devenir un sorcier redoutable ne consiste pas à acquérir du pouvoir, mais à apprendre à cultiver et à maîtriser celui que l'on possède déjà. La magie d'un sorcier égaré ou indiscipliné est une force bien dangereuse."
@@ -213,7 +213,7 @@
 			"suggestedArmor": "Armure de gambison"
 		},
 		"items": "Une orbe chuchotante ou un héritage de famille",
-		"hopeFeature": "Magie instable : dépensez 3 Espoirs pour relancer autant de vos dés de dégâts que vous le souhaitez lors d'une attaque qui inflige des dégâts magiques.",
+		"hopeFeature": "Magie volatile : dépensez 3 Espoirs pour relancer autant de vos dés de dégâts que vous le souhaitez lors d'une attaque qui inflige des dégâts magiques.",
 		"classFeatures": [
 			{
 				"name": "Sens arcanique",
@@ -221,11 +221,11 @@
 			},
 			{
 				"name": "Illusion mineure",
-				"description": "Faites un jet d'incantation (10). Sur un succès, vous créez une illusion visuelle mineure, pas plus grande que vous, à Courte portée. Cette illusion est convaincante pour quiconque se trouve à Courte portée ou au-delà."
+				"description": "Faites un jet d'Incantation (10). Sur un succès, vous créez une illusion visuelle mineure, pas plus grande que vous, à Courte portée. Cette illusion est convaincante pour quiconque se trouve à Courte portée ou au-delà."
 			},
 			{
-				"name": "Canaliser le pouvoir brut",
-				"description": "Une fois par long repos, vous pouvez placer une carte de domaine de votre équipement actif dans votre Caveau et choisir soit de gagner un nombre d'Espoir égal au niveau de la carte, soit de renforcer un sort qui inflige des dégâts, en gagnant un bonus à votre jet de dégâts égal au double du niveau de la carte."
+				"name": "Canaliser la puissance brute",
+				"description": "Une fois par long repos, vous pouvez placer une carte de domaine de votre équipement actif dans votre caveau et choisir soit de gagner un nombre d'Espoir égal au niveau de la carte, soit de renforcer un sort qui inflige des dégâts, en gagnant un bonus à votre jet de dégâts égal au double du niveau de la carte."
 			}
 		],
 		"backgroundQuestions": [
@@ -253,7 +253,7 @@
 			"suggestedArmor": "Cotte de mailles"
 		},
 		"items": "Le portrait d'un amour ou une pierre à aiguiser",
-		"hopeFeature": "Pas de quartier : dépensez 3 Espoirs pour gagner un bonus de +1 à vos jets d'attaque jusqu'à votre prochain repos.",
+		"hopeFeature": "Pas de pitié : dépensez 3 Espoirs pour gagner un bonus de +1 à vos jets d'attaque jusqu'à votre prochain repos.",
 		"classFeatures": [
 			{
 				"name": "Attaque d'opportunité",
@@ -296,8 +296,8 @@
 				"description": "Vous pouvez produire à volonté des effets magiques inoffensifs et discrets. Par exemple, vous pouvez changer la couleur d'un objet, créer une odeur, allumer une bougie, faire flotter un minuscule objet, illuminer une pièce ou réparer un petit objet."
 			},
 			{
-				"name": "Motifs étranges",
-				"description": "Choisissez un nombre entre 1 et 12. Lorsque vous obtenez ce nombre sur un dé de dualité, gagnez un Espoir ou effacez un Stress. Vous pouvez changer ce nombre lorsque vous faites un long repos."
+				"name": "Étranges schémas",
+				"description": "Choisissez un nombre entre 1 et 12. Lorsque vous obtenez ce nombre sur un dé de Dualité, gagnez un Espoir ou effacez un Stress. Vous pouvez changer ce nombre lorsque vous faites un long repos."
 			}
 		],
 		"backgroundQuestions": [

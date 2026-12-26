@@ -6,8 +6,8 @@
 			"Les Clanks sont des êtres mécaniques doués de conscience, construits dans des matériaux variés, dont le métal, le bois et la pierre. Ils peuvent ressembler à des humanoïdes, à des animaux ou même à des objets inanimés. Comme les êtres organiques, leur corps existe dans une grande variété de tailles. Du fait de leur construction sur mesure, beaucoup de Clanks ont une configuration physique très spécialisée : mains griffues pour saisir, roues pour se déplacer ou armes intégrées, par exemple."
 		],
 		"features": [
-			"Conception délibérée : décidez qui vous a fabriqué et dans quel but. À la création du personnage, choisissez l'une de vos Expériences qui correspond le mieux à ce but et gagnez un bonus permanent de +1 à celle-ci.",
-			"Efficace : lorsque vous faites un repos court, vous pouvez choisir une action de long repos au lieu d'une action de repos court."
+			"Conception réfléchie : décidez qui vous a fabriqué et dans quel but. À la création du personnage, choisissez l'une de vos Expériences qui correspond le mieux à ce but et gagnez un bonus permanent de +1 à celle-ci.",
+			"Efficace : lorsque vous faites un court repos, vous pouvez choisir une action de long repos au lieu d'une action de court repos."
 		]
 	},
 	{
@@ -17,7 +17,7 @@
 			"Les Drakona ressemblent à des dragons sans ailes sous forme humanoïde et possèdent un puissant souffle élémentaire. Tous les Drakona ont d'épaisses écailles qui offrent une excellente armure naturelle contre les attaques comme contre les forces de la nature. Ils sont de grande taille, de 5 à 7 pieds en moyenne, avec de longues dents acérées. De nouvelles dents poussent tout au long de la vie d'un Drakona, qui dure environ 350 ans, si bien qu'ils ne risquent jamais de perdre définitivement une incisive. Contrairement à leurs ancêtres dragons, les Drakona n'ont pas d'ailes et ne peuvent pas voler sans aide magique. Les membres de cette ascendance se transmettent l'élément de leur souffle de génération en génération, bien que, dans de rares cas, le pouvoir élémentaire d'un Drakona diffère de celui du reste de sa famille."
 		],
 		"features": [
-			"Écailles : vos écailles forment une protection naturelle. Lorsque vous subiriez des dégâts graves, vous pouvez cocher un Stress pour cocher 1 Point de vie de moins.",
+			"Écailles : vos écailles forment une protection naturelle. Lorsque vous subiriez des dégâts Graves, vous pouvez cocher un Stress pour cocher 1 Point de Blessure de moins.",
 			"Souffle élémentaire : choisissez un élément pour votre souffle (comme l'électricité, le feu ou la glace). Vous pouvez l'utiliser contre une cible ou un groupe de cibles à Très Courte portée, en le traitant comme une arme d'Instinct qui inflige des dégâts magiques d8 en utilisant votre Compétence."
 		]
 	},
@@ -28,8 +28,8 @@
 			"Les Nains se reconnaissent le plus facilement à leur silhouette d'humanoïdes de petite taille, à la charpente carrée, à la musculature dense et à l'épaisse pilosité. Leur taille moyenne va de 4 à 5 pieds et demi, et ils sont souvent larges par rapport à leur stature. Leur peau et leurs ongles contiennent beaucoup de kératine, ce qui les rend naturellement résistants. Cela permet aux Nains d'incruster des gemmes dans leur corps et de se parer de tatouages ou de piercings."
 		],
 		"features": [
-			"Peau épaisse : lorsque vous subissez des dégâts mineurs, vous pouvez cocher 2 Stress au lieu de cocher un Point de vie.",
-			"Endurance accrue : dépensez 3 Espoirs pour diviser par deux les dégâts physiques subis."
+			"Épiderme épais : lorsque vous subissez des dégâts Mineurs, vous pouvez cocher 2 Stress au lieu de cocher un Point de Blessure.",
+			"Vigueur accrue : dépensez 3 Espoirs pour diviser par deux les dégâts physiques subis."
 		]
 	},
 	{
@@ -40,7 +40,7 @@
 		],
 		"features": [
 			"Réactions rapides : cochez un Stress pour obtenir l'avantage à un jet de réaction.",
-			"Transe céleste : pendant un repos, vous pouvez entrer en transe pour choisir une action de temps mort supplémentaire."
+			"Transe céleste : pendant un repos, vous pouvez entrer en transe pour choisir une acte de pause supplémentaire."
 		]
 	},
 	{
@@ -50,7 +50,7 @@
 			"Les Fées sont des créatures humanoïdes ailées aux traits d'insecte. Ces caractéristiques couvrent un large spectre, de l'humanoïde à l'insectoïde : certaines possèdent des bras supplémentaires, des yeux composés, des organes luminescents, un exosquelette de chitine ou des dards. En raison de leurs liens étroits avec le monde naturel, elles ont aussi fréquemment des attributs qui leur permettent de se fondre parmi diverses plantes. La taille moyenne d'une Fée va d'environ 2 à 5 pieds, mais certaines atteignent jusqu'à 7 pieds. Toutes les Fées possèdent des ailes membraneuses et passent chacune par un processus de métamorphose. Le processus et les changements diffèrent d'une Fée à l'autre, mais durant cette transformation, chaque individu manifeste l'apparence unique qu'il gardera tout au long du reste de sa vie, d'environ 50 ans."
 		],
 		"features": [
-			"Faiseur de chance : une fois par session, après qu'un allié consentant à Courte portée ou vous-même avez fait un jet d'action, vous pouvez dépenser 3 Espoirs pour relancer les dés de dualité.",
+			"Porte-chance : une fois par session, après qu'un allié consentant à Courte portée ou vous-même avez fait un jet d'action, vous pouvez dépenser 3 Espoirs pour relancer les dés de Dualité.",
 			"Ailes : vous pouvez voler. En vol, vous pouvez cocher un Stress après qu'un adversaire vous a attaqué pour gagner un bonus de +2 à votre Esquive contre cette attaque."
 		]
 	},
@@ -61,8 +61,8 @@
 			"Les Faunes ressemblent à des chèvres humanoïdes aux cornes recourbées, aux pupilles carrées et aux sabots fendus. Bien que leur apparence puisse varier, la plupart ont un torse humanoïde et un bas du corps caprin couvert d'une fourrure dense. Le visage d'un Faune peut être plus caprin ou plus humain, et les formes d'oreilles et de cornes sont très variées. Les cornes des Faunes vont de courtes, à peine courbées, à beaucoup plus grandes, avec une nette spirale. Le Faune moyen mesure de 4 pieds à 6 pieds et demi, mais sa taille peut changer radicalement d'un instant à l'autre selon sa posture. La plupart des Faunes ont des membres proportionnellement longs, quelle que soit leur taille ou leur forme, et sont réputés pour leur capacité à porter de puissants coups de leurs sabots fendus. Les Faunes vivent environ 225 ans, et en vieillissant, leur apparence peut devenir de plus en plus caprine."
 		],
 		"features": [
-			"Bond caprin : vous pouvez bondir n'importe où à Courte portée comme si vous vous déplaciez normalement, ce qui vous permet de franchir des obstacles, de sauter par-dessus des gouffres ou d'escalader des barrières avec aisance.",
-			"Ruade : lorsque vous réussissez une attaque contre une cible en Mêlée, vous pouvez cocher un Stress pour vous propulser d'un coup de sabot contre elle, infligeant 2d6 dégâts supplémentaires et repoussant soit vous-même, soit la cible à Très Courte portée."
+			"Saut caprin : vous pouvez bondir n'importe où à Courte portée comme si vous vous déplaciez normalement, ce qui vous permet de franchir des obstacles, de sauter par-dessus des gouffres ou d'escalader des barrières avec aisance.",
+			"Coup de pied : lorsque vous réussissez une attaque contre une cible en Mêlée, vous pouvez cocher un Stress pour vous propulser d'un coup de sabot contre elle, infligeant 2d6 dégâts supplémentaires et repoussant soit vous-même, soit la cible à Très Courte portée."
 		]
 	},
 	{
@@ -73,18 +73,18 @@
 		],
 		"features": [
 			"Charge : lorsque vous réussissez un jet d'Agilité pour passer de la Longue portée ou très longue à la portée de mêlée d'une ou de plusieurs cibles, vous pouvez cocher un Stress pour infliger 1d12 dégâts physiques à toutes les cibles en Mêlée.",
-			"Imperturbable : lorsque vous cocheriez un Stress, lancez un d6. Sur un résultat de 6, ne le cochez pas."
+			"Impassible : lorsque vous cocheriez un Stress, lancez un d6. Sur un résultat de 6, ne le cochez pas."
 		]
 	},
 	{
 		"id": "ancestry-fungril",
-		"name": "Fungril",
+		"name": "Fongile",
 		"description": [
-			"Les Fungrils ressemblent à des champignons humanoïdes. Leur apparence peut être plus humanoïde ou plus fongique, et ils existent dans un assortiment de couleurs, des tons terreux aux rouges, jaunes, violets et bleus vifs. Les Fungrils présentent une incroyable variété de corps, de visages et de membres, car il n'existe pas de forme commune parmi eux. Même leur taille varie, d'un minuscule 2 pieds à un stupéfiant 7 pieds. Si la durée de vie courante d'un Fungril est d'environ 300 ans, certains auraient vécu bien plus longtemps. Ils peuvent communiquer de façon non verbale, et beaucoup de membres de cette ascendance utilisent un réseau mycélien pour échanger des informations par voie chimique avec d'autres Fungrils sur de longues distances."
+			"Les Fongiles ressemblent à des champignons humanoïdes. Leur apparence peut être plus humanoïde ou plus fongique, et ils existent dans un assortiment de couleurs, des tons terreux aux rouges, jaunes, violets et bleus vifs. Les Fongiles présentent une incroyable variété de corps, de visages et de membres, car il n'existe pas de forme commune parmi eux. Même leur taille varie, d'un minuscule 2 pieds à un stupéfiant 7 pieds. Si la durée de vie courante d'un Fongile est d'environ 300 ans, certains auraient vécu bien plus longtemps. Ils peuvent communiquer de façon non verbale, et beaucoup de membres de cette ascendance utilisent un réseau mycélien pour échanger des informations par voie chimique avec d'autres Fongiles sur de longues distances."
 		],
 		"features": [
-			"Réseau fungril : faites un jet d'Instinct (12) pour utiliser votre réseau mycélien et parler avec d'autres membres de votre ascendance. Sur un succès, vous pouvez communiquer à n'importe quelle distance.",
-			"Lien avec la mort : en touchant un cadavre mort récemment, vous pouvez cocher un Stress pour en extraire un souvenir lié à une émotion ou à une sensation précise de votre choix."
+			"Réseau fongile : faites un jet d'Instinct (12) pour utiliser votre réseau mycélien et parler avec d'autres membres de votre ascendance. Sur un succès, vous pouvez communiquer à n'importe quelle distance.",
+			"Connexion macabre : en touchant un cadavre mort récemment, vous pouvez cocher un Stress pour en extraire un souvenir lié à une émotion ou à une sensation précise de votre choix."
 		]
 	},
 	{
@@ -95,7 +95,7 @@
 		],
 		"features": [
 			"Carapace : gagnez un bonus à vos seuils de dégâts égal à votre Compétence.",
-			"Rétraction : cochez un Stress pour vous rétracter dans votre carapace. Dans votre carapace, vous avez la résistance aux dégâts physiques, vous avez le désavantage aux jets d'action et vous ne pouvez pas vous déplacer."
+			"Se rétracter : cochez un Stress pour vous rétracter dans votre carapace. Dans votre carapace, vous avez la résistance aux dégâts physiques, vous avez le désavantage aux jets d'action et vous ne pouvez pas vous déplacer."
 		]
 	},
 	{
@@ -105,7 +105,7 @@
 			"Les Géants sont des humanoïdes imposants aux épaules larges, aux bras longs et dotés d'un à trois yeux. Les Géants adultes mesurent de 6 pieds et demi à 8 pieds et demi et sont naturellement musclés, quelle que soit leur morphologie. On les reconnaît facilement à leur large charpente et à leurs bras et cous allongés. Bien qu'ils puissent avoir jusqu'à trois yeux, tous les Géants naissent sans yeux et restent aveugles durant leur première année de vie. Jusqu'à ce qu'un Géant atteigne l'âge de 10 ans et que ses traits se développent pleinement, la formation de ses yeux peut fluctuer. Ceux qui n'ont qu'un seul œil sont couramment appelés cyclopes. La durée de vie moyenne d'un Géant est d'environ 75 ans."
 		],
 		"features": [
-			"Endurance : gagnez un emplacement de Point de vie supplémentaire à la création du personnage.",
+			"Endurance : gagnez un emplacement de Point de Blessure supplémentaire à la création du personnage.",
 			"Allonge : traitez toute arme, capacité, sort ou autre aptitude de portée de mêlée comme si elle avait une Très Courte portée."
 		]
 	},
@@ -117,7 +117,7 @@
 		],
 		"features": [
 			"Pied sûr : vous ignorez le désavantage aux jets d'Agilité.",
-			"Sens du danger : une fois par repos, cochez un Stress pour forcer un adversaire à relancer une attaque contre vous ou contre un allié à Très Courte portée."
+			"Pressentir le danger : une fois par repos, cochez un Stress pour forcer un adversaire à relancer une attaque contre vous ou contre un allié à Très Courte portée."
 		]
 	},
 	{
@@ -138,7 +138,7 @@
 			"Les Humains se reconnaissent le plus facilement à leurs mains agiles, à leurs oreilles rondes et à leur corps fait pour l'endurance. Leur taille moyenne va d'un peu moins de 5 pieds à environ 6 pieds et demi. Ils présentent une grande variété de morphologies : certains sont plutôt larges, d'autres graciles, et beaucoup se situent entre les deux. Les Humains sont physiquement adaptables et s'accommodent assez aisément des climats rudes. En général, les Humains vivent jusqu'à environ 100 ans, leur corps changeant radicalement entre leurs plus jeunes et leurs plus vieilles années."
 		],
 		"features": [
-			"Grande endurance : gagnez un emplacement de Stress supplémentaire à la création du personnage.",
+			"Résilience élevée : gagnez un emplacement de Stress supplémentaire à la création du personnage.",
 			"Adaptabilité : lorsque vous ratez un jet qui utilisait l'une de vos Expériences, vous pouvez cocher un Stress pour le relancer."
 		]
 	},
@@ -150,14 +150,14 @@
 		],
 		"features": [
 			"Intrépide : lorsque vous obtenez un résultat avec la Peur, vous pouvez cocher 2 Stress pour le transformer en résultat avec l'Espoir.",
-			"Visage effroyable : vous avez l'avantage aux jets visant à intimider des créatures hostiles."
+			"Visage effrayant : vous avez l'avantage aux jets visant à intimider des créatures hostiles."
 		]
 	},
 	{
 		"id": "ancestry-katari",
-		"name": "Katari",
+		"name": "Shatari",
 		"description": [
-			"Les Kataris sont des humanoïdes félins aux griffes rétractiles, aux pupilles en fente verticale et aux hautes oreilles triangulaires. Ils peuvent aussi avoir de petites canines pointues, une fourrure douce et de longues vibrisses qui aident leur perception et leur orientation. Leurs oreilles peuvent pivoter de presque 180 degrés pour détecter les sons, ce qui accroît encore l'acuité de leurs sens. Les Kataris peuvent paraître plus ou moins félins ou humanoïdes, avec des attributs de chat sous la forme de poils, de vibrisses et d'un museau. Environ la moitié de la population katari a une queue. Leur peau et leur fourrure existent dans une large gamme de teintes et de motifs, notamment des couleurs unies, des tons d'écaille, des rayures de tigré et toute une variété de taches, de plaques, de marbrures ou de bandes. Leur taille va d'environ 3 pieds à 6 pieds et demi, et ils vivent environ 150 ans."
+			"Les Shataris sont des humanoïdes félins aux griffes rétractiles, aux pupilles en fente verticale et aux hautes oreilles triangulaires. Ils peuvent aussi avoir de petites canines pointues, une fourrure douce et de longues vibrisses qui aident leur perception et leur orientation. Leurs oreilles peuvent pivoter de presque 180 degrés pour détecter les sons, ce qui accroît encore l'acuité de leurs sens. Les Shataris peuvent paraître plus ou moins félins ou humanoïdes, avec des attributs de chat sous la forme de poils, de vibrisses et d'un museau. Environ la moitié de la population katari a une queue. Leur peau et leur fourrure existent dans une large gamme de teintes et de motifs, notamment des couleurs unies, des tons d'écaille, des rayures de tigré et toute une variété de taches, de plaques, de marbrures ou de bandes. Leur taille va d'environ 3 pieds à 6 pieds et demi, et ils vivent environ 150 ans."
 		],
 		"features": [
 			"Instincts félins : lorsque vous faites un jet d'Agilité, vous pouvez dépenser 2 Espoirs pour relancer votre dé d'Espoir.",
@@ -171,15 +171,15 @@
 			"Les Orcs sont des humanoïdes que l'on reconnaît le plus facilement à leurs traits anguleux et aux défenses de sanglier qui dépassent de leur mâchoire inférieure. Les défenses existent en différentes tailles et, bien qu'elles sortent de la bouche, elles ne servent pas à manger. Beaucoup d'Orcs choisissent plutôt de les décorer avec des ornements significatifs. Les Orcs vivent généralement 125 ans et, sauf modification, leurs défenses continuent de pousser tout au long de leur vie. Leurs oreilles sont pointues, et leurs cheveux et leur peau ont généralement des tons verts, bleus, roses ou gris. Les Orcs ont tendance à être musclés, et leur taille moyenne va de 5 à 6 pieds et demi."
 		],
 		"features": [
-			"Robuste : lorsqu'il vous reste 1 Point de vie, les attaques contre vous ont le désavantage.",
+			"Solide : lorsqu'il vous reste 1 Point de Blessure, les attaques contre vous ont le désavantage.",
 			"Défenses : lorsque vous réussissez une attaque contre une cible en Mêlée, vous pouvez dépenser un Espoir pour l'encorner de vos défenses, infligeant 1d6 dégâts supplémentaires."
 		]
 	},
 	{
 		"id": "ancestry-ribbet",
-		"name": "Ribbet",
+		"name": "Côa",
 		"description": [
-			"Les Ribbets ressemblent à des grenouilles anthropomorphes aux yeux protubérants et aux mains et pieds palmés. Ils ont une peau lisse (quoique parfois verruqueuse) et humide, et des yeux placés de part et d'autre de la tête. Certains Ribbets ont des pattes arrière plus de deux fois plus longues que leur torse, tandis que d'autres ont les membres courts. Quelle que soit leur taille (d'environ 3 à 4 pieds et demi), les Ribbets se déplacent principalement en sautant. Tous les Ribbets ont des appendices palmés, ce qui leur permet de nager avec aisance. Certains ont un camouflage naturel vert et brun, tandis que d'autres arborent des couleurs vives et des motifs tranchés. Quelle que soit leur apparence, tous les Ribbets naissent d'œufs pondus dans l'eau, éclosent sous forme de têtards et, après environ 6 à 7 ans, deviennent des amphibiens capables de se déplacer sur terre. Les Ribbets vivent environ 100 ans."
+			"Les Côas ressemblent à des grenouilles anthropomorphes aux yeux protubérants et aux mains et pieds palmés. Ils ont une peau lisse (quoique parfois verruqueuse) et humide, et des yeux placés de part et d'autre de la tête. Certains Côas ont des pattes arrière plus de deux fois plus longues que leur torse, tandis que d'autres ont les membres courts. Quelle que soit leur taille (d'environ 3 à 4 pieds et demi), les Côas se déplacent principalement en sautant. Tous les Côas ont des appendices palmés, ce qui leur permet de nager avec aisance. Certains ont un camouflage naturel vert et brun, tandis que d'autres arborent des couleurs vives et des motifs tranchés. Quelle que soit leur apparence, tous les Côas naissent d'œufs pondus dans l'eau, éclosent sous forme de têtards et, après environ 6 à 7 ans, deviennent des amphibiens capables de se déplacer sur terre. Les Côas vivent environ 100 ans."
 		],
 		"features": [
 			"Amphibie : vous pouvez respirer et vous déplacer naturellement sous l'eau.",
@@ -194,7 +194,7 @@
 		],
 		"features": [
 			"Grimpeur né : vous avez l'avantage aux jets d'Agilité impliquant de garder l'équilibre et de grimper.",
-			"Souple : gagnez un bonus permanent de +1 à votre Esquive à la création du personnage."
+			"Leste : gagnez un bonus permanent de +1 à votre Esquive à la création du personnage."
 		]
 	}
 ]

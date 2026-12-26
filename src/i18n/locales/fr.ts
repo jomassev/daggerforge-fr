@@ -6,25 +6,25 @@ export const fr: Record<TranslationKey, string> = {
 	"ui.blank.character": "Personnage vierge",
 	"ui.discard": "Abandonner",
 	"ui.insert.anyway": "Insérer quand même",
-	"levelUp.tier2.label": "Rang 2",
+	"levelUp.tier2.label": "Palier 2",
 	"levelUp.tier2.levels": "Niveaux 2–4",
 	"levelUp.tier2.achievement":
 		"Au niveau 2, gagnez une Expérience supplémentaire à +2 et un bonus de +1 à votre Compétence.",
 	"levelUp.tier2.chooser":
 		"Choisissez deux options dans la liste ci-dessous et cochez-les.",
-	"levelUp.tier3.label": "Rang 3",
+	"levelUp.tier3.label": "Palier 3",
 	"levelUp.tier3.levels": "Niveaux 5–7",
 	"levelUp.tier3.achievement":
 		"Au niveau 5, gagnez une Expérience supplémentaire à +2 et effacez toutes les coches des traits du personnage. Gagnez ensuite un bonus de +1 à votre Compétence.",
-	"levelUp.tier4.label": "Rang 4",
+	"levelUp.tier4.label": "Palier 4",
 	"levelUp.tier4.levels": "Niveaux 8–10",
 	"levelUp.tier4.achievement":
 		"Au niveau 8, gagnez une Expérience supplémentaire à +2 et effacez toutes les coches des traits du personnage. Gagnez ensuite un bonus de +1 à votre Compétence.",
 	"levelUp.upperTier.chooser":
-		"Choisissez deux options dans la liste ci-dessous ou parmi celles du rang précédent, et cochez-les.",
+		"Choisissez deux options dans la liste ci-dessous ou parmi celles du palier précédent, et cochez-les.",
 	"levelUp.option.traits":
 		"Gagnez un bonus de +1 à deux traits du personnage non cochés et cochez-les.",
-	"levelUp.option.hp": "Gagnez définitivement un emplacement de Points de vie.",
+	"levelUp.option.hp": "Gagnez définitivement un emplacement de Points de Blessure.",
 	"levelUp.option.stress": "Gagnez définitivement un emplacement de Stress.",
 	"levelUp.option.experiences":
 		"Gagnez définitivement un bonus de +1 à deux Expériences.",
@@ -36,7 +36,7 @@ export const fr: Record<TranslationKey, string> = {
 		"Choisissez une carte de domaine supplémentaire de votre niveau ou inférieur, dans un domaine auquel vous avez accès.",
 	"levelUp.option.evasion": "Gagnez définitivement un bonus de +1 à votre Esquive.",
 	"levelUp.option.subclass":
-		"Prenez une carte de sous-classe améliorée. Barrez ensuite l'option de multiclassage de ce rang.",
+		"Prenez une carte de sous-classe améliorée. Barrez ensuite l'option de multiclassage de ce palier.",
 	"levelUp.option.proficiency": "Augmentez votre Compétence de +1.",
 	"levelUp.option.multiclass":
 		"Multiclassage : choisissez une classe supplémentaire pour votre personnage, puis barrez une option « Prenez une carte de sous-classe améliorée » inutilisée ainsi que l'autre option de multiclassage de cette feuille.",
@@ -54,7 +54,7 @@ export const fr: Record<TranslationKey, string> = {
 		"Une fois par repos, quand vous prenez le temps, dans un moment calme, de donner de l'affection et de l'attention à votre compagnon, vous pouvez gagner un Espoir ou bien effacer chacun un Stress.",
 	"companion.training.armored.name": "Caparaçonné",
 	"companion.training.armored.text":
-		"Quand votre compagnon subit des dégâts, vous pouvez cocher un de vos emplacements d'armure au lieu de cocher un de ses Stress.",
+		"Quand votre compagnon subit des dégâts, vous pouvez cocher un de vos Emplacements d'armure au lieu de cocher un de ses Stress.",
 	"companion.training.vicious.name": "Féroce",
 	"companion.training.vicious.text":
 		"Augmentez d'un cran les dés de dégâts ou la portée de votre compagnon (d6 à d8, Courte à Longue, etc.).",
@@ -63,7 +63,7 @@ export const fr: Record<TranslationKey, string> = {
 		"Votre compagnon gagne un emplacement de Stress supplémentaire.",
 	"companion.training.bonded.name": "Lié",
 	"companion.training.bonded.text":
-		"Quand vous cochez votre dernier Point de vie, votre compagnon se précipite à vos côtés pour vous réconforter. Lancez un nombre de d6 égal à ses emplacements de Stress non cochés et cochez-les. Si au moins un dé donne 6, votre compagnon vous aide à vous relever. Effacez votre dernier Point de vie et revenez dans la scène.",
+		"Quand vous cochez votre dernier Point de Blessure, votre compagnon se précipite à vos côtés pour vous réconforter. Lancez un nombre de d6 égal à ses emplacements de Stress non cochés et cochez-les. Si au moins un dé donne 6, votre compagnon vous aide à vous relever. Effacez votre dernier Point de Blessure et revenez dans la scène.",
 	"companion.training.aware.name": "Alerte",
 	"companion.training.aware.text":
 		"Votre compagnon gagne définitivement un bonus de +2 à son Esquive.",
@@ -95,7 +95,7 @@ export const fr: Record<TranslationKey, string> = {
 	"srd.physicalAbbreviation": "phy",
 	"srd.weaponMeta": "{trait} - {range} · {damage} {damageType} · {burden}",
 	"srd.armorMeta": "Seuils {minor}/{major} · Valeur {score}",
-	"srd.tierLabel": "Rang",
+	"srd.tierLabel": "Palier",
 	"creation.startingInventory":
 		"Torche, 50 pieds de corde, provisions de base, une potion de soin mineure ou une potion d'endurance mineure",
 	"creation.mixedAncestry": "Ascendance mixte : {primary} et {secondary}.",
@@ -105,10 +105,10 @@ export const fr: Record<TranslationKey, string> = {
 	"creation.foundationFeature":
 		"{feature} (fondation de {subclass}) : {description}",
 	"sheet.mixed.next":
-		"1re capacité : {name} - ajoutez maintenant l'ascendance de la 2e capacité.",
-	"sheet.mixed.first": "Ajoutez l'ascendance dont vous prenez la PREMIÈRE capacité.",
+		"1re aptitude : {name} - ajoutez maintenant l'ascendance de la 2e aptitude.",
+	"sheet.mixed.first": "Ajoutez l'ascendance dont vous prenez la PREMIÈRE aptitude.",
 	"sheet.mixed.help":
-		"Combinez deux ascendances : la première capacité de l'une, la seconde de l'autre.",
+		"Combinez deux ascendances : la première aptitude de l'une, la seconde de l'autre.",
 	"sheet.removeCurrency": "Retirer la monnaie {count}",
 	"sheet.removeCard": "Retirer la carte d'héritage",
 	"sheet.removeNamed": "Retirer {name}",
@@ -152,7 +152,7 @@ export const fr: Record<TranslationKey, string> = {
 	"sheet.markHp": "Cocher {count} PB",
 	"sheet.vaultCount": "Caveau ({count})",
 	"sheet.vaultHint":
-		"Cartes rangées. Échanger l'une d'elles dans votre équipement actif coûte son coût de rappel en Stress pendant la partie ; l'échange pendant un temps mort est gratuit.",
+		"Cartes rangées. Échanger l'une d'elles dans votre équipement actif coûte son coût de rappel en Stress pendant la partie ; l'échange pendant une pause est gratuit.",
 	"sheet.toLoadout": "Vers l'équipement actif",
 	"term.adversaries": "Adversaires",
 	"term.armor": "Armure",
@@ -163,8 +163,8 @@ export const fr: Record<TranslationKey, string> = {
 	"term.items": "Objets",
 	"term.weapon": "Arme",
 	"term.wheelchair": "Fauteuil roulant",
-	"ui.dynamic.1st.feature": "1re capacité",
-	"ui.dynamic.2nd.feature": "2e capacité",
+	"ui.dynamic.1st.feature": "1re aptitude",
+	"ui.dynamic.2nd.feature": "2e aptitude",
 	"ui.dynamic.add": "Ajouter",
 	"insert.canvas.label": "Canevas",
 	"insert.note.label": "Note",
@@ -279,7 +279,7 @@ export const fr: Record<TranslationKey, string> = {
 		"Échec de l'enregistrement de l'adversaire personnalisé. Consultez la console pour plus de détails.",
 	"ui.basic.information": "Informations de base",
 	"ui.name": "Nom",
-	"ui.tier": "Rang",
+	"ui.tier": "Palier",
 	"ui.type": "Type",
 	"ui.members.per.hp.e.g.5": "Membres par PB (p. ex. 5)",
 	"ui.statistics": "Statistiques",
@@ -374,8 +374,8 @@ export const fr: Record<TranslationKey, string> = {
 	"ui.close.card.picker": "Fermer le sélecteur de cartes",
 	"ui.search.cards": "Rechercher des cartes…",
 	"ui.mixed.ancestry": "Ascendance mixte",
-	"ui.tier.filter": "Filtre de rang",
-	"ui.all.tiers": "Tous les rangs",
+	"ui.tier.filter": "Filtre de palier",
+	"ui.all.tiers": "Tous les paliers",
 	"ui.level.filter": "Filtre de niveau",
 	"ui.all.levels": "Tous les niveaux",
 	"ui.level": "Niveau",
@@ -424,7 +424,7 @@ export const fr: Record<TranslationKey, string> = {
 		"Commencez avec +2 dans deux Expériences. Chaque fois que vous gagnez une nouvelle Expérience, votre compagnon en gagne une aussi. Toutes les nouvelles Expériences commencent à +2.",
 	"ui.example.companion.experiences": "Exemples d'Expériences de compagnon :",
 	"ui.make.a.spellcast.roll.to.connect.with.your.companion.and.command.them.to.take.action.spend.a.hope.to.add.an.applicable.companion.experience.to.the.roll.on.a.success.with.hope.if.your.next.action.builds.on.their.success.you.gain.advantage.on.the.roll":
-		"Faites un **jet d'incantation** pour entrer en contact avec votre compagnon et lui ordonner d'agir. **Dépensez un Espoir** pour ajouter une Expérience de compagnon applicable au jet. En cas de réussite avec Espoir, si votre prochaine action s'appuie sur sa réussite, vous avez l'avantage sur le jet.",
+		"Faites un **jet d'Incantation** pour entrer en contact avec votre compagnon et lui ordonner d'agir. **Dépensez un Espoir** pour ajouter une Expérience de compagnon applicable au jet. En cas de réussite avec Espoir, si votre prochaine action s'appuie sur sa réussite, vous avez l'avantage sur le jet.",
 	"ui.attack.damage": "Attaque & dégâts",
 	"ui.standard.attack": "Attaque standard",
 	"ui.range.starts.at.melee": "Portée (commence à Mêlée)",
@@ -435,7 +435,7 @@ export const fr: Record<TranslationKey, string> = {
 	"ui.when.your.companion.would.take.any.amount.of.damage.they.mark.a.stress.when.they.mark.their.last.stress.they.drop.out.of.the.scene.by.hiding.fleeing.or.a.similar.action.they.remain.unavailable.until.the.start.of.your.next.long.rest.where.they.return.with.1.stress.cleared":
 		"Quand votre compagnon subit des dégâts, quel qu'en soit le montant, il coche un Stress. Quand il coche son dernier Stress, il quitte la scène (en se cachant, en fuyant ou par une action similaire). Il reste indisponible jusqu'au début de votre prochain long repos, où il revient avec 1 Stress effacé.",
 	"ui.when.you.choose.a.downtime.move.that.clears.stress.on.yourself.your.companion.clears.an.equal.number.of.stress":
-		"Quand vous choisissez une action de temps mort qui efface du Stress sur vous-même, votre compagnon efface le même nombre de Stress.",
+		"Quand vous choisissez une acte de pause qui efface du Stress sur vous-même, votre compagnon efface le même nombre de Stress.",
 	"ui.training": "Dressage",
 	"ui.when.your.character.levels.up.choose.one.available.option.for.your.companion.from.the.following.list.and.mark.it.here":
 		"Quand votre personnage monte de niveau, choisissez pour votre compagnon une option disponible dans la liste suivante et cochez-la ici.",
@@ -452,20 +452,20 @@ export const fr: Record<TranslationKey, string> = {
 	"ui.add.your.current.level.to.your.damage.thresholds":
 		"Ajoutez votre niveau actuel à vos seuils de dégâts.",
 	"ui.minor.damage": "Dégâts mineurs",
-	"ui.major.damage.threshold": "Seuil de dégâts majeurs",
+	"ui.major.damage.threshold": "Seuil de dégâts Majeurs",
 	"ui.major.damage": "Dégâts majeurs",
-	"ui.severe.damage.threshold": "Seuil de dégâts graves",
+	"ui.severe.damage.threshold": "Seuil de dégâts Graves",
 	"ui.severe.damage": "Dégâts graves",
 	"ui.massive.damage": "Dégâts massifs",
 	"ui.hp": "PB",
-	"ui.double.the.severe.threshold": "Double du seuil de dégâts graves",
+	"ui.double.the.severe.threshold": "Double du seuil de dégâts Graves",
 	"ui.massive.damage.threshold.double.severe":
 		"Seuil de dégâts massifs (double du seuil grave)",
 	"ui.hope": "Espoir",
 	"ui.max.hope": "Espoir max",
 	"ui.spend.a.hope.to.use.an.experience.or.help.an.ally":
 		"Dépensez un Espoir pour utiliser une Expérience ou aider un allié.",
-	"ui.hope.feature": "Capacité d'Espoir",
+	"ui.hope.feature": "Aptitude d'Espoir",
 	"ui.experience": "Expérience",
 	"ui.rows": "Lignes",
 	"ui.custom.currencies": "Monnaies personnalisées",
@@ -477,8 +477,8 @@ export const fr: Record<TranslationKey, string> = {
 	"ui.bags": "Sacs",
 	"ui.gold.chest": "Coffre d'or",
 	"ui.chest": "Coffre",
-	"ui.class.feature": "Capacité de classe",
-	"ui.class.feature.168": "Capacité de classe",
+	"ui.class.feature": "Aptitude de classe",
+	"ui.class.feature.168": "Aptitude de classe",
 	"ui.heritage.cards": "Cartes d'héritage",
 	"ui.add.170": "+ Ajouter",
 	"ui.card": "carte",
@@ -488,7 +488,7 @@ export const fr: Record<TranslationKey, string> = {
 	"ui.notes": "Notes",
 	"ui.trait.range": "Trait & portée",
 	"ui.damage.dice.type": "Dés & type de dégâts",
-	"ui.feature": "Capacité",
+	"ui.feature": "Aptitude",
 	"ui.active.weapons": "Armes actives",
 	"ui.first.hand": "Première main",
 	"ui.second.hand": "Seconde main",
@@ -531,7 +531,7 @@ export const fr: Record<TranslationKey, string> = {
 	"ui.less.difficult.shorter": "Moins difficile / plus court",
 	"ui.2.solo.adversaries": "2+ adversaires Solo",
 	"ui.1d4.or.2.damage": "+1d4 ou +2 aux dégâts",
-	"ui.lower.tier.adversary": "Adversaire de rang inférieur",
+	"ui.lower.tier.adversary": "Adversaire de palier inférieur",
 	"ui.no.bruisers.hordes.leaders.solos":
 		"Pas de Cogneurs / Hordes / Meneurs / Solos",
 	"ui.more.dangerous.longer": "Plus dangereux / plus long",
@@ -543,7 +543,7 @@ export const fr: Record<TranslationKey, string> = {
 	"ui.solo": "Solo",
 	"ui.battle.calculator": "Calculateur de bataille",
 	"ui.number.of.pcs": "Nombre de PJ",
-	"ui.any.tier": "Tout rang",
+	"ui.any.tier": "Tout palier",
 	"ui.any.source": "Toute source",
 	"ui.insert.encounter": "Insérer la rencontre",
 	"ui.insert.with.unspent.battle.points":
@@ -646,45 +646,45 @@ export const fr: Record<TranslationKey, string> = {
 	"wizard.transformation.hint":
 		"Choisissez éventuellement une transformation Espoir & Peur. Vous pouvez passer cette étape.",
 	"wizard.transformation.placeholder":
-		"Sélectionnez une transformation pour voir ses capacités.",
+		"Sélectionnez une transformation pour voir ses aptitudes.",
 
 	"wizard.class.hint":
-		"Chaque classe remplit la feuille avec son Esquive, ses traits suggérés, ses capacités et son équipement de départ. Tout reste modifiable ensuite.",
+		"Chaque classe remplit la feuille avec son Esquive, ses traits suggérés, ses aptitudes et son équipement de départ. Tout reste modifiable ensuite.",
 	"wizard.class.placeholder":
 		"Sélectionnez une classe à gauche pour lire sa description complète.",
 	"wizard.class.meta": "Esquive {evasion} · PB {hp}",
 	"wizard.class.suggestedTraits": "Traits suggérés :",
 	"wizard.class.suggestedEquipment": "Équipement suggéré :",
-	"wizard.class.hopeFeature": "Capacité d'Espoir :",
+	"wizard.class.hopeFeature": "Aptitude d'Espoir :",
 	"wizard.class.startingItem": "Objet de départ :",
 	"wizard.choose": "Choisir {name}",
 
 	"wizard.subclass.noClass": "Choisissez d'abord une classe (ou passez cette étape).",
 	"wizard.subclass.hint":
-		"Chaque sous-classe de {className} confère ses propres capacités de fondation.",
+		"Chaque sous-classe de {className} confère ses propres aptitudes de base.",
 	"wizard.subclass.spellcast": "Incantation : {trait}",
 	"wizard.subclass.placeholder":
-		"Sélectionnez une sous-classe à gauche pour lire ses capacités de fondation.",
+		"Sélectionnez une sous-classe à gauche pour lire ses aptitudes de base.",
 	"wizard.subclass.foundation": "fondation",
 
 	"wizard.heritage.placeholder":
-		"Sélectionnez {kind} à gauche pour lire ses capacités.",
+		"Sélectionnez {kind} à gauche pour lire ses aptitudes.",
 	"wizard.heritage.community": "une communauté",
 	"wizard.ancestry.mixed": "Ascendance mixte",
 	"wizard.ancestry.mixedPrompt":
-		"Combinez deux ascendances : la première capacité de l'une et la seconde capacité de l'autre.",
+		"Combinez deux ascendances : la première aptitude de l'une et la seconde aptitude de l'autre.",
 	"wizard.ancestry.pickFirst":
-		"Choisissez l'ascendance dont vous prenez la PREMIÈRE capacité.",
+		"Choisissez l'ascendance dont vous prenez la PREMIÈRE aptitude.",
 	"wizard.ancestry.pickSecond":
-		"Première capacité : {name}. Choisissez maintenant l'ascendance dont vous prenez la SECONDE capacité.",
-	"wizard.ancestry.summary": "{first} (1re capacité) + {second} (2e capacité)",
-	"wizard.ancestry.useFirst": "Prendre la 1re capacité de {name}",
-	"wizard.ancestry.pickedFirst": "Choisie comme 1re capacité",
-	"wizard.ancestry.useSecond": "Prendre la 2e capacité de {name}",
-	"wizard.ancestry.firstTag": "1re capacité",
-	"wizard.ancestry.secondTag": "2e capacité",
+		"Première aptitude : {name}. Choisissez maintenant l'ascendance dont vous prenez la SECONDE aptitude.",
+	"wizard.ancestry.summary": "{first} (1re aptitude) + {second} (2e aptitude)",
+	"wizard.ancestry.useFirst": "Prendre la 1re aptitude de {name}",
+	"wizard.ancestry.pickedFirst": "Choisie comme 1re aptitude",
+	"wizard.ancestry.useSecond": "Prendre la 2e aptitude de {name}",
+	"wizard.ancestry.firstTag": "1re aptitude",
+	"wizard.ancestry.secondTag": "2e aptitude",
 	"wizard.ancestry.placeholder":
-		"Sélectionnez une ascendance à gauche pour lire ses capacités.",
+		"Sélectionnez une ascendance à gauche pour lire ses aptitudes.",
 
 	"wizard.experiences.hint":
 		"Écrivez deux Expériences : de courtes phrases sur le passé de votre personnage, pour lesquelles il pourra dépenser de l'Espoir en jeu. Les deux commencent à +2. Exemples : « Élevé par des loups », « Ancien garde royal », « Marchand à la langue d'argent », « Apprentie herboriste ».",

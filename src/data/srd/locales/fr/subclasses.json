@@ -3,29 +3,29 @@
 		"name": "Troubadour",
 		"foundation": [
 			{
-				"name": "Artiste doué",
-				"description": "Vous pouvez jouer trois types de chansons différents, une fois chacun par long repos ; décrivez comment vous vous produisez devant les autres pour obtenir l'effet indiqué. Chanson apaisante : vous et tous vos alliés à Courte portée effacez un Point de vie. Chanson épique : rendez temporairement Vulnérable une cible à Courte portée. Chanson déchirante : vous et tous vos alliés à Courte portée gagnez un Espoir."
+				"name": "Artiste talentueux",
+				"description": "Vous pouvez jouer trois types de chansons différents, une fois chacun par long repos ; décrivez comment vous vous produisez devant les autres pour obtenir l'effet indiqué. Chanson apaisante : vous et tous vos alliés à Courte portée effacez un Point de Blessure. Chanson épique : rendez temporairement Vulnérable une cible à Courte portée. Chanson déchirante : vous et tous vos alliés à Courte portée gagnez un Espoir."
 			}
 		],
 		"specialization": [
 			{
 				"name": "Maestro",
-				"description": "Vos chansons de ralliement raffermissent le courage de ceux qui les écoutent. Lorsque vous donnez un dé de ralliement à un allié, il peut gagner un Espoir ou effacer un Stress."
+				"description": "Vos chansons de ralliement raffermissent le courage de ceux qui les écoutent. Lorsque vous donnez un dé de Ralliement à un allié, il peut gagner un Espoir ou effacer un Stress."
 			}
 		],
 		"mastery": [
 			{
 				"name": "Virtuose",
-				"description": "Votre dé de ralliement passe à un d10. Vous êtes parmi les plus grands de votre art. Chacune de vos chansons d'Artiste doué peut être jouée deux fois par long repos."
+				"description": "Votre dé de Ralliement passe à un d10. Vous êtes parmi les plus grands de votre art. Chacune de vos chansons d'Artiste doué peut être jouée deux fois par long repos."
 			}
 		],
 		"spellcastTrait": "Présence"
 	},
 	"wordsmith": {
-		"name": "Maître des mots",
+		"name": "Génie des mots",
 		"foundation": [
 			{
-				"name": "Discours enflammé",
+				"name": "Discours passionné",
 				"description": "Une fois par long repos, vous pouvez prononcer un discours sincère et inspirant. Tous les alliés à Longue portée effacent 2 Stress."
 			},
 			{
@@ -36,41 +36,41 @@
 		"specialization": [
 			{
 				"name": "Éloquent",
-				"description": "Vos paroles émouvantes remontent le moral. Une fois par session, lorsque vous encouragez un allié, vous pouvez choisir l'un des effets suivants : lui permettre de trouver un objet ou un outil ordinaire dont il a besoin ; Aider un allié sans dépenser d'Espoir ; lui accorder une action de temps mort supplémentaire lors de son prochain repos."
+				"description": "Vos paroles émouvantes remontent le moral. Une fois par session, lorsque vous encouragez un allié, vous pouvez choisir l'un des effets suivants : lui permettre de trouver un objet ou un outil ordinaire dont il a besoin ; Aider un allié sans dépenser d'Espoir ; lui accorder une acte de pause supplémentaire lors de son prochain repos."
 			}
 		],
 		"mastery": [
 			{
 				"name": "Poésie épique",
-				"description": "Votre dé de ralliement passe à un d10. De plus, lorsque vous Aidez un allié, vous pouvez narrer le moment comme si vous écriviez le récit de son héroïsme dans des mémoires. Dans ce cas, lancez un d10 comme dé d'avantage."
+				"description": "Votre dé de Ralliement passe à un d10. De plus, lorsque vous Aidez un allié, vous pouvez narrer le moment comme si vous écriviez le récit de son héroïsme dans des mémoires. Dans ce cas, lancez un d10 comme dé d'avantage."
 			}
 		],
 		"spellcastTrait": "Présence"
 	},
 	"warden-of-the-elements": {
-		"name": "Gardien des éléments",
+		"name": "Protecteur des éléments",
 		"foundation": [
 			{
 				"name": "Incarnation élémentaire",
-				"description": "Cochez un Stress pour Canaliser l'un des éléments suivants jusqu'à ce que vous subissiez des dégâts graves ou jusqu'à votre prochain repos. Feu : lorsqu'un adversaire en Mêlée vous inflige des dégâts, il subit 1d10 dégâts magiques. Terre : gagnez un bonus à vos seuils de dégâts égal à votre Compétence. Eau : lorsque vous infligez des dégâts à un adversaire en Mêlée, tous les autres adversaires à Très Courte portée doivent cocher un Stress. Air : vous pouvez léviter, ce qui vous donne l'avantage aux jets d'Agilité."
+				"description": "Cochez un Stress pour Canaliser l'un des éléments suivants jusqu'à ce que vous subissiez des dégâts Graves ou jusqu'à votre prochain repos. Feu : lorsqu'un adversaire en Mêlée vous inflige des dégâts, il subit 1d10 dégâts magiques. Terre : gagnez un bonus à vos seuils de dégâts égal à votre Compétence. Eau : lorsque vous infligez des dégâts à un adversaire en Mêlée, tous les autres adversaires à Très Courte portée doivent cocher un Stress. Air : vous pouvez léviter, ce qui vous donne l'avantage aux jets d'Agilité."
 			}
 		],
 		"specialization": [
 			{
 				"name": "Aura élémentaire",
-				"description": "Une fois par repos pendant que vous Canalisez, vous pouvez adopter une aura correspondant à votre élément, qui affecte les cibles à Courte portée. Feu : lorsqu'un adversaire coche 1 Point de vie ou plus, il doit aussi cocher un Stress. Terre : vos alliés gagnent un bonus de +1 en Force. Eau : lorsqu'un adversaire vous inflige des dégâts, cochez un Stress pour le déplacer n'importe où à Très Courte portée. Air : lorsque vous ou un allié subissez des dégâts depuis une distance supérieure à la mêlée, réduisez les dégâts de 1d8."
+				"description": "Une fois par repos pendant que vous Canalisez, vous pouvez adopter une aura correspondant à votre élément, qui affecte les cibles à Courte portée. Feu : lorsqu'un adversaire coche 1 Point de Blessure ou plus, il doit aussi cocher un Stress. Terre : vos alliés gagnent un bonus de +1 en Force. Eau : lorsqu'un adversaire vous inflige des dégâts, cochez un Stress pour le déplacer n'importe où à Très Courte portée. Air : lorsque vous ou un allié subissez des dégâts depuis une distance supérieure à la mêlée, réduisez les dégâts de 1d8."
 			}
 		],
 		"mastery": [
 			{
-				"name": "Domination élémentaire",
-				"description": "Pendant que vous Canalisez, vous gagnez un avantage supplémentaire selon l'élément. Feu : gagnez +1 en Compétence pour les attaques et les sorts qui infligent des dégâts. Terre : lorsque vous cocheriez des Points de vie, lancez un d6 par Point de vie coché ; chaque résultat de 6 réduit de 1 les Points de vie cochés. Eau : lorsqu'une attaque contre vous réussit, cochez un Stress pour rendre temporairement Vulnérable l'attaquant. Air : gagnez +1 en Esquive et vous pouvez voler."
+				"name": "Territoire élémentaire",
+				"description": "Pendant que vous Canalisez, vous gagnez un avantage supplémentaire selon l'élément. Feu : gagnez +1 en Compétence pour les attaques et les sorts qui infligent des dégâts. Terre : lorsque vous cocheriez des Points de Blessure, lancez un d6 par Point de Blessure coché ; chaque résultat de 6 réduit de 1 les Points de Blessure cochés. Eau : lorsqu'une attaque contre vous réussit, cochez un Stress pour rendre temporairement Vulnérable l'attaquant. Air : gagnez +1 en Esquive et vous pouvez voler."
 			}
 		],
 		"spellcastTrait": "Instinct"
 	},
 	"warden-of-renewal": {
-		"name": "Gardien du renouveau",
+		"name": "Protecteur du renouveau",
 		"foundation": [
 			{
 				"name": "Clarté de la nature",
@@ -78,29 +78,29 @@
 			},
 			{
 				"name": "Régénération",
-				"description": "Touchez une créature et dépensez 3 Espoirs. Cette créature efface 1d4 Points de vie."
+				"description": "Touchez une créature et dépensez 3 Espoirs. Cette créature efface 1d4 Points de Blessure."
 			}
 		],
 		"specialization": [
 			{
-				"name": "Portée régénératrice",
+				"name": "Allonge régénératrice",
 				"description": "Vous pouvez cibler des créatures à Très Courte portée avec votre capacité Régénération."
 			},
 			{
-				"name": "Protection du gardien",
-				"description": "Une fois par long repos, dépensez 2 Espoirs pour effacer 2 Points de vie à 1d4 alliés à Courte portée."
+				"name": "Soutien du protecteur",
+				"description": "Une fois par long repos, dépensez 2 Espoirs pour effacer 2 Points de Blessure à 1d4 alliés à Courte portée."
 			}
 		],
 		"mastery": [
 			{
 				"name": "Défenseur",
-				"description": "Lorsque vous êtes sous Forme bestiale et qu'un allié à Courte portée coche 2 Points de vie ou plus, vous pouvez cocher un Stress pour réduire de 1 le nombre de Points de vie qu'il coche."
+				"description": "Lorsque vous êtes sous Forme bestiale et qu'un allié à Courte portée coche 2 Points de Blessure ou plus, vous pouvez cocher un Stress pour réduire de 1 le nombre de Points de Blessure qu'il coche."
 			}
 		],
 		"spellcastTrait": "Instinct"
 	},
 	"stalwart": {
-		"name": "Indéfectible",
+		"name": "Robuste",
 		"foundation": [
 			{
 				"name": "Inébranlable",
@@ -108,7 +108,7 @@
 			},
 			{
 				"name": "Volonté de fer",
-				"description": "Lorsque vous subissez des dégâts physiques, vous pouvez cocher un emplacement d'armure supplémentaire pour réduire la gravité des dégâts d'un seuil."
+				"description": "Lorsque vous subissez des dégâts physiques, vous pouvez cocher un Emplacement d'armure supplémentaire pour réduire la gravité des dégâts d'un seuil."
 			}
 		],
 		"specialization": [
@@ -117,36 +117,36 @@
 				"description": "Vous gagnez un bonus permanent de +2 à tous vos seuils de dégâts."
 			},
 			{
-				"name": "Frères d'armes",
-				"description": "Lorsqu'un allié à Très Courte portée subit des dégâts, vous pouvez cocher un emplacement d'armure pour réduire la gravité des dégâts d'un seuil."
+				"name": "Frères d’armes",
+				"description": "Lorsqu'un allié à Très Courte portée subit des dégâts, vous pouvez cocher un Emplacement d'armure pour réduire la gravité des dégâts d'un seuil."
 			}
 		],
 		"mastery": [
 			{
-				"name": "Intrépide",
+				"name": "Téméraire",
 				"description": "Vous gagnez un bonus permanent de +3 à tous vos seuils de dégâts."
 			},
 			{
-				"name": "Protecteur loyal",
-				"description": "Lorsqu'un allié à Courte portée a 2 Points de vie ou moins restants et s'apprête à subir des dégâts, vous pouvez cocher un Stress pour vous précipiter à ses côtés et subir les dégâts à sa place."
+				"name": "Loyal protecteur",
+				"description": "Lorsqu'un allié à Courte portée a 2 Points de Blessure ou moins restants et s'apprête à subir des dégâts, vous pouvez cocher un Stress pour vous précipiter à ses côtés et subir les dégâts à sa place."
 			}
 		]
 	},
 	"vengeance": {
-		"name": "Vengeance",
+		"name": "Vengeur",
 		"foundation": [
 			{
-				"name": "À l'aise",
+				"name": "Détendu",
 				"description": "Vous gagnez un emplacement de Stress supplémentaire."
 			},
 			{
 				"name": "Revanche",
-				"description": "Lorsqu'un adversaire en Mêlée réussit une attaque contre vous, vous pouvez cocher 2 Stress pour forcer l'attaquant à cocher un Point de vie."
+				"description": "Lorsqu'un adversaire en Mêlée réussit une attaque contre vous, vous pouvez cocher 2 Stress pour forcer l'attaquant à cocher un Point de Blessure."
 			}
 		],
 		"specialization": [
 			{
-				"name": "Acte de représailles",
+				"name": "En représailles",
 				"description": "Lorsqu'un adversaire blesse un allié en Mêlée de vous, gagnez un bonus de +1 à votre Compétence pour votre prochaine attaque réussie contre cet adversaire."
 			}
 		],
@@ -158,44 +158,44 @@
 		]
 	},
 	"beastbound": {
-		"name": "Lié aux bêtes",
+		"name": "Compagnon des bêtes",
 		"foundation": [
 			{
 				"name": "Compagnon",
-				"description": "Vous avez un fidèle compagnon animal. Prenez la fiche de Compagnon du rôdeur. Votre compagnon commence avec une Esquive de 10 et deux Expériences à +2. Son attaque inflige des dégâts physiques d6 en Mêlée. Commandez votre compagnon par un jet d'incantation ; dépensez de l'Espoir pour ajouter une Expérience du compagnon au jet. Votre compagnon coche du Stress au lieu de Points de vie ; s'il coche son dernier Stress, il disparaît et revient à votre prochain long repos avec un Stress effacé."
+				"description": "Vous avez un fidèle compagnon animal. Prenez la fiche de Compagnon du rôdeur. Votre compagnon commence avec une Esquive de 10 et deux Expériences à +2. Son attaque inflige des dégâts physiques d6 en Mêlée. Commandez votre compagnon par un jet d'Incantation ; dépensez de l'Espoir pour ajouter une Expérience du compagnon au jet. Votre compagnon coche du Stress au lieu de Points de Blessure ; s'il coche son dernier Stress, il disparaît et revient à votre prochain long repos avec un Stress effacé."
 			}
 		],
 		"specialization": [
 			{
-				"name": "Dressage expert",
+				"name": "Entraînement poussé",
 				"description": "Choisissez une option de montée de niveau supplémentaire pour votre compagnon."
 			},
 			{
-				"name": "Lien de bataille",
+				"name": "Liés dans la bataille",
 				"description": "Lorsqu'un adversaire vous attaque alors que votre compagnon est en Mêlée de lui, gagnez +2 à votre Esquive contre cette attaque."
 			}
 		],
 		"mastery": [
 			{
-				"name": "Dressage avancé",
+				"name": "Entraînement optimal",
 				"description": "Choisissez deux options de montée de niveau supplémentaires pour votre compagnon."
 			},
 			{
 				"name": "Ami fidèle",
-				"description": "Une fois par long repos, lorsque des dégâts feraient cocher le dernier Stress de votre compagnon ou votre dernier Point de vie et que vous êtes à Courte portée l'un de l'autre, vous ou votre compagnon pouvez vous précipiter aux côtés de l'autre et subir les dégâts à sa place."
+				"description": "Une fois par long repos, lorsque des dégâts feraient cocher le dernier Stress de votre compagnon ou votre dernier Point de Blessure et que vous êtes à Courte portée l'un de l'autre, vous ou votre compagnon pouvez vous précipiter aux côtés de l'autre et subir les dégâts à sa place."
 			}
 		],
 		"spellcastTrait": "Agilité"
 	},
 	"wayfinder": {
-		"name": "Éclaireur",
+		"name": "Explorateur",
 		"foundation": [
 			{
 				"name": "Prédateur impitoyable",
-				"description": "Lorsque vous faites un jet de dégâts, vous pouvez cocher un Stress pour gagner +1 en Compétence pour ce jet. Lorsque vous infligez des dégâts graves à un adversaire, il doit cocher un Stress."
+				"description": "Lorsque vous faites un jet de dégâts, vous pouvez cocher un Stress pour gagner +1 en Compétence pour ce jet. Lorsque vous infligez des dégâts Graves à un adversaire, il doit cocher un Stress."
 			},
 			{
-				"name": "Chemin à suivre",
+				"name": "Itinéraire direct",
 				"description": "Lorsque vous voyagez vers un lieu où vous êtes déjà allé ou que vous portez un objet provenant de ce lieu, vous pouvez identifier le chemin le plus court et le plus direct pour vous y rendre."
 			}
 		],
@@ -214,17 +214,17 @@
 		"spellcastTrait": "Agilité"
 	},
 	"nightwalker": {
-		"name": "Marcheur de la nuit",
+		"name": "Marchenuit",
 		"foundation": [
 			{
-				"name": "Pas d'ombre",
+				"name": "Pas des ombres",
 				"description": "Cochez un Stress en entrant dans une zone d'obscurité ou une ombre pour vous téléporter vers une autre ombre à Longue portée, en arrivant Camouflé."
 			}
 		],
 		"specialization": [
 			{
-				"name": "Nuage sombre",
-				"description": "Faites un jet d'incantation (15) pour créer un nuage sombre couvrant une zone à Courte portée. Ceux qui sont à l'intérieur du nuage ne peuvent pas voir à l'extérieur, et ceux qui sont à l'extérieur ne peuvent pas voir à l'intérieur. Vous êtes Camouflé face aux adversaires dont la ligne de vue est bloquée par le nuage."
+				"name": "Nuage noir",
+				"description": "Faites un jet d'Incantation (15) pour créer un nuage sombre couvrant une zone à Courte portée. Ceux qui sont à l'intérieur du nuage ne peuvent pas voir à l'extérieur, et ceux qui sont à l'extérieur ne peuvent pas voir à l'intérieur. Vous êtes Camouflé face aux adversaires dont la ligne de vue est bloquée par le nuage."
 			},
 			{
 				"name": "Adrénaline",
@@ -237,7 +237,7 @@
 				"description": "Vous gagnez un bonus permanent de +1 à votre Esquive. La portée de Pas d'ombre s'étend jusqu'à la Très Longue portée."
 			},
 			{
-				"name": "Disparition",
+				"name": "Disparition totale",
 				"description": "Cochez un Stress pour devenir Camouflé à tout moment (cela efface aussi automatiquement la condition Bloqué). Vous restez Camouflé jusqu'à ce que vous obteniez un résultat avec la Peur ou jusqu'à votre prochain repos."
 			}
 		],
@@ -247,34 +247,34 @@
 		"name": "Syndicat",
 		"foundation": [
 			{
-				"name": "Bien connecté",
+				"name": "Réseau de relations",
 				"description": "Lorsque vous arrivez dans une ville ou un lieu important, vous y connaissez quelqu'un. Donnez-lui un nom, notez son utilité et choisissez un fait : il vous doit une faveur (mais il est difficile à trouver), il vous demandera quelque chose en échange, il est toujours dans le pétrin, vous avez été amants, ou vous ne vous êtes pas quittés en bons termes."
 			}
 		],
 		"specialization": [
 			{
-				"name": "Contacts partout",
+				"name": "Contacts multiples",
 				"description": "Une fois par session, sollicitez brièvement un contact louche pour obtenir un avantage : une poignée d'or, un outil unique ou un objet ordinaire ; un bonus de +3 au dé d'Espoir ou de Peur de votre prochain jet ; ou ajoutez 2d8 à votre prochain jet de dégâts."
 			}
 		],
 		"mastery": [
 			{
-				"name": "Renfort fiable",
-				"description": "Contacts partout peut être utilisé trois fois par session. Options supplémentaires : lorsque vous cochez 1 Point de vie ou plus, un contact peut réduire ce nombre de 1 ; lorsque vous faites un jet de Présence en conversation, vous pouvez lancer un d20 comme dé d'Espoir."
+				"name": "Renforts fiables",
+				"description": "Contacts partout peut être utilisé trois fois par session. Options supplémentaires : lorsque vous cochez 1 Point de Blessure ou plus, un contact peut réduire ce nombre de 1 ; lorsque vous faites un jet de Présence en conversation, vous pouvez lancer un d20 comme dé d'Espoir."
 			}
 		],
 		"spellcastTrait": "Finesse"
 	},
 	"divine-wielder": {
-		"name": "Porteur divin",
+		"name": "Arme divine",
 		"foundation": [
 			{
 				"name": "Arme spirituelle",
 				"description": "Une arme de mêlée ou à Très Courte portée équipée peut voler pour attaquer un adversaire à Courte portée, puis revenir vers vous. Cochez un Stress pour cibler un adversaire supplémentaire avec la même attaque."
 			},
 			{
-				"name": "Toucher clément",
-				"description": "Une fois par long repos, touchez une créature pour effacer 2 Points de vie ou 2 Stress."
+				"name": "Contact salvateur",
+				"description": "Une fois par long repos, touchez une créature pour effacer 2 Points de Blessure ou 2 Stress."
 			}
 		],
 		"specialization": [
@@ -308,10 +308,10 @@
 		"mastery": [
 			{
 				"name": "Ascendant",
-				"description": "Vous gagnez un bonus permanent de +4 à votre seuil de dégâts graves."
+				"description": "Vous gagnez un bonus permanent de +4 à votre seuil de dégâts Graves."
 			},
 			{
-				"name": "Pouvoir des dieux",
+				"name": "Puissance des dieux",
 				"description": "En vol, votre capacité Ailes de lumière inflige 1d12 dégâts supplémentaires au lieu de 1d8."
 			}
 		],
@@ -334,7 +334,7 @@
 		"mastery": [
 			{
 				"name": "Transcendance",
-				"description": "Une fois par long repos, transformez-vous en manifestation physique de votre élément. Jusqu'à votre prochain repos, choisissez deux des avantages suivants : +4 à votre seuil de dégâts graves, +1 à un trait de personnage, +1 en Compétence, +2 en Esquive."
+				"description": "Une fois par long repos, transformez-vous en manifestation physique de votre élément. Jusqu'à votre prochain repos, choisissez deux des avantages suivants : +4 à votre seuil de dégâts Graves, +1 à un trait de personnage, +1 en Compétence, +2 en Esquive."
 			}
 		],
 		"spellcastTrait": "Instinct"
@@ -350,7 +350,7 @@
 		"specialization": [
 			{
 				"name": "Aide enchantée",
-				"description": "Lorsque vous Aidez un allié lors d'un jet d'incantation, lancez un d8 comme dé d'avantage. Une fois par long repos, après qu'un allié a fait un jet d'incantation avec votre aide, vous pouvez échanger les résultats de ses dés de dualité."
+				"description": "Lorsque vous Aidez un allié lors d'un jet d'Incantation, lancez un d8 comme dé d'avantage. Une fois par long repos, après qu'un allié a fait un jet d'Incantation avec votre aide, vous pouvez échanger les résultats de ses dés de Dualité."
 			}
 		],
 		"mastery": [
@@ -369,14 +369,14 @@
 				"description": "Lorsque vous ratez un jet avec la Peur, vous gagnez un Espoir."
 			},
 			{
-				"name": "Rituel de bataille",
+				"name": "Rituel de combat",
 				"description": "Une fois par long repos, avant un danger extrême ou face à un ennemi nettement supérieur, décrivez votre rituel ou votre préparation mentale. Effacez 2 Stress et gagnez 2 Espoirs."
 			}
 		],
 		"specialization": [
 			{
-				"name": "Relever le défi",
-				"description": "Tant qu'il vous reste 2 Points de vie ou moins de non cochés, vous pouvez lancer un d20 comme dé d'Espoir."
+				"name": "Relevez le défi",
+				"description": "Tant qu'il vous reste 2 Points de Blessure ou moins de non cochés, vous pouvez lancer un d20 comme dé d'Espoir."
 			}
 		],
 		"mastery": [
@@ -387,10 +387,10 @@
 		]
 	},
 	"call-of-the-slayer": {
-		"name": "Appel du pourfendeur",
+		"name": "Appel du tueur",
 		"foundation": [
 			{
-				"name": "Pourfendeur",
+				"name": "Tueur",
 				"description": "Gagnez une réserve de dés de pourfendeur. Sur tout jet avec l'Espoir, placez un d6 dans votre réserve de pourfendeur au lieu de gagner de l'Espoir. Vous pouvez stocker jusqu'à un nombre de dés de pourfendeur égal à votre Compétence. Lorsque vous faites un jet d'attaque ou de dégâts, dépensez autant de dés de pourfendeur que vous le souhaitez pour les lancer et les ajouter. À la fin de chaque session, effacez tous les dés de pourfendeur non dépensés et gagnez un Espoir par dé effacé."
 			}
 		],
@@ -403,7 +403,7 @@
 		"mastery": [
 			{
 				"name": "Préparation martiale",
-				"description": "Votre groupe accède à l'action de temps mort Préparation martiale. Décrivez comment vous instruisez et vous entraînez avec votre groupe ; vous et chaque allié participant gagnez un dé de pourfendeur d6 utilisable sur n'importe quel jet d'attaque ou de dégâts."
+				"description": "Votre groupe accède à l'acte de pause Préparation martiale. Décrivez comment vous instruisez et vous entraînez avec votre groupe ; vous et chaque allié participant gagnez un dé de pourfendeur d6 utilisable sur n'importe quel jet d'attaque ou de dégâts."
 			}
 		]
 	},
@@ -425,8 +425,8 @@
 				"description": "Prenez une autre carte de domaine supplémentaire de votre niveau ou inférieur dans un domaine auquel vous avez accès."
 			},
 			{
-				"name": "Mémoire parfaite",
-				"description": "Une fois par repos, lorsque vous rappelez une carte de domaine de votre Caveau, réduisez son coût de rappel de 1."
+				"name": "Rappel parfait",
+				"description": "Une fois par repos, lorsque vous rappelez une carte de domaine de votre caveau, réduisez son coût de rappel de 1."
 			}
 		],
 		"mastery": [
@@ -435,38 +435,38 @@
 				"description": "Prenez encore une autre carte de domaine supplémentaire de votre niveau ou inférieur dans un domaine auquel vous avez accès."
 			},
 			{
-				"name": "Expertise affûtée",
+				"name": "Expertise optimale",
 				"description": "Lorsque vous utilisez une Expérience, lancez un d6. Sur un résultat de 5 ou plus, vous pouvez utiliser l'Expérience sans dépenser d'Espoir."
 			}
 		],
 		"spellcastTrait": "Savoir"
 	},
 	"school-of-war": {
-		"name": "École de guerre",
+		"name": "École de la guerre",
 		"foundation": [
 			{
 				"name": "Mage de bataille",
-				"description": "Vous gagnez un emplacement de Point de vie supplémentaire."
+				"description": "Vous gagnez un emplacement de Point de Blessure supplémentaire."
 			},
 			{
-				"name": "Affronter sa peur",
+				"name": "Affronter ses peurs",
 				"description": "Lorsque vous réussissez avec la Peur un jet d'attaque, infligez 1d10 dégâts magiques supplémentaires."
 			}
 		],
 		"specialization": [
 			{
-				"name": "Conjurer un bouclier",
+				"name": "Invocation de bouclier",
 				"description": "Tant que vous avez au moins 2 Espoirs, ajoutez votre Compétence à votre Esquive."
 			},
 			{
-				"name": "Nourri par la peur",
+				"name": "Attisé par la peur",
 				"description": "Les dégâts supplémentaires d'Affronter sa peur passent à 2d10."
 			}
 		],
 		"mastery": [
 			{
-				"name": "Prospérer dans le chaos",
-				"description": "Lorsque vous réussissez une attaque, cochez un Stress après avoir lancé les dégâts pour forcer la cible à cocher un Point de vie supplémentaire."
+				"name": "S'épanouir dans le chaos",
+				"description": "Lorsque vous réussissez une attaque, cochez un Stress après avoir lancé les dégâts pour forcer la cible à cocher un Point de Blessure supplémentaire."
 			},
 			{
 				"name": "Sans peur",

@@ -102,7 +102,7 @@
 		"rarity": "Hope & Fear",
 		"category": "Consommable",
 		"name": "Potion de pas de plume",
-		"text": "Vous pouvez boire cette potion pour faire pousser de petites ailes à vos chevilles, qui vous donnent un bonus à votre Esquive égal à votre rang jusqu'à votre prochain repos."
+		"text": "Vous pouvez boire cette potion pour faire pousser de petites ailes à vos chevilles, qui vous donnent un bonus à votre Esquive égal à votre palier jusqu'à votre prochain repos."
 	},
 	{
 		"id": "HF-CN016",
@@ -200,7 +200,7 @@
 		"rarity": "Hope & Fear",
 		"category": "Consommable",
 		"name": "Malédiction du lanceur de sorts",
-		"text": "Quand vous libérez l'âme piégée de ce lanceur de sorts, vous pouvez lancer un sort d'une carte de votre Caveau comme si elle faisait partie de votre équipement actif. Cela ne fonctionne pas pour les cartes placées définitivement dans le Caveau."
+		"text": "Quand vous libérez l'âme piégée de ce lanceur de sorts, vous pouvez lancer un sort d'une carte de votre caveau comme si elle faisait partie de votre équipement actif. Cela ne fonctionne pas pour les cartes placées définitivement dans le caveau."
 	},
 	{
 		"id": "HF-CN030",
@@ -284,7 +284,7 @@
 		"rarity": "Hope & Fear",
 		"category": "Consommable",
 		"name": "Herbe à pipe",
-		"text": "Quand vous choisissez le mouvement de temps mort Effacer le Stress pendant un repos court, vous pouvez fumer cette feuille non enivrante pour effacer un Stress supplémentaire. Les autres PJ qui ont choisi le mouvement de temps mort Effacer le Stress bénéficient aussi de cet avantage."
+		"text": "Quand vous choisissez le acte de pause Effacer le Stress pendant un court repos, vous pouvez fumer cette feuille non enivrante pour effacer un Stress supplémentaire. Les autres PJ qui ont choisi le acte de pause Effacer le Stress bénéficient aussi de cet avantage."
 	},
 	{
 		"id": "HF-CN042",
@@ -326,7 +326,7 @@
 		"rarity": "Hope & Fear",
 		"category": "Consommable",
 		"name": "Fil à recoudre automatique",
-		"text": "Vous pouvez utiliser ce fil pour effacer soit un PB, soit 2 emplacements d'armure."
+		"text": "Vous pouvez utiliser ce fil pour effacer soit un PB, soit 2 Emplacements d'armure."
 	},
 	{
 		"id": "HF-CN048",
@@ -375,7 +375,7 @@
 		"rarity": "Hope & Fear",
 		"category": "Consommable",
 		"name": "Onguent de peau d'acier",
-		"text": "Vous pouvez appliquer cet onguent sur votre peau pour gagner un bonus à vos seuils de dégâts égal à votre rang jusqu'à la fin de la scène."
+		"text": "Vous pouvez appliquer cet onguent sur votre peau pour gagner un bonus à vos seuils de dégâts égal à votre palier jusqu'à la fin de la scène."
 	},
 	{
 		"id": "HF-CN055",
@@ -396,7 +396,7 @@
 		"rarity": "Hope & Fear",
 		"category": "Consommable",
 		"name": "Larmes du héros immortel",
-		"text": "Quand vous buvez cette potion, la mort ne peut vous toucher jusqu'à votre prochain long repos. Quand vous devriez cocher votre dernier PB, au lieu d'effectuer un mouvement de mort, vous faites un dernier jet d'action avant de sombrer dans un sommeil sans rêves jusqu'à ce qu'un allié choisisse le mouvement de temps mort Soigner les blessures pour effacer vos PB."
+		"text": "Quand vous buvez cette potion, la mort ne peut vous toucher jusqu'à votre prochain long repos. Quand vous devriez cocher votre dernier PB, au lieu d'effectuer un mouvement de mort, vous faites un dernier jet d'action avant de sombrer dans un sommeil sans rêves jusqu'à ce qu'un allié choisisse le acte de pause Soigner les blessures pour effacer vos PB."
 	},
 	{
 		"id": "HF-CN058",

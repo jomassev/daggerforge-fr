@@ -3,7 +3,7 @@
 		"id": "domain-card-dread-1-blighting-strike",
 		"name": "Frappe flétrissante",
 		"type": "Sort",
-		"text": "Faites un **jet d'incantation** contre une cible à Longue portée. Sur un succès :\n• Sur un jet avec l'Espoir, infligez **d6+1** dégâts magiques en utilisant votre Compétence. Sur un jet avec la Peur, infligez **d10+1** dégâts magiques en utilisant votre Compétence.\n• La prochaine attaque réussie de la cible inflige la moitié des dégâts.\n\nSur un échec, vous devez dépenser un Espoir ou cocher un Stress."
+		"text": "Faites un **jet d'Incantation** contre une cible à Longue portée. Sur un succès :\n• Sur un jet avec l'Espoir, infligez **d6+1** dégâts magiques en utilisant votre Compétence. Sur un jet avec la Peur, infligez **d10+1** dégâts magiques en utilisant votre Compétence.\n• La prochaine attaque réussie de la cible inflige la moitié des dégâts.\n\nSur un échec, vous devez dépenser un Espoir ou cocher un Stress."
 	},
 	{
 		"id": "domain-card-dread-1-umbral-veil",
@@ -15,7 +15,7 @@
 		"id": "domain-card-dread-1-voice-of-dread",
 		"name": "Voix de l'Effroi",
 		"type": "Sort",
-		"text": "Vous pouvez parler par magie à une créature que vous voyez, la tourmentant de vos paroles. Faites un **jet d'incantation** contre elle. Sur un succès, elle doit cocher un Stress et reste figée de terreur, ce qui la rend temporairement _Bloquée_."
+		"text": "Vous pouvez parler par magie à une créature que vous voyez, la tourmentant de vos paroles. Faites un **jet d'Incantation** contre elle. Sur un succès, elle doit cocher un Stress et reste figée de terreur, ce qui la rend temporairement _Bloquée_."
 	},
 	{
 		"id": "domain-card-dread-2-hideous-retribution",
@@ -27,7 +27,7 @@
 		"id": "domain-card-dread-2-siphon-essence",
 		"name": "Siphon d'essence",
 		"type": "Sort",
-		"text": "Faites un **jet d'incantation** contre une cible à Très Courte portée. Une fois par long repos, sur un succès, la cible subit **d12+4** dégâts magiques en utilisant votre Compétence. Sur un succès avec la Peur, vous gagnez un bonus de +1 à votre Compétence pour cette attaque.\n\nVous effacez un nombre de PB égal au nombre de PB que la cible a cochés à cause de cette attaque."
+		"text": "Faites un **jet d'Incantation** contre une cible à Très Courte portée. Une fois par long repos, sur un succès, la cible subit **d12+4** dégâts magiques en utilisant votre Compétence. Sur un succès avec la Peur, vous gagnez un bonus de +1 à votre Compétence pour cette attaque.\n\nVous effacez un nombre de PB égal au nombre de PB que la cible a cochés à cause de cette attaque."
 	},
 	{
 		"id": "domain-card-dread-3-shared-trauma",
@@ -39,7 +39,7 @@
 		"id": "domain-card-dread-3-terrify",
 		"name": "Terrifier",
 		"type": "Sort",
-		"text": "Faites un **jet d'incantation** contre une cible à Courte portée. Sur un succès, la cible coche **1d4** Stress, et vous pouvez la faire fuir d'une portée de distance par rapport à vous (par exemple de très courte à courte, ou de courte à longue). Sur un succès avec la Peur, la cible devient aussi temporairement _Vulnérable_."
+		"text": "Faites un **jet d'Incantation** contre une cible à Courte portée. Sur un succès, la cible coche **1d4** Stress, et vous pouvez la faire fuir d'une portée de distance par rapport à vous (par exemple de très courte à courte, ou de courte à longue). Sur un succès avec la Peur, la cible devient aussi temporairement _Vulnérable_."
 	},
 	{
 		"id": "domain-card-dread-4-chains-of-affliction",
@@ -87,31 +87,31 @@
 		"id": "domain-card-dread-7-wall-of-hunger",
 		"name": "Mur de faim",
 		"type": "Sort",
-		"text": "Faites un **jet d'incantation (10).** Sur un succès, vous pouvez dépenser un Espoir pour créer un mur visible d'énergie nécrotique grouillante entre deux points à Longue portée. Le mur dure jusqu'à ce que vous cochiez un PB ou que vous lanciez de nouveau ce sort. Une créature qui se trouve dans le mur quand il apparaît, ou qui le traverse, doit cocher 2 Stress."
+		"text": "Faites un **jet d'Incantation (10).** Sur un succès, vous pouvez dépenser un Espoir pour créer un mur visible d'énergie nécrotique grouillante entre deux points à Longue portée. Le mur dure jusqu'à ce que vous cochiez un PB ou que vous lanciez de nouveau ce sort. Une créature qui se trouve dans le mur quand il apparaît, ou qui le traverse, doit cocher 2 Stress."
 	},
 	{
 		"id": "domain-card-dread-8-dark-army",
 		"name": "Armée sombre",
 		"type": "Sort",
-		"text": "Faites un **jet d'incantation (14)**. Une fois par long repos, sur un succès, vous pouvez invoquer des démons qui vous entourent et vous suivent. Placez 8 jetons sur cette carte. Quand vous infligez des dégâts à une cible à Très Courte portée, vous pouvez dépenser autant de jetons que vous le souhaitez pour ajouter **1d8** par jeton dépensé à votre jet de dégâts. De plus, quand vous subissez des dégâts, vous pouvez dépenser autant de jetons que vous le souhaitez pour réduire les dégâts de **1d8** par jeton dépensé. Chaque fois que vous dépensez un jeton, un démon agit en votre nom, puis disparaît.\n\nQuand vous faites un repos, retirez tous les jetons non dépensés."
+		"text": "Faites un **jet d'Incantation (14)**. Une fois par long repos, sur un succès, vous pouvez invoquer des démons qui vous entourent et vous suivent. Placez 8 jetons sur cette carte. Quand vous infligez des dégâts à une cible à Très Courte portée, vous pouvez dépenser autant de jetons que vous le souhaitez pour ajouter **1d8** par jeton dépensé à votre jet de dégâts. De plus, quand vous subissez des dégâts, vous pouvez dépenser autant de jetons que vous le souhaitez pour réduire les dégâts de **1d8** par jeton dépensé. Chaque fois que vous dépensez un jeton, un démon agit en votre nom, puis disparaît.\n\nQuand vous faites un repos, retirez tous les jetons non dépensés."
 	},
 	{
 		"id": "domain-card-dread-8-eldritch-flesh",
 		"name": "Chair indicible",
 		"type": "Sort",
-		"text": "Vous gagnez un bonus de +1 à vos seuils de dégâts pour chaque Stress que vous avez coché.\n\nDe plus, quand vous faites un jet avec la Peur, vous pouvez **dépenser 2 Espoirs** pour effacer 1 emplacement d'armure."
+		"text": "Vous gagnez un bonus de +1 à vos seuils de dégâts pour chaque Stress que vous avez coché.\n\nDe plus, quand vous faites un jet avec la Peur, vous pouvez **dépenser 2 Espoirs** pour effacer 1 Emplacement d'armure."
 	},
 	{
 		"id": "domain-card-dread-9-damnation",
 		"name": "Damnation",
 		"type": "Sort",
-		"text": "Faites un **jet d'incantation** contre une cible à Longue portée. Sur un succès, **cochez autant de Stress que vous le souhaitez** pour lancer autant de **d20** et infliger des dégâts magiques égaux au résultat total. Si cette attaque vainc la cible, tous les adversaires à Longue portée de la cible doivent cocher un Stress."
+		"text": "Faites un **jet d'Incantation** contre une cible à Longue portée. Sur un succès, **cochez autant de Stress que vous le souhaitez** pour lancer autant de **d20** et infliger des dégâts magiques égaux au résultat total. Si cette attaque vainc la cible, tous les adversaires à Longue portée de la cible doivent cocher un Stress."
 	},
 	{
 		"id": "domain-card-dread-9-savor-the-anguish",
 		"name": "Savourer l'angoisse",
 		"type": "Capacité",
-		"text": "Quand un adversaire à Courte portée subit des dégâts graves, vous pouvez effacer un Stress."
+		"text": "Quand un adversaire à Courte portée subit des dégâts Graves, vous pouvez effacer un Stress."
 	},
 	{
 		"id": "domain-card-dread-10-avatar-of-terror",

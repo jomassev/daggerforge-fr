@@ -15,7 +15,7 @@
 		"specialization": [
 			{
 				"name": "Frappe mortelle",
-				"description": "Lorsque vous infligez des dégâts graves à une créature, vous pouvez **cocher un Stress** pour la forcer à cocher un Point de vie supplémentaire."
+				"description": "Lorsque vous infligez des dégâts Graves à une créature, vous pouvez **cocher un Stress** pour la forcer à cocher un Point de Blessure supplémentaire."
 			},
 			{
 				"name": "Sang-froid du scorpion",
@@ -68,7 +68,7 @@
 		"foundation": [
 			{
 				"name": "Robuste",
-				"description": "Gagnez un bonus permanent de +3 à votre seuil de dégâts graves."
+				"description": "Gagnez un bonus permanent de +3 à votre seuil de dégâts Graves."
 			},
 			{
 				"name": "Écrasement",
@@ -82,7 +82,7 @@
 			},
 			{
 				"name": "Œil pour œil",
-				"description": "Une fois par repos, lorsqu'un adversaire en Mêlée vous force à cocher un nombre quelconque de Points de vie, vous pouvez **cocher un Stress** pour le forcer à cocher le même nombre de Points de vie."
+				"description": "Une fois par repos, lorsqu'un adversaire en Mêlée vous force à cocher un nombre quelconque de Points de Blessure, vous pouvez **cocher un Stress** pour le forcer à cocher le même nombre de Points de Blessure."
 			}
 		],
 		"mastery": [
@@ -92,7 +92,7 @@
 			},
 			{
 				"name": "Pas fini",
-				"description": "Lorsque vous subissez des dégâts graves, vous pouvez gagner un Espoir ou effacer un Stress."
+				"description": "Lorsque vous subissez des dégâts Graves, vous pouvez gagner un Espoir ou effacer un Stress."
 			}
 		]
 	},
@@ -101,13 +101,13 @@
 		"foundation": [
 			{
 				"name": "Combattant de posture",
-				"description": "Vous pouvez canaliser votre détermination intérieure pour adopter des postures martiales qui vous confèrent des avantages spéciaux en combat.\n\nPrenez la fiche des Postures martiales et choisissez deux postures martiales de rang 1. À chaque montée de niveau de votre personnage, choisissez une posture supplémentaire de votre rang ou inférieur."
+				"description": "Vous pouvez canaliser votre détermination intérieure pour adopter des postures martiales qui vous confèrent des avantages spéciaux en combat.\n\nPrenez la fiche des Postures martiales et choisissez deux postures martiales de palier 1. À chaque montée de niveau de votre personnage, choisissez une posture supplémentaire de votre palier ou inférieur."
 			}
 		],
 		"specialization": [
 			{
 				"name": "Défenses aiguisées",
-				"description": "Lorsque vous êtes la cible d'une attaque, vous pouvez **dépenser une Concentration** pour gagner un bonus à votre Esquive égal à votre rang contre cette attaque."
+				"description": "Lorsque vous êtes la cible d'une attaque, vous pouvez **dépenser une Concentration** pour gagner un bonus à votre Esquive égal à votre palier contre cette attaque."
 			},
 			{
 				"name": "Canon de concentration",
@@ -130,11 +130,11 @@
 		"foundation": [
 			{
 				"name": "Manteau du patron",
-				"description": "**Dépensez une Faveur** pour vous draper dans un aspect terrifiant de votre patron, jusqu'à ce que vous subissiez des dégâts graves ou que la scène prenne fin. Tant que cet effet est actif, vous gagnez un bonus à vos seuils de dégâts égal à votre rang et vous avez l'avantage aux jets d'action visant à intimider une cible."
+				"description": "**Dépensez une Faveur** pour vous draper dans un aspect terrifiant de votre patron, jusqu'à ce que vous subissiez des dégâts Graves ou que la scène prenne fin. Tant que cet effet est actif, vous gagnez un bonus à vos seuils de dégâts égal à votre palier et vous avez l'avantage aux jets d'action visant à intimider une cible."
 			},
 			{
 				"name": "Étreinte immortelle",
-				"description": "Une fois par repos, **dépensez autant de Faveurs que vous le souhaitez** pour lancer un nombre égal de dés de patron. Pour chaque résultat de 4 ou plus, effacez un Point de vie."
+				"description": "Une fois par repos, **dépensez autant de Faveurs que vous le souhaitez** pour lancer un nombre égal de dés de patron. Pour chaque résultat de 4 ou plus, effacez un Point de Blessure."
 			}
 		],
 		"spellcastTrait": "Présence",
@@ -151,7 +151,7 @@
 		"mastery": [
 			{
 				"name": "Égide sombre",
-				"description": "Une fois par long repos, lorsque vous subiriez des dégâts, vous pouvez **dépenser une Faveur** au lieu de cocher des Points de vie."
+				"description": "Une fois par long repos, lorsque vous subiriez des dégâts, vous pouvez **dépenser une Faveur** au lieu de cocher des Points de Blessure."
 			},
 			{
 				"name": "Fléau épuisant",
@@ -164,11 +164,11 @@
 		"foundation": [
 			{
 				"name": "Fureur du patron",
-				"description": "**Dépensez une Faveur** pour imprégner vos attaques du pouvoir de votre patron, jusqu'à ce que vous infligiez des dégâts graves ou que la scène prenne fin. Lorsque vous lancez les dégâts pendant que cet effet est actif, lancez aussi un nombre de dés de patron égal à votre rang et ajoutez leur total aux dégâts infligés."
+				"description": "**Dépensez une Faveur** pour imprégner vos attaques du pouvoir de votre patron, jusqu'à ce que vous infligiez des dégâts Graves ou que la scène prenne fin. Lorsque vous lancez les dégâts pendant que cet effet est actif, lancez aussi un nombre de dés de patron égal à votre palier et ajoutez leur total aux dégâts infligés."
 			},
 			{
 				"name": "Vengeance mortelle",
-				"description": "Lorsque vous cochez un nombre quelconque de Points de vie à cause d'une attaque, vous pouvez **dépenser une Faveur** pour lancer un nombre égal de dés de patron. Pour chaque résultat de 4 ou plus, l'attaquant coche un Point de vie."
+				"description": "Lorsque vous cochez un nombre quelconque de Points de Blessure à cause d'une attaque, vous pouvez **dépenser une Faveur** pour lancer un nombre égal de dés de patron. Pour chaque résultat de 4 ou plus, l'attaquant coche un Point de Blessure."
 			}
 		],
 		"spellcastTrait": "Présence",
@@ -189,7 +189,7 @@
 			},
 			{
 				"name": "Courroux d'outre-monde",
-				"description": "Une fois par repos, lorsque vous subissez des dégâts, vous pouvez **dépenser autant de Faveurs que vous le souhaitez** pour lancer autant de dés de patron et cibler un nombre de créatures à Courte portée égal au résultat le plus élevé. Chaque cible doit cocher un Point de vie."
+				"description": "Une fois par repos, lorsque vous subissez des dégâts, vous pouvez **dépenser autant de Faveurs que vous le souhaitez** pour lancer autant de dés de patron et cibler un nombre de créatures à Courte portée égal au résultat le plus élevé. Chaque cible doit cocher un Point de Blessure."
 			}
 		]
 	},
@@ -198,18 +198,18 @@
 		"foundation": [
 			{
 				"name": "Remèdes aux herbes",
-				"description": "Lorsque vous ou un allié de la scène effacez 1 Point de vie ou Stress ou plus grâce à un consommable, augmentez de 1 le nombre effacé."
+				"description": "Lorsque vous ou un allié de la scène effacez 1 Point de Blessure ou Stress ou plus grâce à un consommable, augmentez de 1 le nombre effacé."
 			},
 			{
 				"name": "Talisman enchanté",
-				"description": "Une fois par repos, vous pouvez imprégner un petit objet de votre essence protectrice. **Dépensez autant d'Espoir que vous le souhaitez** pour placer un nombre égal de jetons sur cette carte. Lorsque la personne qui tient le talisman subit des dégâts, dépensez un jeton pour réduire d'un le nombre de Points de vie qu'elle coche. Effacez tous les jetons de cette carte lorsque vous faites un repos."
+				"description": "Une fois par repos, vous pouvez imprégner un petit objet de votre essence protectrice. **Dépensez autant d'Espoir que vous le souhaitez** pour placer un nombre égal de jetons sur cette carte. Lorsque la personne qui tient le talisman subit des dégâts, dépensez un jeton pour réduire d'un le nombre de Points de Blessure qu'elle coche. Effacez tous les jetons de cette carte lorsque vous faites un repos."
 			}
 		],
 		"spellcastTrait": "Savoir",
 		"specialization": [
 			{
 				"name": "Marcher entre les mondes",
-				"description": "Dans un moment de calme, faites un **jet d'incantation (13)**. Une fois par repos, sur un succès, vous pouvez **cocher un Stress** pour franchir le voile de la mort et converser avec les esprits des environs. Placez sur cette carte un nombre de jetons égal à votre trait d'incantation et retirez-en un chaque fois qu'un esprit répond à une question. Lorsque le dernier jeton est retiré ou à la fin de la scène, vous revenez dans le Royaume mortel au même endroit que celui que vous avez quitté."
+				"description": "Dans un moment de calme, faites un **jet d'Incantation (13)**. Une fois par repos, sur un succès, vous pouvez **cocher un Stress** pour franchir le voile de la mort et converser avec les esprits des environs. Placez sur cette carte un nombre de jetons égal à votre trait d'incantation et retirez-en un chaque fois qu'un esprit répond à une question. Lorsque le dernier jeton est retiré ou à la fin de la scène, vous revenez dans le Royaume mortel au même endroit que celui que vous avez quitté."
 			},
 			{
 				"name": "Malédiction irritante",
@@ -228,14 +228,14 @@
 		"foundation": [
 			{
 				"name": "Glamour de la nuit",
-				"description": "Faites un **jet d'incantation (13)** pour vous draper d'un _Glamour_, une façade envoûtante. Tant que vous êtes sous _Glamour_, vous avez l'avantage aux jets qui exploitent votre apparence illusoire. De plus, les adversaires à Courte portée doivent cocher un Stress pour vous attaquer.\n\nÀ moins de **cocher un Stress** pour maintenir votre _Glamour_, il se dissipe lorsque vous cochez un Point de vie ou infligez des dégâts."
+				"description": "Faites un **jet d'Incantation (13)** pour vous draper d'un _Glamour_, une façade envoûtante. Tant que vous êtes sous _Glamour_, vous avez l'avantage aux jets qui exploitent votre apparence illusoire. De plus, les adversaires à Courte portée doivent cocher un Stress pour vous attaquer.\n\nÀ moins de **cocher un Stress** pour maintenir votre _Glamour_, il se dissipe lorsque vous cochez un Point de Blessure ou infligez des dégâts."
 			}
 		],
 		"spellcastTrait": "Instinct",
 		"specialization": [
 			{
 				"name": "Rayon de lune",
-				"description": "Une fois par session, vous pouvez faire surgir une colonne de clair de lune qui illumine la zone à Courte portée jusqu'à la fin de la scène. Baignés dans ce clair de lune, vous et vos alliés gagnez un bonus de +1 aux **jets d'incantation** et pouvez voir à travers les illusions."
+				"description": "Une fois par session, vous pouvez faire surgir une colonne de clair de lune qui illumine la zone à Courte portée jusqu'à la fin de la scène. Baignés dans ce clair de lune, vous et vos alliés gagnez un bonus de +1 aux **jets d'Incantation** et pouvez voir à travers les illusions."
 			},
 			{
 				"name": "Courroux de la pâle lumière",
@@ -245,7 +245,7 @@
 		"mastery": [
 			{
 				"name": "Phases lunaires",
-				"description": "Au début de chaque session, lancez un **d6** et placez-le sur cette carte. Vous gagnez l'effet correspondant jusqu'à la fin de la session.\n\nJet | Phase | Effet\n1 | Nouvelle | Dépensez un Espoir pour annuler des dégâts mineurs.\n2–3 | Croissante | +2 aux jets de dégâts\n4 | Pleine | +3 aux seuils de dégâts\n5–6 | Décroissante | +1 à l'Esquive\n\nUne fois par repos, vous pouvez **dépenser un Espoir** pour augmenter la valeur de ce dé de un. Si vous augmentez la valeur d'un 6, il devient un 1."
+				"description": "Au début de chaque session, lancez un **d6** et placez-le sur cette carte. Vous gagnez l'effet correspondant jusqu'à la fin de la session.\n\nJet | Phase | Effet\n1 | Nouvelle | Dépensez un Espoir pour annuler des dégâts Mineurs.\n2–3 | Croissante | +2 aux jets de dégâts\n4 | Pleine | +3 aux seuils de dégâts\n5–6 | Décroissante | +1 à l'Esquive\n\nUne fois par repos, vous pouvez **dépenser un Espoir** pour augmenter la valeur de ce dé de un. Si vous augmentez la valeur d'un 6, il devient un 1."
 			}
 		]
 	}

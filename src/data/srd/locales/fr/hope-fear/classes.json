@@ -10,7 +10,7 @@
 		"classFeatures": [
 			{
 				"name": "Condamné à mort",
-				"description": "Lors d'une attaque d'arme réussie, vous pouvez **cocher un Stress** pour rendre la cible _Condamnée à mort_. Lorsque vous infligez des dégâts à une cible que vous avez _Condamnée à mort_, ajoutez à votre jet de dégâts un nombre de **d4** égal à votre rang.\n\nVous ne pouvez avoir qu'un seul adversaire _Condamné à mort_ à la fois. Cette condition dure jusqu'à ce que vous fassiez un repos, que l'adversaire actuellement _Condamné à mort_ soit vaincu, ou que le MJ dépense un nombre de Peur égal à votre rang pour l'effacer."
+				"description": "Lors d'une attaque d'arme réussie, vous pouvez **cocher un Stress** pour rendre la cible _Condamnée à mort_. Lorsque vous infligez des dégâts à une cible que vous avez _Condamnée à mort_, ajoutez à votre jet de dégâts un nombre de **d4** égal à votre palier.\n\nVous ne pouvez avoir qu'un seul adversaire _Condamné à mort_ à la fois. Cette condition dure jusqu'à ce que vous fassiez un repos, que l'adversaire actuellement _Condamné à mort_ soit vaincu, ou que le MJ dépense un nombre de Peur égal à votre palier pour l'effacer."
 			},
 			{
 				"name": "Entrer et sortir",
@@ -43,7 +43,7 @@
 			},
 			{
 				"name": "Frappe en combo",
-				"description": "Après avoir lancé les dégâts d'une attaque réussie avec une arme de mêlée, vous pouvez **cocher un Stress** pour lancer un combo. Dans ce cas, lancez votre dé de combo et notez le résultat, puis continuez à lancer votre dé de combo jusqu'à ce que le résultat de votre dernier jet soit inférieur à celui qui le précède. Vous infligez des dégâts supplémentaires égaux au total de tous les résultats du dé de combo obtenus lors de cette attaque. Les résultats ne peuvent être modifiés d'aucune manière.\n\nVotre dé de combo est au départ un **d4**. Une fois par rang, vous pouvez augmenter votre dé de combo d'un cran comme option de progression de niveau."
+				"description": "Après avoir lancé les dégâts d'une attaque réussie avec une arme de mêlée, vous pouvez **cocher un Stress** pour lancer un combo. Dans ce cas, lancez votre dé de combo et notez le résultat, puis continuez à lancer votre dé de combo jusqu'à ce que le résultat de votre dernier jet soit inférieur à celui qui le précède. Vous infligez des dégâts supplémentaires égaux au total de tous les résultats du dé de combo obtenus lors de cette attaque. Les résultats ne peuvent être modifiés d'aucune manière.\n\nVotre dé de combo est au départ un **d4**. Une fois par palier, vous pouvez augmenter votre dé de combo d'un cran comme option de progression de niveau."
 			}
 		],
 		"backgroundQuestions": [
@@ -72,7 +72,7 @@
 			},
 			{
 				"name": "Faveur",
-				"description": "Vous commencez avec 3 Faveurs. Vous pouvez utiliser une action de temps mort pour rendre hommage à votre patron. Décrivez comment et gagnez un nombre de Faveurs égal à votre trait d'incantation. De plus, lorsque vous réussissez un jet d'action avec l'Espoir, vous pouvez choisir de gagner une Faveur au lieu d'un Espoir.\n\nNote : le nombre maximal de Faveurs que vous pouvez détenir à la fois est de 6."
+				"description": "Vous commencez avec 3 Faveurs. Vous pouvez utiliser une acte de pause pour rendre hommage à votre patron. Décrivez comment et gagnez un nombre de Faveurs égal à votre trait d'incantation. De plus, lorsque vous réussissez un jet d'action avec l'Espoir, vous pouvez choisir de gagner une Faveur au lieu d'un Espoir.\n\nNote : le nombre maximal de Faveurs que vous pouvez détenir à la fois est de 6."
 			}
 		],
 		"backgroundQuestions": [
@@ -97,7 +97,7 @@
 		"classFeatures": [
 			{
 				"name": "Maléfice",
-				"description": "**Cochez un Stress** pour _Maudire_ temporairement une cible à Longue portée. Tant qu'elle est _Maudite_, la cible subit un malus à ses jets de dégâts et à sa Difficulté égal à votre rang. Le nombre maximal de créatures que vous pouvez _Maudire_ à la fois est égal à votre trait d'incantation."
+				"description": "**Cochez un Stress** pour _Maudire_ temporairement une cible à Longue portée. Tant qu'elle est _Maudite_, la cible subit un malus à ses jets de dégâts et à sa Difficulté égal à votre palier. Le nombre maximal de créatures que vous pouvez _Maudire_ à la fois est égal à votre trait d'incantation."
 			},
 			{
 				"name": "Communion",

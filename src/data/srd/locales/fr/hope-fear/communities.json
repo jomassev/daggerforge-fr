@@ -8,7 +8,7 @@
 			"Les gens des dunes sont souvent adaptables, posés, coopératifs, dévoués, joyeux et observateurs."
 		],
 		"features": [
-			"Oasis : lors d'un repos court, vous ou un allié pouvez relancer un dé utilisé pour une action de temps mort et garder le meilleur résultat."
+			"Oasis : lors d'un court repos, vous ou un allié pouvez relancer un dé utilisé pour une acte de pause et garder le meilleur résultat."
 		]
 	},
 	{
@@ -32,7 +32,7 @@
 			"Les gens du givre sont souvent rusés, sociables, intrépides, déterminés, discrets et chaleureux."
 		],
 		"features": [
-			"Endurci : lorsque vous faites un repos, vous effacez un Point de vie."
+			"Endurci : lorsque vous faites un repos, vous effacez un Point de Blessure."
 		]
 	},
 	{

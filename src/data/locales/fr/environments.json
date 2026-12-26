@@ -575,7 +575,7 @@
 					"Que craignez-vous qu’il arrive si vous perdez le contrôle du sort ?"
 				],
 				"name": "Site de magie du chaos",
-				"text": "Quand un PJ fait un jet d’incantation, il doit lancer deux dés de Peur et conserver le résultat le plus élevé."
+				"text": "Quand un PJ fait un jet d'Incantation, il doit lancer deux dés de Peur et conserver le résultat le plus élevé."
 			},
 			{
 				"type": "Passive",
@@ -652,7 +652,7 @@
 					"Quelle formation adoptent-ils ?"
 				],
 				"name": "Des renforts !",
-				"text": "Invoquez en renfort un Chevalier du royaume, un nombre de Sbires de rang 3 égal au nombre de PJ, et deux adversaires de votre choix à portée Longue d’un PJ choisi. Le Chevalier du royaume prend immédiatement la vedette."
+				"text": "Invoquez en renfort un Chevalier du royaume, un nombre de Sbires de palier 3 égal au nombre de PJ, et deux adversaires de votre choix à portée Longue d’un PJ choisi. Le Chevalier du royaume prend immédiatement la vedette."
 			},
 			{
 				"type": "Réaction",
@@ -712,7 +712,7 @@
 					"Quelle formation adoptent-ils ?"
 				],
 				"name": "Des renforts !",
-				"text": "Invoquez en renfort un Chevalier du royaume, un nombre de Sbires de rang 3 égal au nombre de PJ, et deux adversaires de votre choix à portée Longue d’un PJ choisi. Le Chevalier du royaume prend immédiatement la vedette."
+				"text": "Invoquez en renfort un Chevalier du royaume, un nombre de Sbires de palier 3 égal au nombre de PJ, et deux adversaires de votre choix à portée Longue d’un PJ choisi. Le Chevalier du royaume prend immédiatement la vedette."
 			}
 		],
 		"name": "BATAILLE RANGÉE",
@@ -829,7 +829,7 @@
 					"Quels mortels assistent de loin à ce blasphème ?"
 				],
 				"name": "Le début de la fin",
-				"text": "Quand le compte à rebours à long terme des « Derniers préparatifs » se déclenche, l’Usurpateur commence à marteler les portes des Sanctuaires eux-mêmes. Activez un compte à rebours du Siège divin (10). Mettez l’Usurpateur en vedette pour décrire son assaut et décrémentez ce compte à rebours de 1. Si l’Usurpateur subit des dégâts majeurs ou supérieurs, incrémentez le compte à rebours de 1. Quand il se déclenche, l’Usurpateur brise la barrière entre le Royaume des mortels et les Sanctuaires d’En Haut pour tuer les dieux et prendre leur place. Vous gagnez une Peur pour chaque PB non coché de l’Usurpateur. Vous pouvez immédiatement utiliser la capacité « Tueur de dieux » sans dépenser de Peur pour faire une intervention supplémentaire du MJ."
+				"text": "Quand le compte à rebours à long terme des « Derniers préparatifs » se déclenche, l’Usurpateur commence à marteler les portes des Sanctuaires eux-mêmes. Activez un compte à rebours du Siège divin (10). Mettez l’Usurpateur en vedette pour décrire son assaut et décrémentez ce compte à rebours de 1. Si l’Usurpateur subit des dégâts Majeurs ou pires, incrémentez le compte à rebours de 1. Quand il se déclenche, l’Usurpateur brise la barrière entre le Royaume des mortels et les Sanctuaires d’En Haut pour tuer les dieux et prendre leur place. Vous gagnez une Peur pour chaque PB non coché de l’Usurpateur. Vous pouvez immédiatement utiliser la capacité « Tueur de dieux » sans dépenser de Peur pour faire une intervention supplémentaire du MJ."
 			},
 			{
 				"type": "Réaction",
@@ -895,7 +895,7 @@
 					"Pourquoi son premier réflexe est-il de protéger l’empire, même s’il ne le traite pas bien ?"
 				],
 				"name": "Des yeux partout",
-				"text": "Sur un résultat avec Peur, vous pouvez dépenser une Peur pour qu’une personne loyale à l’empire surprenne des propos séditieux à la cour. Un PJ doit réussir un jet de réaction d’Instinct pour remarquer que le groupe a été entendu afin de tenter d’intercepter le témoin avant que les PJ ne soient démasqués. OSSUAIRE DU NÉCROMANCIEN Rang 4 Exploration Une crypte poussiéreuse dotée d’une bibliothèque, de couloirs tortueux et de sarcophages en abondance, éclaboussée du sang d’envahisseurs infortunés. Impulsions : Déconcerter les intrus, fouiller des secrets qu’il vaudrait mieux laisser enfouis, manifester la non-vie, déchaîner une marée de morts-vivants Difficulté : 19 Adversaires potentiels : Cohorte de l’Archinécromancien (Zombi parfait, Légion de zombis) CAPACITÉS"
+				"text": "Sur un résultat avec Peur, vous pouvez dépenser une Peur pour qu’une personne loyale à l’empire surprenne des propos séditieux à la cour. Un PJ doit réussir un jet de réaction d’Instinct pour remarquer que le groupe a été entendu afin de tenter d’intercepter le témoin avant que les PJ ne soient démasqués. OSSUAIRE DU NÉCROMANCIEN Palier 4 Exploration Une crypte poussiéreuse dotée d’une bibliothèque, de couloirs tortueux et de sarcophages en abondance, éclaboussée du sang d’envahisseurs infortunés. Impulsions : Déconcerter les intrus, fouiller des secrets qu’il vaudrait mieux laisser enfouis, manifester la non-vie, déchaîner une marée de morts-vivants Difficulté : 19 Adversaires potentiels : Cohorte de l’Archinécromancien (Zombi parfait, Légion de zombis) CAPACITÉS"
 			},
 			{
 				"type": "Passive",
@@ -1052,7 +1052,7 @@
 					"Que vous révèlent les notes de l’archimage ?"
 				],
 				"name": "Aire de l’archimage",
-				"richContent": "<p>L’étage supérieur de la tour est un laboratoire, une bibliothèque et un atelier à multiples salles, contenant tout ce qu’il faut pour étudier la magie sous ses formes les plus élevées. Un PJ ayant un trait d’incantation peut faire un jet de Savoir pour participer aux recherches de l’archimage. Sur une réussite, il gagne un bonus de +1 à ses jets d’incantation jusqu’à son prochain long repos. Sur un échec, ses recherches tournent mal et il subit 3d8+4 dégâts magiques.</p>"
+				"richContent": "<p>L’étage supérieur de la tour est un laboratoire, une bibliothèque et un atelier à multiples salles, contenant tout ce qu’il faut pour étudier la magie sous ses formes les plus élevées. Un PJ ayant un trait d’incantation peut faire un jet de Savoir pour participer aux recherches de l’archimage. Sur une réussite, il gagne un bonus de +1 à ses jets d'Incantation jusqu’à son prochain long repos. Sur un échec, ses recherches tournent mal et il subit 3d8+4 dégâts magiques.</p>"
 			},
 			{
 				"type": "Réaction",
@@ -1080,7 +1080,7 @@
 					"Laquelle considérez-vous comme le « vrai » vous ?"
 				],
 				"name": "Expérience extracorporelle",
-				"richContent": "<p>Comme le groupe n’est pas physiquement dans ce royaume, les jets de Force, d’Agilité et de Finesse échouent automatiquement. De plus, quand un personnage devrait cocher un PB, il doit à la place perdre un Espoir ou cocher un Stress. Si un personnage ne peut pas cocher de Stress, il doit faire une action de mort.</p>"
+				"richContent": "<p>Comme le groupe n’est pas physiquement dans ce royaume, les jets de Force, d’Agilité et de Finesse échouent automatiquement. De plus, quand un personnage devrait cocher un PB, il doit à la place perdre un Espoir ou cocher un Stress. Si un personnage ne peut pas cocher de Stress, il doit faire une acte de mort.</p>"
 			},
 			{
 				"type": "Passive",
@@ -1126,7 +1126,7 @@
 					"Vous rappelle-t-il un lieu où vous êtes déjà allé ?"
 				],
 				"name": "Détente",
-				"richContent": "<p>Le groupe se trouve dans un lieu où les soucis et les conflits du monde extérieur s’évanouissent. Quand les PJ se reposent ici, ils gagnent une action de temps mort supplémentaire, le MJ ne gagne pas de Peur, et aucun compte à rebours à long terme n’avance.</p>"
+				"richContent": "<p>Le groupe se trouve dans un lieu où les soucis et les conflits du monde extérieur s’évanouissent. Quand les PJ se reposent ici, ils gagnent une acte de pause supplémentaire, le MJ ne gagne pas de Peur, et aucun compte à rebours à long terme n’avance.</p>"
 			},
 			{
 				"type": "Passive",
@@ -1198,7 +1198,7 @@
 					"Quels autres aperçus d’une beauté surprenante les PJ rencontrent-ils ici ?"
 				],
 				"name": "Lueurs dansantes",
-				"richContent": "<p>Au début d’un repos, vous pouvez dépenser une Peur pour que des orbes flottants envoûtent les plus fatigués et attirent un PJ plus profondément dans le marais. Un autre PJ peut utiliser une action de temps mort pour faire un jet d’action afin de partir à sa recherche. Sur une réussite, les deux PJ reviennent au camp et peuvent choisir leurs actions de temps mort normalement. Sur un échec, ou si personne ne le cherche, le PJ égaré revient des heures plus tard, couvert de boue et pire encore, et ne peut pas choisir d’actions de temps mort avant son prochain repos.</p>"
+				"richContent": "<p>Au début d’un repos, vous pouvez dépenser une Peur pour que des orbes flottants envoûtent les plus fatigués et attirent un PJ plus profondément dans le marais. Un autre PJ peut utiliser une acte de pause pour faire un jet d’action afin de partir à sa recherche. Sur une réussite, les deux PJ reviennent au camp et peuvent choisir leurs actes de pause normalement. Sur un échec, ou si personne ne le cherche, le PJ égaré revient des heures plus tard, couvert de boue et pire encore, et ne peut pas choisir d’actes de pause avant son prochain repos.</p>"
 			}
 		],
 		"name": "Marais corrompu",
@@ -1217,7 +1217,7 @@
 					"Que se passe-t-il si leur rituel tourne mal ?"
 				],
 				"name": "Une place pour un de plus",
-				"richContent": "<p>Si un PJ coche son dernier PB dans le cimetière, il devient un Spectre au lieu de faire une action de mort. Tant qu’il est un Spectre, un PJ peut communiquer avec les vivants mais ne peut pas interagir avec le monde physique, et il doit rester à portée Courte de son cadavre ou franchir le voile de la mort. Cet état est effacé quand le PJ efface un PB.</p>"
+				"richContent": "<p>Si un PJ coche son dernier PB dans le cimetière, il devient un Spectre au lieu de faire une acte de mort. Tant qu’il est un Spectre, un PJ peut communiquer avec les vivants mais ne peut pas interagir avec le monde physique, et il doit rester à portée Courte de son cadavre ou franchir le voile de la mort. Cet état est effacé quand le PJ efface un PB.</p>"
 			},
 			{
 				"type": "Passive",
@@ -1282,7 +1282,7 @@
 					"Comment les PJ comptent-ils sortir du donjon leurs objets dérobés ?"
 				],
 				"name": "Poches profondes",
-				"richContent": "<p>Une fois par repos, les PJ peuvent trouver une cachette de trésor dans le donjon, soit sur les cadavres d’explorateurs précédents, soit derrière des portes dérobées. Sur un jet réussi pour s’orienter dans le donjon, un PJ peut dépenser jusqu’à 5 Espoirs pour lancer ce nombre de d6{d6s}. Chaque résultat obtenu rapporte au groupe le butin ou l’équipement suivant :\nDes pierres précieuses, des bijoux, des babioles ou des pièces équivalant à une poignée d’or\nUn objet ou consommable courant\nUn objet ou consommable peu courant\nUn objet ou consommable rare\nUn objet ou consommable légendaire\nUne arme ou une armure du rang du groupe</p>"
+				"richContent": "<p>Une fois par repos, les PJ peuvent trouver une cachette de trésor dans le donjon, soit sur les cadavres d’explorateurs précédents, soit derrière des portes dérobées. Sur un jet réussi pour s’orienter dans le donjon, un PJ peut dépenser jusqu’à 5 Espoirs pour lancer ce nombre de d6{d6s}. Chaque résultat obtenu rapporte au groupe le butin ou l’équipement suivant :\nDes pierres précieuses, des bijoux, des babioles ou des pièces équivalant à une poignée d’or\nUn objet ou consommable courant\nUn objet ou consommable peu courant\nUn objet ou consommable rare\nUn objet ou consommable légendaire\nUne arme ou une armure du palier du groupe</p>"
 			},
 			{
 				"type": "Réaction",
@@ -1291,7 +1291,7 @@
 					"Que faisaient-elles quand les PJ les ont rencontrées ?"
 				],
 				"name": "Monstre errant",
-				"richContent": "<p>Quand le groupe entre dans une nouvelle zone du donjon, vous pouvez dépenser une Peur pour invoquer 1d4 adversaires de rang égal ou inférieur à celui du groupe à portée Longue, et lancer un d6. Sur un résultat de 1 ou 2, les PJ remarquent des signes avant-coureurs et peuvent se préparer à la rencontre ; le premier PJ à faire un jet d’action a l’avantage. Sur un résultat de 3 ou 4, le combat se déroule normalement. Sur un résultat de 5 ou 6, les adversaires prennent les PJ par surprise et prennent immédiatement la vedette, et vous gagnez une Peur.</p>"
+				"richContent": "<p>Quand le groupe entre dans une nouvelle zone du donjon, vous pouvez dépenser une Peur pour invoquer 1d4 adversaires de palier égal ou inférieur à celui du groupe à portée Longue, et lancer un d6. Sur un résultat de 1 ou 2, les PJ remarquent des signes avant-coureurs et peuvent se préparer à la rencontre ; le premier PJ à faire un jet d’action a l’avantage. Sur un résultat de 3 ou 4, le combat se déroule normalement. Sur un résultat de 5 ou 6, les adversaires prennent les PJ par surprise et prennent immédiatement la vedette, et vous gagnez une Peur.</p>"
 			},
 			{
 				"type": "Réaction",
@@ -1329,7 +1329,7 @@
 					"Qu’espère-t-il trouver ici ?"
 				],
 				"name": "Amas de trésors",
-				"richContent": "<p>Au cœur de l’antre se dresse une montagne de trésors. Si le groupe souhaite localiser le trésor, il doit accomplir un compte à rebours de progression (12). Quand il se déclenche, le groupe peut décrémenter le compte à rebours de conséquence pour fouiller le tas de trésors en lançant un nombre de d12 égal à 1 + son rang sur la table des Objets ou des Consommables (au choix).</p>"
+				"richContent": "<p>Au cœur de l’antre se dresse une montagne de trésors. Si le groupe souhaite localiser le trésor, il doit accomplir un compte à rebours de progression (12). Quand il se déclenche, le groupe peut décrémenter le compte à rebours de conséquence pour fouiller le tas de trésors en lançant un nombre de d12 égal à 1 + son palier sur la table des Objets ou des Consommables (au choix).</p>"
 			},
 			{
 				"type": "Action",
@@ -1440,7 +1440,7 @@
 					"Qui les dirige depuis l’ombre ?"
 				],
 				"name": "Vagues sur vagues",
-				"richContent": "<p>Quand il n’y a aucun adversaire dans la scène, invoquez une vague d’adversaires à portée Longue du Protégé. Chaque vague comprend deux Sbires de rang 1 pour chaque PJ dans la scène.</p>"
+				"richContent": "<p>Quand il n’y a aucun adversaire dans la scène, invoquez une vague d’adversaires à portée Longue du Protégé. Chaque vague comprend deux Sbires de palier 1 pour chaque PJ dans la scène.</p>"
 			}
 		],
 		"name": "Tenir la ligne",
@@ -1620,7 +1620,7 @@
 					"Quel goût ont-elles, et quel effet physique ont-elles sur celui qui les mange ?"
 				],
 				"name": "Ruines silencieuses",
-				"richContent": "<p>L’architecture argentée et bleue, imposante, de la capitale est intacte mais envahie d’une flore bioluminescente qui pulse au rythme des marées lunaires. Un PJ qui réussit un jet de Finesse peut récolter une plante lunaire sans la tuer. Un PJ qui mange une ou plusieurs plantes lunaires vivantes gagne un bonus de +1 à ses jets d’incantation jusqu’à son prochain long repos.</p>"
+				"richContent": "<p>L’architecture argentée et bleue, imposante, de la capitale est intacte mais envahie d’une flore bioluminescente qui pulse au rythme des marées lunaires. Un PJ qui réussit un jet de Finesse peut récolter une plante lunaire sans la tuer. Un PJ qui mange une ou plusieurs plantes lunaires vivantes gagne un bonus de +1 à ses jets d'Incantation jusqu’à son prochain long repos.</p>"
 			},
 			{
 				"type": "Passive",
@@ -1821,7 +1821,7 @@
 					"Comment peuvent-ils se soutenir mutuellement sans succomber eux-mêmes au désespoir ?"
 				],
 				"name": "Le fardeau de l’éveil",
-				"richContent": "<p>Il est impossible de dormir ici. Quand le groupe se repose, chaque PJ ne peut choisir qu’une seule action de temps mort.</p>"
+				"richContent": "<p>Il est impossible de dormir ici. Quand le groupe se repose, chaque PJ ne peut choisir qu’une seule acte de pause.</p>"
 			},
 			{
 				"type": "Passive",
@@ -1830,7 +1830,7 @@
 					"Les formes dans lesquelles la tristesse les estompe suivent-elles un schéma ?"
 				],
 				"name": "Habitants marqués par la mort",
-				"richContent": "<p>Toutes les créatures mortelles finissent par passer par ce lieu sur le chemin de l’au-delà, mais celles qui s’attardent ou errent sont déformées et mutées par la tristesse. Tous les adversaires que le groupe rencontre ici sont Estompés. Décrivez comment leur séjour ici les a transformés en quelque chose de pire que morts. Quand un PJ subit des dégâts d’une attaque d’un adversaire Estompé, il doit aussi cocher un Stress. Si un PJ est vaincu ici, il devient un adversaire Estompé contrôlé par le MJ au lieu de faire une action de mort.</p>"
+				"richContent": "<p>Toutes les créatures mortelles finissent par passer par ce lieu sur le chemin de l’au-delà, mais celles qui s’attardent ou errent sont déformées et mutées par la tristesse. Tous les adversaires que le groupe rencontre ici sont Estompés. Décrivez comment leur séjour ici les a transformés en quelque chose de pire que morts. Quand un PJ subit des dégâts d’une attaque d’un adversaire Estompé, il doit aussi cocher un Stress. Si un PJ est vaincu ici, il devient un adversaire Estompé contrôlé par le MJ au lieu de faire une acte de mort.</p>"
 			},
 			{
 				"type": "Action",
@@ -1866,7 +1866,7 @@
 					"À quoi pensez-vous pour rester calme et faire durer votre réserve d’air ?"
 				],
 				"name": "Environnement sous-marin",
-				"richContent": "<p>Cet environnement est sous l’eau (voir les règles « Se déplacer et combattre sous l’eau » à la page 168 du livre de base). En plus de ces règles, une créature qui respire de l’air suit sa réserve d’air avec un compte à rebours de réserve d’air. Sa valeur de départ est égale à 3 + son rang, et il décroît quand la créature fait une action. Si un PJ échoue à un jet d’action ou obtient un résultat avec Peur, vous pouvez utiliser une intervention du MJ pour faire décroître son compte à rebours une fois de plus. Si le jet est un échec avec Peur, vous pouvez le faire décroître deux fois à la place. Une fois son compte à rebours déclenché, un PJ doit cocher un Stress chaque fois qu’il fait une action sous l’eau jusqu’à ce qu’il refasse surface.</p>"
+				"richContent": "<p>Cet environnement est sous l’eau (voir les règles « Se déplacer et combattre sous l’eau » à la page 168 du livre de base). En plus de ces règles, une créature qui respire de l’air suit sa réserve d’air avec un compte à rebours de réserve d’air. Sa valeur de départ est égale à 3 + son palier, et il décroît quand la créature fait une action. Si un PJ échoue à un jet d’action ou obtient un résultat avec Peur, vous pouvez utiliser une intervention du MJ pour faire décroître son compte à rebours une fois de plus. Si le jet est un échec avec Peur, vous pouvez le faire décroître deux fois à la place. Une fois son compte à rebours déclenché, un PJ doit cocher un Stress chaque fois qu’il fait une action sous l’eau jusqu’à ce qu’il refasse surface.</p>"
 			},
 			{
 				"type": "Passive",
@@ -2033,7 +2033,7 @@
 					"Comment les PJ recueillent-ils et transportent-ils l’eau qu’ils trouvent ?"
 				],
 				"name": "Réserve d’eau",
-				"richContent": "<p>Quand le groupe entame son voyage, placez sur ce profil un nombre de jetons égal à 1 + le nombre de PJ dans la scène. Retirez un jeton à la fin de chaque long repos ou quand un PJ échoue à un jet d’action pour s’orienter dans le désert. Quand un jeton devrait être retiré mais qu’il n’en reste aucun, chaque PJ doit cocher un PB et un Stress. Un PJ peut ajouter un jeton à ce profil en utilisant une action de temps mort et en réussissant un jet de Savoir pour chercher de l’eau.</p>"
+				"richContent": "<p>Quand le groupe entame son voyage, placez sur ce profil un nombre de jetons égal à 1 + le nombre de PJ dans la scène. Retirez un jeton à la fin de chaque long repos ou quand un PJ échoue à un jet d’action pour s’orienter dans le désert. Quand un jeton devrait être retiré mais qu’il n’en reste aucun, chaque PJ doit cocher un PB et un Stress. Un PJ peut ajouter un jeton à ce profil en utilisant une acte de pause et en réussissant un jet de Savoir pour chercher de l’eau.</p>"
 			},
 			{
 				"type": "Passive",
@@ -2098,7 +2098,7 @@
 					"Quel goût persiste dans la bouche des PJ qui inhalent le gaz ?"
 				],
 				"name": "Émanation de gaz toxique",
-				"richContent": "<p>Dépensez une Peur pour ouvrir une fissure qui crache du gaz toxique en un point de votre choix, créant un nuage qui recouvre tout ce qui se trouve à portée Longue. À l’intérieur du nuage, un PJ doit suivre sa réserve d’air avec un compte à rebours de réserve d’air. Sa valeur de départ est égale à 3 + son rang, et il décroît quand le PJ fait une action. Si un PJ échoue à un jet d’action ou obtient un résultat avec Peur, vous pouvez utiliser une intervention du MJ pour faire décroître son compte à rebours une fois de plus. Si le jet est un échec avec Peur, vous pouvez le faire décroître deux fois à la place. Une fois le compte à rebours terminé, un PJ doit cocher un Stress chaque fois qu’il fait une action dans le gaz jusqu’à ce qu’il sorte du nuage.</p>"
+				"richContent": "<p>Dépensez une Peur pour ouvrir une fissure qui crache du gaz toxique en un point de votre choix, créant un nuage qui recouvre tout ce qui se trouve à portée Longue. À l’intérieur du nuage, un PJ doit suivre sa réserve d’air avec un compte à rebours de réserve d’air. Sa valeur de départ est égale à 3 + son palier, et il décroît quand le PJ fait une action. Si un PJ échoue à un jet d’action ou obtient un résultat avec Peur, vous pouvez utiliser une intervention du MJ pour faire décroître son compte à rebours une fois de plus. Si le jet est un échec avec Peur, vous pouvez le faire décroître deux fois à la place. Une fois le compte à rebours terminé, un PJ doit cocher un Stress chaque fois qu’il fait une action dans le gaz jusqu’à ce qu’il sorte du nuage.</p>"
 			}
 		],
 		"name": "Éruption volcanique",
@@ -2135,7 +2135,7 @@
 					"Que ferait la sorcière si elle trouvait les PJ en train d’utiliser ses affaires ?"
 				],
 				"name": "Chaudron de sorcière",
-				"richContent": "<p>La chaumière contient un atelier doté de tous les outils et composants dont une sorcière peut avoir besoin, dont un grand chaudron de fer posé sur un feu qui couve. Un PJ qui veut utiliser l’atelier peut faire un jet d’incantation pour fabriquer une potion ou un poison magique tiré de la table des Consommables.\nTout échec : l’expérience lui explose à la figure, littéralement. Le PJ subit 2d10+2 dégâts magiques.\nToute réussite : le PJ lance un nombre de d12 égal à 1 + son rang, additionne les résultats et obtient le consommable correspondant à cette valeur sur la table des Consommables. S’il a obtenu une réussite critique, il peut relancer tous les d12 qui affichent 1.</p>"
+				"richContent": "<p>La chaumière contient un atelier doté de tous les outils et composants dont une sorcière peut avoir besoin, dont un grand chaudron de fer posé sur un feu qui couve. Un PJ qui veut utiliser l’atelier peut faire un jet d'Incantation pour fabriquer une potion ou un poison magique tiré de la table des Consommables.\nTout échec : l’expérience lui explose à la figure, littéralement. Le PJ subit 2d10+2 dégâts magiques.\nToute réussite : le PJ lance un nombre de d12 égal à 1 + son palier, additionne les résultats et obtient le consommable correspondant à cette valeur sur la table des Consommables. S’il a obtenu une réussite critique, il peut relancer tous les d12 qui affichent 1.</p>"
 			},
 			{
 				"type": "Réaction",
@@ -2182,7 +2182,7 @@
 					"Quelqu’un remarque-t-il le combat, ou est-il terminé avant que d’autres bandits s’en aperçoivent ?"
 				],
 				"name": "Se frayer un chemin au combat",
-				"text": "Si le groupe décide de se frayer un chemin au combat mais que vous voulez abstraire la bataille pour gagner du temps, demandez une action de groupe en demandant à chaque membre du groupe comment il participe au combat, un PJ faisant le jet principal pour le groupe. Sur une réussite avec Peur, chaque PJ doit cocher un Stress et un PB ou 1 emplacement d’armure. Sur un échec, chaque PJ doit cocher 2 Stress et une combinaison de 2 PB et/ou emplacements d’armure."
+				"text": "Si le groupe décide de se frayer un chemin au combat mais que vous voulez abstraire la bataille pour gagner du temps, demandez une action de groupe en demandant à chaque membre du groupe comment il participe au combat, un PJ faisant le jet principal pour le groupe. Sur une réussite avec Peur, chaque PJ doit cocher un Stress et un PB ou 1 Emplacement d’armure. Sur un échec, chaque PJ doit cocher 2 Stress et une combinaison de 2 PB et/ou Emplacements d’armure."
 			},
 			{
 				"type": "Action",
@@ -2421,7 +2421,7 @@
 					"Que savent-ils de cet endroit qui leur donne un avantage ?"
 				],
 				"name": "Sonner l’alarme",
-				"text": "Quand le compte à rebours de conséquence se déclenche, le groupe est découvert et le lieu passe en Alerte maximale. Invoquez immédiatement un nombre d’adversaires de rang 2 égal au nombre de PJ dans la scène et mettez-en un en vedette. Tant que cet environnement est en Alerte maximale, tous les adversaires gagnent un bonus de +1 à leur Difficulté."
+				"text": "Quand le compte à rebours de conséquence se déclenche, le groupe est découvert et le lieu passe en Alerte maximale. Invoquez immédiatement un nombre d’adversaires de palier 2 égal au nombre de PJ dans la scène et mettez-en un en vedette. Tant que cet environnement est en Alerte maximale, tous les adversaires gagnent un bonus de +1 à leur Difficulté."
 			}
 		],
 		"name": "CAMBRIOLAGE",
@@ -2440,7 +2440,7 @@
 					"Quel son ou quelle chanson de votre enfance ce lieu évoque-t-il ?"
 				],
 				"name": "Résonance harmonique",
-				"text": "Les cristaux d’ici vibrent d’énergie magique. Un PJ peut faire une action de temps mort pour tenter de s’Accorder à l’environnement avec un jet d’incantation réussi. Les jets d’incantation d’un PJ Accordé à l’intérieur du Désert de cristal ont l’avantage. Un PJ efface l’état quand il quitte le désert."
+				"text": "Les cristaux d’ici vibrent d’énergie magique. Un PJ peut faire une acte de pause pour tenter de s’Accorder à l’environnement avec un jet d'Incantation réussi. Les jets d'Incantation d’un PJ Accordé à l’intérieur du Désert de cristal ont l’avantage. Un PJ efface l’état quand il quitte le désert."
 			},
 			{
 				"type": "Action",

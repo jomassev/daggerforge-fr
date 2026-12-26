@@ -30,7 +30,7 @@
 		{
 			"id": "HF-W007",
 			"name": "Cape de combat",
-			"feature": "Rembourré : gagnez le rang de cette arme + 1 à vos seuils de dégâts."
+			"feature": "Rembourré : gagnez le palier de cette arme + 1 à vos seuils de dégâts."
 		},
 		{
 			"id": "HF-W008",
@@ -50,7 +50,7 @@
 		{
 			"id": "HF-W011",
 			"name": "Coup-de-poing américain secondaire",
-			"feature": "Jumelé : @Resolve[@item.tier + 1|sign]{Ajoutez le rang de cette arme secondaire + 1} aux dégâts de l'arme principale contre les cibles en Mêlée"
+			"feature": "Jumelé : @Resolve[@item.tier + 1|sign]{Ajoutez le palier de cette arme secondaire + 1} aux dégâts de l'arme principale contre les cibles en Mêlée"
 		},
 		{
 			"id": "HF-W012",
@@ -59,7 +59,7 @@
 		{
 			"id": "HF-W013",
 			"name": "Bouclier runique",
-			"feature": "Protecteur : @Resolve[@item.tier|sign]{Ajoutez le rang de l'objet} à la valeur d'armure"
+			"feature": "Protecteur : @Resolve[@item.tier|sign]{Ajoutez le palier de l'objet} à la valeur d'armure"
 		},
 		{
 			"id": "HF-W014",
@@ -115,7 +115,7 @@
 		{
 			"id": "HF-W025",
 			"name": "Brassard surnaturel",
-			"feature": "Déviation : quand on vous attaque, vous pouvez cocher un emplacement d'armure pour gagner, contre cette attaque, un bonus à votre Esquive égal à votre valeur d'armure."
+			"feature": "Déviation : quand on vous attaque, vous pouvez cocher un Emplacement d'armure pour gagner, contre cette attaque, un bonus à votre Esquive égal à votre valeur d'armure."
 		},
 		{
 			"id": "HF-W026",
@@ -125,7 +125,7 @@
 		{
 			"id": "HF-W027",
 			"name": "Shillelagh enchanté",
-			"feature": "Protecteur : @Resolve[@item.tier|sign]{Ajoutez le rang de l'objet} à la valeur d'armure"
+			"feature": "Protecteur : @Resolve[@item.tier|sign]{Ajoutez le palier de l'objet} à la valeur d'armure"
 		},
 		{
 			"id": "HF-W028",
@@ -157,7 +157,7 @@
 		{
 			"id": "HF-W034",
 			"name": "Cape de combat (améliorée)",
-			"feature": "Rembourré : gagnez le rang de cette arme + 1 à vos seuils de dégâts."
+			"feature": "Rembourré : gagnez le palier de cette arme + 1 à vos seuils de dégâts."
 		},
 		{
 			"id": "HF-W035",
@@ -177,7 +177,7 @@
 		{
 			"id": "HF-W038",
 			"name": "Coup-de-poing américain secondaire (amélioré)",
-			"feature": "Jumelé : @Resolve[@item.tier + 1|sign]{Ajoutez le rang de cette arme secondaire + 1} aux dégâts de l'arme principale contre les cibles en Mêlée"
+			"feature": "Jumelé : @Resolve[@item.tier + 1|sign]{Ajoutez le palier de cette arme secondaire + 1} aux dégâts de l'arme principale contre les cibles en Mêlée"
 		},
 		{
 			"id": "HF-W039",
@@ -186,7 +186,7 @@
 		{
 			"id": "HF-W040",
 			"name": "Bouclier runique (amélioré)",
-			"feature": "Protecteur : @Resolve[@item.tier|sign]{Ajoutez le rang de l'objet} à la valeur d'armure"
+			"feature": "Protecteur : @Resolve[@item.tier|sign]{Ajoutez le palier de l'objet} à la valeur d'armure"
 		},
 		{
 			"id": "HF-W041",
@@ -246,7 +246,7 @@
 		{
 			"id": "HF-W053",
 			"name": "Pic de guerre",
-			"feature": "Mortel : quand vous infligez des dégâts graves, la cible doit cocher un PB supplémentaire."
+			"feature": "Mortel : quand vous infligez des dégâts Graves, la cible doit cocher un PB supplémentaire."
 		},
 		{
 			"id": "HF-W054",
@@ -273,7 +273,7 @@
 		{
 			"id": "HF-W059",
 			"name": "Cape de combat (avancée)",
-			"feature": "Rembourré : gagnez le rang de cette arme + 1 à vos seuils de dégâts."
+			"feature": "Rembourré : gagnez le palier de cette arme + 1 à vos seuils de dégâts."
 		},
 		{
 			"id": "HF-W060",
@@ -293,7 +293,7 @@
 		{
 			"id": "HF-W063",
 			"name": "Coup-de-poing américain secondaire (avancé)",
-			"feature": "Jumelé : @Resolve[@item.tier + 1|sign]{Ajoutez le rang de cette arme secondaire + 1} aux dégâts de l'arme principale contre les cibles en Mêlée"
+			"feature": "Jumelé : @Resolve[@item.tier + 1|sign]{Ajoutez le palier de cette arme secondaire + 1} aux dégâts de l'arme principale contre les cibles en Mêlée"
 		},
 		{
 			"id": "HF-W064",
@@ -302,7 +302,7 @@
 		{
 			"id": "HF-W065",
 			"name": "Bouclier runique (avancé)",
-			"feature": "Protecteur : @Resolve[@item.tier|sign]{Ajoutez le rang de l'objet} à la valeur d'armure"
+			"feature": "Protecteur : @Resolve[@item.tier|sign]{Ajoutez le palier de l'objet} à la valeur d'armure"
 		},
 		{
 			"id": "HF-W066",
@@ -404,7 +404,7 @@
 		{
 			"id": "HF-W087",
 			"name": "Croc de vipère",
-			"feature": "Venimeux : quand vous infligez des dégâts majeurs ou plus avec cette arme, la cible devient temporairement Vulnérable."
+			"feature": "Venimeux : quand vous infligez des dégâts Majeurs ou plus avec cette arme, la cible devient temporairement Vulnérable."
 		},
 		{
 			"id": "HF-W088",
@@ -481,7 +481,7 @@
 		{
 			"id": "HF-W103",
 			"name": "Cape de combat (légendaire)",
-			"feature": "Rembourré : gagnez le rang de cette arme + 1 à vos seuils de dégâts."
+			"feature": "Rembourré : gagnez le palier de cette arme + 1 à vos seuils de dégâts."
 		},
 		{
 			"id": "HF-W104",
@@ -501,7 +501,7 @@
 		{
 			"id": "HF-W107",
 			"name": "Coup-de-poing américain secondaire (légendaire)",
-			"feature": "Jumelé : @Resolve[@item.tier + 1|sign]{Ajoutez le rang de cette arme secondaire + 1} aux dégâts de l'arme principale contre les cibles en Mêlée"
+			"feature": "Jumelé : @Resolve[@item.tier + 1|sign]{Ajoutez le palier de cette arme secondaire + 1} aux dégâts de l'arme principale contre les cibles en Mêlée"
 		},
 		{
 			"id": "HF-W108",
@@ -510,7 +510,7 @@
 		{
 			"id": "HF-W109",
 			"name": "Bouclier runique (légendaire)",
-			"feature": "Protecteur : @Resolve[@item.tier|sign]{Ajoutez le rang de l'objet} à la valeur d'armure"
+			"feature": "Protecteur : @Resolve[@item.tier|sign]{Ajoutez le palier de l'objet} à la valeur d'armure"
 		},
 		{
 			"id": "HF-W110",
@@ -566,12 +566,12 @@
 		{
 			"id": "HF-AR001",
 			"name": "Armure de bandes",
-			"feature": "Volumineux : −1 à l'Esquive ; quand vous subissez des dégâts graves, vous devez cocher un Stress."
+			"feature": "Volumineux : −1 à l'Esquive ; quand vous subissez des dégâts Graves, vous devez cocher un Stress."
 		},
 		{
 			"id": "HF-AR002",
 			"name": "Armure de brigandine",
-			"feature": "Doublé : cochez un Stress pour annuler des dégâts mineurs."
+			"feature": "Doublé : cochez un Stress pour annuler des dégâts Mineurs."
 		},
 		{
 			"id": "HF-AR003",
@@ -586,12 +586,12 @@
 		{
 			"id": "HF-AR005",
 			"name": "Robes d'enchanteur",
-			"feature": "Mnémonique : une fois par scène, vous pouvez rappeler une carte de domaine de votre Caveau sans payer son coût de rappel."
+			"feature": "Mnémonique : une fois par scène, vous pouvez rappeler une carte de domaine de votre caveau sans payer son coût de rappel."
 		},
 		{
 			"id": "HF-AR006",
 			"name": "Plaque solaire dorée",
-			"feature": "Resplendissant : une fois par scène, quand vous dépensez de l'Espoir, vous pouvez effacer un emplacement d'armure."
+			"feature": "Resplendissant : une fois par scène, quand vous dépensez de l'Espoir, vous pouvez effacer un Emplacement d'armure."
 		},
 		{
 			"id": "HF-AR007",
@@ -601,12 +601,12 @@
 		{
 			"id": "HF-AR008",
 			"name": "Armure de bandes (améliorée)",
-			"feature": "Volumineux : −1 à l'Esquive ; quand vous subissez des dégâts graves, vous devez cocher un Stress."
+			"feature": "Volumineux : −1 à l'Esquive ; quand vous subissez des dégâts Graves, vous devez cocher un Stress."
 		},
 		{
 			"id": "HF-AR009",
 			"name": "Armure de brigandine (améliorée)",
-			"feature": "Doublé : cochez un Stress pour annuler des dégâts mineurs."
+			"feature": "Doublé : cochez un Stress pour annuler des dégâts Mineurs."
 		},
 		{
 			"id": "HF-AR010",
@@ -621,7 +621,7 @@
 		{
 			"id": "HF-AR012",
 			"name": "Armure à plastron d'arbre de fer",
-			"feature": "Renforcé : quand vous cochez votre dernier emplacement d'armure, augmentez vos seuils de dégâts de +2 jusqu'à ce que vous effaciez au moins 1 emplacement d'armure."
+			"feature": "Renforcé : quand vous cochez votre dernier Emplacement d'armure, augmentez vos seuils de dégâts de +2 jusqu'à ce que vous effaciez au moins 1 Emplacement d'armure."
 		},
 		{
 			"id": "HF-AR013",
@@ -631,12 +631,12 @@
 		{
 			"id": "HF-AR014",
 			"name": "Habit de fil d'orage",
-			"feature": "Absorbant : une fois par scène, quand vous subissez des dégâts magiques, vous pouvez effacer un emplacement d'armure."
+			"feature": "Absorbant : une fois par scène, quand vous subissez des dégâts magiques, vous pouvez effacer un Emplacement d'armure."
 		},
 		{
 			"id": "HF-AR015",
 			"name": "Cuirasse en peau de troll",
-			"feature": "Autoguérison : quand vous prenez un repos, effacez un emplacement d'armure."
+			"feature": "Autoguérison : quand vous prenez un repos, effacez un Emplacement d'armure."
 		},
 		{
 			"id": "HF-AR016",
@@ -646,12 +646,12 @@
 		{
 			"id": "HF-AR017",
 			"name": "Armure de bandes (avancée)",
-			"feature": "Volumineux : −1 à l'Esquive ; quand vous subissez des dégâts graves, vous devez cocher un Stress."
+			"feature": "Volumineux : −1 à l'Esquive ; quand vous subissez des dégâts Graves, vous devez cocher un Stress."
 		},
 		{
 			"id": "HF-AR018",
 			"name": "Armure de brigandine (avancée)",
-			"feature": "Doublé : cochez un Stress pour annuler des dégâts mineurs."
+			"feature": "Doublé : cochez un Stress pour annuler des dégâts Mineurs."
 		},
 		{
 			"id": "HF-AR019",
@@ -666,7 +666,7 @@
 		{
 			"id": "HF-AR021",
 			"name": "Vêtements astraux",
-			"feature": "Stellaire : cochez un Stress pour avoir l'avantage sur un jet d'incantation."
+			"feature": "Stellaire : cochez un Stress pour avoir l'avantage sur un jet d'Incantation."
 		},
 		{
 			"id": "HF-AR022",
@@ -706,7 +706,7 @@
 		{
 			"id": "HF-AR029",
 			"name": "Armure laminaire liée aux dieux",
-			"feature": "Divin : quand vous cochez un emplacement d'armure, gagnez un Espoir."
+			"feature": "Divin : quand vous cochez un Emplacement d'armure, gagnez un Espoir."
 		},
 		{
 			"id": "HF-AR030",
@@ -716,12 +716,12 @@
 		{
 			"id": "HF-AR031",
 			"name": "Armure de bandes (légendaire)",
-			"feature": "Volumineux : −1 à l'Esquive ; quand vous subissez des dégâts graves, vous devez cocher un Stress."
+			"feature": "Volumineux : −1 à l'Esquive ; quand vous subissez des dégâts Graves, vous devez cocher un Stress."
 		},
 		{
 			"id": "HF-AR032",
 			"name": "Armure de brigandine (légendaire)",
-			"feature": "Doublé : cochez un Stress pour annuler des dégâts mineurs."
+			"feature": "Doublé : cochez un Stress pour annuler des dégâts Mineurs."
 		},
 		{
 			"id": "HF-AR033",
@@ -736,12 +736,12 @@
 		{
 			"id": "HF-AR035",
 			"name": "Harnais résonant",
-			"feature": "Vitreux : quand vous devriez subir des dégâts graves ou plus, vous pouvez cocher 2 emplacements d'armure pour annuler ces dégâts. Si vous le faites, vous subissez une pénalité de -5 à vos seuils de dégâts jusqu'à ce que vous choisissiez de réparer votre armure lors d'un temps mort."
+			"feature": "Vitreux : quand vous devriez subir des dégâts Graves ou plus, vous pouvez cocher 2 Emplacements d'armure pour annuler ces dégâts. Si vous le faites, vous subissez une pénalité de -5 à vos seuils de dégâts jusqu'à ce que vous choisissiez de réparer votre armure lors d'une pause."
 		},
 		{
 			"id": "HF-AR036",
 			"name": "Exosquelette forgé de runes",
-			"feature": "Accordé : le nombre maximal de cartes de domaine dans votre équipement actif est réduit d'une carte, mais vous gagnez un bonus à vos seuils de dégâts égal à votre rang."
+			"feature": "Accordé : le nombre maximal de cartes de domaine dans votre équipement actif est réduit d'une carte, mais vous gagnez un bonus à vos seuils de dégâts égal à votre palier."
 		}
 	],
 	"wheelchairs": []
