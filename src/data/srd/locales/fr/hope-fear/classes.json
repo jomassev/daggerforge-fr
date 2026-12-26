@@ -72,7 +72,7 @@
 			},
 			{
 				"name": "Faveur",
-				"description": "Vous commencez avec 3 Faveurs. Vous pouvez utiliser une acte de pause pour rendre hommage à votre patron. Décrivez comment et gagnez un nombre de Faveurs égal à votre trait d'incantation. De plus, lorsque vous réussissez un jet d'action avec l'Espoir, vous pouvez choisir de gagner une Faveur au lieu d'un Espoir.\n\nNote : le nombre maximal de Faveurs que vous pouvez détenir à la fois est de 6."
+				"description": "Vous commencez avec 3 Faveurs. Vous pouvez utiliser un acte de pause pour rendre hommage à votre patron. Décrivez comment et gagnez un nombre de Faveurs égal à votre trait d'incantation. De plus, lorsque vous réussissez un jet d'action avec Espoir, vous pouvez choisir de gagner une Faveur au lieu d'un Espoir.\n\nNote : le nombre maximal de Faveurs que vous pouvez détenir à la fois est de 6."
 			}
 		],
 		"backgroundQuestions": [
@@ -93,7 +93,7 @@
 			"Les sorcières sont des praticiennes de la magie qui communient avec les forces de la nature et avec des entités de royaumes lointains. Ces lanceuses de sorts appellent le pouvoir par le savoir-faire, mêlant le tangible et l'éphémère en lançant des sorts, en murmurant des incantations, en créant des talismans, en tissant des illusions et en entretenant d'autres pratiques personnelles. Elles peuvent protéger leurs alliés et nuire à leurs ennemis en invoquant de puissantes forces qui les dépassent : êtres surnaturels tels que des ancêtres, des divinités ou des aspects de la nature. Souvent, leur savoir magique leur est transmis par ces entités ou par de nombreuses générations de praticiennes réunies en petits groupes appelés cercles. Les sorcières sont fréquemment craintes et incomprises, car leurs méthodes peuvent paraître mystérieuses, étranges, voire macabres aux non-initiés. Quelle que soit la voie qu'elle emprunte, une sorcière foule sans crainte la frontière entre lumière et ombre."
 		],
 		"items": "Un petit animal de compagnie inoffensif ou une pierre de divination",
-		"hopeFeature": "Charme de la sorcière : lorsque vous ou un allié à Longue portée ratez un jet d'action, vous pouvez **dépenser 3 Espoirs** pour le transformer en réussite avec la Peur.",
+		"hopeFeature": "Charme de la sorcière : lorsque vous ou un allié à Longue portée ratez un jet d'action, vous pouvez **dépenser 3 Espoirs** pour le transformer en réussite avec Peur.",
 		"classFeatures": [
 			{
 				"name": "Maléfice",

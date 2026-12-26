@@ -36,7 +36,7 @@
 		"specialization": [
 			{
 				"name": "Éloquent",
-				"description": "Vos paroles émouvantes remontent le moral. Une fois par session, lorsque vous encouragez un allié, vous pouvez choisir l'un des effets suivants : lui permettre de trouver un objet ou un outil ordinaire dont il a besoin ; Aider un allié sans dépenser d'Espoir ; lui accorder une acte de pause supplémentaire lors de son prochain repos."
+				"description": "Vos paroles émouvantes remontent le moral. Une fois par session, lorsque vous encouragez un allié, vous pouvez choisir l'un des effets suivants : lui permettre de trouver un objet ou un outil ordinaire dont il a besoin ; Aider un allié sans dépenser d'Espoir ; lui accorder un acte de pause supplémentaire lors de son prochain repos."
 			}
 		],
 		"mastery": [
@@ -52,7 +52,7 @@
 		"foundation": [
 			{
 				"name": "Incarnation élémentaire",
-				"description": "Cochez un Stress pour Canaliser l'un des éléments suivants jusqu'à ce que vous subissiez des dégâts Graves ou jusqu'à votre prochain repos. Feu : lorsqu'un adversaire en Mêlée vous inflige des dégâts, il subit 1d10 dégâts magiques. Terre : gagnez un bonus à vos seuils de dégâts égal à votre Compétence. Eau : lorsque vous infligez des dégâts à un adversaire en Mêlée, tous les autres adversaires à Très Courte portée doivent cocher un Stress. Air : vous pouvez léviter, ce qui vous donne l'avantage aux jets d'Agilité."
+				"description": "Cochez un Stress pour Canaliser l'un des éléments suivants jusqu'à ce que vous subissiez des dégâts Graves ou jusqu'à votre prochain repos. Feu : lorsqu'un adversaire en Mêlée vous inflige des dégâts, il subit 1d10 dégâts magiques. Terre : gagnez un bonus à vos seuils de dégâts égal à votre Compétence. Eau : lorsque vous infligez des dégâts à un adversaire en Mêlée, tous les autres adversaires à Très Courte portée doivent cocher un Stress. Air : vous pouvez léviter, ce qui vous donne un avantage sur les jets d'Agilité."
 			}
 		],
 		"specialization": [
@@ -192,7 +192,7 @@
 		"foundation": [
 			{
 				"name": "Prédateur impitoyable",
-				"description": "Lorsque vous faites un jet de dégâts, vous pouvez cocher un Stress pour gagner +1 en Compétence pour ce jet. Lorsque vous infligez des dégâts Graves à un adversaire, il doit cocher un Stress."
+				"description": "Lorsque vous effectuez un jet de dégâts, vous pouvez cocher un Stress pour gagner +1 en Compétence pour ce jet. Lorsque vous infligez des dégâts Graves à un adversaire, il doit cocher un Stress."
 			},
 			{
 				"name": "Itinéraire direct",
@@ -224,7 +224,7 @@
 		"specialization": [
 			{
 				"name": "Nuage noir",
-				"description": "Faites un jet d'Incantation (15) pour créer un nuage sombre couvrant une zone à Courte portée. Ceux qui sont à l'intérieur du nuage ne peuvent pas voir à l'extérieur, et ceux qui sont à l'extérieur ne peuvent pas voir à l'intérieur. Vous êtes Camouflé face aux adversaires dont la ligne de vue est bloquée par le nuage."
+				"description": "Effectuez un jet d'Incantation (15) pour créer un nuage sombre couvrant une zone à Courte portée. Ceux qui sont à l'intérieur du nuage ne peuvent pas voir à l'extérieur, et ceux qui sont à l'extérieur ne peuvent pas voir à l'intérieur. Vous êtes Camouflé face aux adversaires dont la ligne de vue est bloquée par le nuage."
 			},
 			{
 				"name": "Adrénaline",
@@ -238,7 +238,7 @@
 			},
 			{
 				"name": "Disparition totale",
-				"description": "Cochez un Stress pour devenir Camouflé à tout moment (cela efface aussi automatiquement la condition Bloqué). Vous restez Camouflé jusqu'à ce que vous obteniez un résultat avec la Peur ou jusqu'à votre prochain repos."
+				"description": "Cochez un Stress pour devenir Camouflé à tout moment (cela efface aussi automatiquement la condition Bloqué). Vous restez Camouflé jusqu'à ce que vous obteniez un résultat avec Peur ou jusqu'à votre prochain repos."
 			}
 		],
 		"spellcastTrait": "Finesse"
@@ -260,7 +260,7 @@
 		"mastery": [
 			{
 				"name": "Renforts fiables",
-				"description": "Contacts partout peut être utilisé trois fois par session. Options supplémentaires : lorsque vous cochez 1 Point de Blessure ou plus, un contact peut réduire ce nombre de 1 ; lorsque vous faites un jet de Présence en conversation, vous pouvez lancer un d20 comme dé d'Espoir."
+				"description": "Contacts partout peut être utilisé trois fois par session. Options supplémentaires : lorsque vous cochez 1 Point de Blessure ou plus, un contact peut réduire ce nombre de 1 ; lorsque vous effectuez un jet de Présence en conversation, vous pouvez lancer un d20 comme dé d'Espoir."
 			}
 		],
 		"spellcastTrait": "Finesse"
@@ -302,7 +302,7 @@
 		"specialization": [
 			{
 				"name": "Visage éthéré",
-				"description": "En vol, vous avez l'avantage aux jets de Présence. Lorsque vous réussissez avec l'Espoir un jet de Présence, vous pouvez retirer une Peur de la réserve de Peur du MJ au lieu de gagner de l'Espoir."
+				"description": "En vol, vous avez un avantage sur les jets de Présence. Lorsque vous réussissez un jet de Présence avec Espoir, vous pouvez retirer une Peur de la réserve de Peur du MJ au lieu de gagner de l'Espoir."
 			}
 		],
 		"mastery": [
@@ -366,7 +366,7 @@
 		"foundation": [
 			{
 				"name": "Courage",
-				"description": "Lorsque vous ratez un jet avec la Peur, vous gagnez un Espoir."
+				"description": "Lorsque vous ratez un jet avec Peur, vous gagnez un Espoir."
 			},
 			{
 				"name": "Rituel de combat",
@@ -391,7 +391,7 @@
 		"foundation": [
 			{
 				"name": "Tueur",
-				"description": "Gagnez une réserve de dés de pourfendeur. Sur tout jet avec l'Espoir, placez un d6 dans votre réserve de pourfendeur au lieu de gagner de l'Espoir. Vous pouvez stocker jusqu'à un nombre de dés de pourfendeur égal à votre Compétence. Lorsque vous faites un jet d'attaque ou de dégâts, dépensez autant de dés de pourfendeur que vous le souhaitez pour les lancer et les ajouter. À la fin de chaque session, effacez tous les dés de pourfendeur non dépensés et gagnez un Espoir par dé effacé."
+				"description": "Gagnez une réserve de dés de pourfendeur. Sur tout jet avec Espoir, placez un d6 dans votre réserve de pourfendeur au lieu de gagner de l'Espoir. Vous pouvez stocker jusqu'à un nombre de dés de pourfendeur égal à votre Compétence. Lorsque vous effectuez un jet d'attaque ou de dégâts, dépensez autant de dés de pourfendeur que vous le souhaitez pour les lancer et les ajouter. À la fin de chaque session, effacez tous les dés de pourfendeur non dépensés et gagnez un Espoir par dé effacé."
 			}
 		],
 		"specialization": [
@@ -450,7 +450,7 @@
 			},
 			{
 				"name": "Affronter ses peurs",
-				"description": "Lorsque vous réussissez avec la Peur un jet d'attaque, infligez 1d10 dégâts magiques supplémentaires."
+				"description": "Lorsque vous réussissez un jet d'attaque avec Peur, infligez 1d10 dégâts magiques supplémentaires."
 			}
 		],
 		"specialization": [

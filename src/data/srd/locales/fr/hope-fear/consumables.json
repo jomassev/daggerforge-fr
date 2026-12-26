@@ -186,7 +186,7 @@
 		"rarity": "Hope & Fear",
 		"category": "Consommable",
 		"name": "Tonique de cœur-de-lion",
-		"text": "Vous pouvez boire ce tonique pour gagner un bonus de +1 à votre Compétence jusqu'à ce que vous lanciez avec la Peur."
+		"text": "Vous pouvez boire ce tonique pour gagner un bonus de +1 à votre Compétence jusqu'à ce que vous lanciez avec Peur."
 	},
 	{
 		"id": "HF-CN028",
@@ -382,7 +382,7 @@
 		"rarity": "Hope & Fear",
 		"category": "Consommable",
 		"name": "Fortune du tailleur de pierre",
-		"text": "Quand vous jetez cette brique grise au sol, elle devient immédiatement un mur de pierre pleine de 6 pieds de haut, 10 pieds de large et 2 pieds d'épaisseur."
+		"text": "Quand vous jetez cette brique grise au sol, elle devient immédiatement un mur de pierre pleine de 1,8 m de haut, 3 m de large et 0,6 m d'épaisseur."
 	},
 	{
 		"id": "HF-CN056",

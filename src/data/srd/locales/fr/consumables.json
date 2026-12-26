@@ -333,7 +333,7 @@
 		"rarity": "Rare",
 		"name": "Thé de fleur de dragon",
 		"category": "Combat",
-		"text": "Vous pouvez boire ce thé pour libérer un souffle de feu. Faites un jet d'Instinct contre tous les adversaires devant vous à Courte portée. Les cibles contre lesquelles vous réussissez subissent 2d20 dégâts physiques en utilisant votre Compétence."
+		"text": "Vous pouvez boire ce thé pour libérer un souffle de feu. Effectuez un jet d'Instinct contre tous les adversaires devant vous à Courte portée. Les cibles contre lesquelles vous réussissez subissent 2d20 dégâts physiques en utilisant votre Compétence."
 	},
 	{
 		"id": "CN049",

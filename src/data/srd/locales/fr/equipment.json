@@ -163,42 +163,42 @@
 		{
 			"id": "WP033",
 			"name": "Grand bâton",
-			"feature": "Puissant : en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+			"feature": "Puissant : sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
 		},
 		{
 			"id": "WP034",
 			"name": "Grand bâton amélioré",
-			"feature": "Puissant : en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+			"feature": "Puissant : sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
 		},
 		{
 			"id": "WP035",
 			"name": "Grand bâton perfectionné",
-			"feature": "Puissant : en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+			"feature": "Puissant : sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
 		},
 		{
 			"id": "WP036",
 			"name": "Grand bâton légendaire",
-			"feature": "Puissant : en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+			"feature": "Puissant : sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
 		},
 		{
 			"id": "WP037",
 			"name": "Grande épée",
-			"feature": "Massif : -1 à l'Esquive ; en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+			"feature": "Massif : -1 à l'Esquive ; sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
 		},
 		{
 			"id": "WP038",
 			"name": "Grande épée améliorée",
-			"feature": "Massif : -1 à l'Esquive ; en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+			"feature": "Massif : -1 à l'Esquive ; sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
 		},
 		{
 			"id": "WP039",
 			"name": "Grande épée perfectionnée",
-			"feature": "Massif : -1 à l'Esquive ; en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+			"feature": "Massif : -1 à l'Esquive ; sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
 		},
 		{
 			"id": "WP040",
 			"name": "Grande épée légendaire",
-			"feature": "Massif : -1 à l'Esquive ; en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+			"feature": "Massif : -1 à l'Esquive ; sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
 		},
 		{
 			"id": "WP041",
@@ -503,22 +503,22 @@
 		{
 			"id": "WP101",
 			"name": "Grappin",
-			"feature": "Crochet : en cas d'attaque réussie, vous pouvez attirer la cible en Mêlée"
+			"feature": "Crochet : sur une attaque réussie, vous pouvez attirer la cible en Mêlée"
 		},
 		{
 			"id": "WP102",
 			"name": "Grappin amélioré",
-			"feature": "Crochet : en cas d'attaque réussie, vous pouvez attirer la cible en Mêlée"
+			"feature": "Crochet : sur une attaque réussie, vous pouvez attirer la cible en Mêlée"
 		},
 		{
 			"id": "WP103",
 			"name": "Grappin perfectionné",
-			"feature": "Crochet : en cas d'attaque réussie, vous pouvez attirer la cible en Mêlée"
+			"feature": "Crochet : sur une attaque réussie, vous pouvez attirer la cible en Mêlée"
 		},
 		{
 			"id": "WP104",
 			"name": "Grappin légendaire",
-			"feature": "Crochet : en cas d'attaque réussie, vous pouvez attirer la cible en Mêlée"
+			"feature": "Crochet : sur une attaque réussie, vous pouvez attirer la cible en Mêlée"
 		},
 		{
 			"id": "WP105",
@@ -703,12 +703,12 @@
 		{
 			"id": "WP141",
 			"name": "Dague dévoreuse",
-			"feature": "Effrayant : en cas d'attaque réussie, la cible doit cocher un Stress"
+			"feature": "Effrayant : sur une attaque réussie, la cible doit cocher un Stress"
 		},
 		{
 			"id": "WP142",
 			"name": "Fléau double",
-			"feature": "Puissant : en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+			"feature": "Puissant : sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
 		},
 		{
 			"id": "WP143",
@@ -723,7 +723,7 @@
 		{
 			"id": "WP145",
 			"name": "Arc ancestral",
-			"feature": "Puissant : en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+			"feature": "Puissant : sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
 		},
 		{
 			"id": "WP146",
@@ -748,7 +748,7 @@
 		{
 			"id": "WP150",
 			"name": "Éclats de lame flottants",
-			"feature": "Puissant : en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+			"feature": "Puissant : sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
 		},
 		{
 			"id": "WP151",
@@ -758,7 +758,7 @@
 		{
 			"id": "WP152",
 			"name": "Lame fantôme",
-			"feature": "Mystique : en cas d'attaque réussie, vous pouvez infliger des dégâts physiques ou magiques"
+			"feature": "Mystique : sur une attaque réussie, vous pouvez infliger des dégâts physiques ou magiques"
 		},
 		{
 			"id": "WP153",
@@ -768,17 +768,17 @@
 		{
 			"id": "WP154",
 			"name": "Fauchon doré",
-			"feature": "Puissant : en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+			"feature": "Puissant : sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
 		},
 		{
 			"id": "WP155",
 			"name": "Grand arc",
-			"feature": "Puissant : en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+			"feature": "Puissant : sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
 		},
 		{
 			"id": "WP156",
 			"name": "Marteau d'Exota",
-			"feature": "Éruptif : en cas d'attaque réussie, tous les autres adversaires à Très Courte portée doivent réussir un jet de réaction (14) ou subir la moitié des dégâts"
+			"feature": "Éruptif : sur une attaque réussie, tous les autres adversaires à Très Courte portée doivent réussir un jet de réaction (14) ou subir la moitié des dégâts"
 		},
 		{
 			"id": "WP157",
@@ -803,7 +803,7 @@
 		{
 			"id": "WP161",
 			"name": "Gantelet d'impact",
-			"feature": "Commotion : en cas d'attaque réussie, dépensez un Espoir pour repousser la cible à Longue portée"
+			"feature": "Commotion : sur une attaque réussie, dépensez un Espoir pour repousser la cible à Longue portée"
 		},
 		{
 			"id": "WP162",
@@ -828,7 +828,7 @@
 		{
 			"id": "WP166",
 			"name": "Orbe du mage",
-			"feature": "Puissant : en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
+			"feature": "Puissant : sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas"
 		},
 		{
 			"id": "WP167",
@@ -838,7 +838,7 @@
 		{
 			"id": "WP168",
 			"name": "Coutelas méridien",
-			"feature": "Duel : quand aucune autre créature ne se trouve à Courte portée de la cible, vous avez l'avantage aux jets d'attaque contre elle"
+			"feature": "Duel : quand aucune autre créature ne se trouve à Courte portée de la cible, vous avez un avantage sur les jets d'attaque contre elle"
 		},
 		{
 			"id": "WP169",
@@ -858,7 +858,7 @@
 		{
 			"id": "WP172",
 			"name": "Éclat primordial",
-			"feature": "Cible verrouillée : en cas d'attaque réussie, votre prochaine attaque avec votre arme principale contre la même cible réussit automatiquement"
+			"feature": "Cible verrouillée : sur une attaque réussie, votre prochaine attaque avec votre arme principale contre la même cible réussit automatiquement"
 		},
 		{
 			"id": "WP173",
@@ -883,17 +883,17 @@
 		{
 			"id": "WP177",
 			"name": "Sceptre d'Élias",
-			"feature": "Vivifiant : en cas d'attaque réussie, lancez un d4 ; sur un 4, effacez un Stress"
+			"feature": "Vivifiant : sur une attaque réussie, lancez un d4 ; sur un 4, effacez un Stress"
 		},
 		{
 			"id": "WP178",
 			"name": "Gantelets siphons",
-			"feature": "Voleur de vie : en cas d'attaque réussie, lancez un d6 ; sur un 6, effacez un PB ou un Stress"
+			"feature": "Voleur de vie : sur une attaque réussie, lancez un d6 ; sur un 6, effacez un PB ou un Stress"
 		},
 		{
 			"id": "WP179",
 			"name": "Merlin",
-			"feature": "Destructeur : -1 à l'Agilité ; en cas d'attaque réussie, tous les adversaires à Très Courte portée doivent cocher un Stress"
+			"feature": "Destructeur : -1 à l'Agilité ; sur une attaque réussie, tous les adversaires à Très Courte portée doivent cocher un Stress"
 		},
 		{
 			"id": "WP180",
@@ -908,12 +908,12 @@
 		{
 			"id": "WP182",
 			"name": "Hallebarde en acier forgé",
-			"feature": "Effrayant : en cas d'attaque réussie, la cible doit cocher un Stress"
+			"feature": "Effrayant : sur une attaque réussie, la cible doit cocher un Stress"
 		},
 		{
 			"id": "WP183",
 			"name": "Lame-fouet",
-			"feature": "Empoignade : en cas d'attaque réussie, dépensez un Espoir pour bloquer la cible ou l'attirer en Mêlée"
+			"feature": "Empoignade : sur une attaque réussie, dépensez un Espoir pour bloquer la cible ou l'attirer en Mêlée"
 		},
 		{
 			"id": "WP184",
@@ -1120,7 +1120,7 @@
 		{
 			"id": "AR032",
 			"name": "Armure de plates hérissée",
-			"feature": "Acéré : en cas d'attaque réussie contre une cible en Mêlée, ajoutez un d4 au jet de dégâts"
+			"feature": "Acéré : sur une attaque réussie contre une cible en Mêlée, ajoutez un d4 au jet de dégâts"
 		},
 		{
 			"id": "AR033",

@@ -3,7 +3,7 @@
 		"id": "domain-card-dread-1-blighting-strike",
 		"name": "Frappe flétrissante",
 		"type": "Sort",
-		"text": "Faites un **jet d'Incantation** contre une cible à Longue portée. Sur un succès :\n• Sur un jet avec l'Espoir, infligez **d6+1** dégâts magiques en utilisant votre Compétence. Sur un jet avec la Peur, infligez **d10+1** dégâts magiques en utilisant votre Compétence.\n• La prochaine attaque réussie de la cible inflige la moitié des dégâts.\n\nSur un échec, vous devez dépenser un Espoir ou cocher un Stress."
+		"text": "Faites un **jet d'Incantation** contre une cible à Longue portée. Sur un succès :\n• Sur un jet avec Espoir, infligez **d6+1** dégâts magiques en utilisant votre Compétence. Sur un jet avec Peur, infligez **d10+1** dégâts magiques en utilisant votre Compétence.\n• La prochaine attaque réussie de la cible inflige la moitié des dégâts.\n\nSur un échec, vous devez dépenser un Espoir ou cocher un Stress."
 	},
 	{
 		"id": "domain-card-dread-1-umbral-veil",
@@ -27,7 +27,7 @@
 		"id": "domain-card-dread-2-siphon-essence",
 		"name": "Siphon d'essence",
 		"type": "Sort",
-		"text": "Faites un **jet d'Incantation** contre une cible à Très Courte portée. Une fois par long repos, sur un succès, la cible subit **d12+4** dégâts magiques en utilisant votre Compétence. Sur un succès avec la Peur, vous gagnez un bonus de +1 à votre Compétence pour cette attaque.\n\nVous effacez un nombre de PB égal au nombre de PB que la cible a cochés à cause de cette attaque."
+		"text": "Faites un **jet d'Incantation** contre une cible à Très Courte portée. Une fois par long repos, sur un succès, la cible subit **d12+4** dégâts magiques en utilisant votre Compétence. Sur un succès avec Peur, vous gagnez un bonus de +1 à votre Compétence pour cette attaque.\n\nVous effacez un nombre de PB égal au nombre de PB que la cible a cochés à cause de cette attaque."
 	},
 	{
 		"id": "domain-card-dread-3-shared-trauma",
@@ -39,7 +39,7 @@
 		"id": "domain-card-dread-3-terrify",
 		"name": "Terrifier",
 		"type": "Sort",
-		"text": "Faites un **jet d'Incantation** contre une cible à Courte portée. Sur un succès, la cible coche **1d4** Stress, et vous pouvez la faire fuir d'une portée de distance par rapport à vous (par exemple de très courte à courte, ou de courte à longue). Sur un succès avec la Peur, la cible devient aussi temporairement _Vulnérable_."
+		"text": "Faites un **jet d'Incantation** contre une cible à Courte portée. Sur un succès, la cible coche **1d4** Stress, et vous pouvez la faire fuir d'une portée de distance par rapport à vous (par exemple de très courte à courte, ou de courte à longue). Sur un succès avec Peur, la cible devient aussi temporairement _Vulnérable_."
 	},
 	{
 		"id": "domain-card-dread-4-chains-of-affliction",
@@ -81,7 +81,7 @@
 		"id": "domain-card-dread-7-dread-touched",
 		"name": "Touché par l'Effroi",
 		"type": "Capacité",
-		"text": "Quand 4 cartes de domaine ou plus de votre équipement actif proviennent du domaine Effroi, vous gagnez les avantages suivants :\n• Quand vous réussissez avec la Peur, vous pouvez **cocher 2 Stress** pour empêcher le MJ de gagner une Peur.\n• Une fois par repos, quand vous faites un jet d'action, vous pouvez gagner un bonus au jet égal au nombre de Peur dans la réserve du MJ."
+		"text": "Quand 4 cartes de domaine ou plus de votre équipement actif proviennent du domaine Effroi, vous gagnez les avantages suivants :\n• Quand vous réussissez avec Peur, vous pouvez **cocher 2 Stress** pour empêcher le MJ de gagner une Peur.\n• Une fois par repos, quand vous effectuez un jet d'action, vous pouvez gagner un bonus au jet égal au nombre de Peur dans la réserve du MJ."
 	},
 	{
 		"id": "domain-card-dread-7-wall-of-hunger",
@@ -99,7 +99,7 @@
 		"id": "domain-card-dread-8-eldritch-flesh",
 		"name": "Chair indicible",
 		"type": "Sort",
-		"text": "Vous gagnez un bonus de +1 à vos seuils de dégâts pour chaque Stress que vous avez coché.\n\nDe plus, quand vous faites un jet avec la Peur, vous pouvez **dépenser 2 Espoirs** pour effacer 1 Emplacement d'armure."
+		"text": "Vous gagnez un bonus de +1 à vos seuils de dégâts pour chaque Stress que vous avez coché.\n\nDe plus, quand vous effectuez un jet avec Peur, vous pouvez **dépenser 2 Espoirs** pour effacer 1 Emplacement d'armure."
 	},
 	{
 		"id": "domain-card-dread-9-damnation",

@@ -221,7 +221,7 @@
 			},
 			{
 				"name": "Illusion mineure",
-				"description": "Faites un jet d'Incantation (10). Sur un succès, vous créez une illusion visuelle mineure, pas plus grande que vous, à Courte portée. Cette illusion est convaincante pour quiconque se trouve à Courte portée ou au-delà."
+				"description": "Effectuez un jet d'Incantation (10). Sur un succès, vous créez une illusion visuelle mineure, pas plus grande que vous, à Courte portée. Cette illusion est convaincante pour quiconque se trouve à Courte portée ou au-delà."
 			},
 			{
 				"name": "Canaliser la puissance brute",
@@ -257,7 +257,7 @@
 		"classFeatures": [
 			{
 				"name": "Attaque d'opportunité",
-				"description": "Si un adversaire en Mêlée tente de quitter cette portée, faites un jet de réaction avec un trait de votre choix contre sa Difficulté. Sur un succès, choisissez un effet ; sur un succès critique, choisissez-en deux : il ne peut pas quitter sa position ; vous lui infligez des dégâts égaux à ceux de votre arme principale ; ou vous vous déplacez avec lui."
+				"description": "Si un adversaire en Mêlée tente de quitter cette portée, effectuez un jet de réaction avec un trait de votre choix contre sa Difficulté. Sur un succès, choisissez un effet ; sur un succès critique, choisissez-en deux : il ne peut pas quitter sa position ; vous lui infligez des dégâts égaux à ceux de votre arme principale ; ou vous vous déplacez avec lui."
 			},
 			{
 				"name": "Entraînement au combat",
@@ -297,7 +297,7 @@
 			},
 			{
 				"name": "Étranges schémas",
-				"description": "Choisissez un nombre entre 1 et 12. Lorsque vous obtenez ce nombre sur un dé de Dualité, gagnez un Espoir ou effacez un Stress. Vous pouvez changer ce nombre lorsque vous faites un long repos."
+				"description": "Choisissez un nombre entre 1 et 12. Lorsque vous obtenez ce nombre sur un dé de Dualité, gagnez un Espoir ou effacez un Stress. Vous pouvez changer ce nombre lorsque vous prenez un long repos."
 			}
 		],
 		"backgroundQuestions": [

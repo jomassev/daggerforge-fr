@@ -38,7 +38,7 @@
 		"foundation": [
 			{
 				"name": "Mixtures toxiques",
-				"description": "**Cochez un Stress** pour placer **1d4+1** jetons sur cette carte. Lorsque vous réussissez une attaque d'arme, vous pouvez dépenser un jeton pour infliger un poison à la cible. Vous connaissez ces poisons :\n• **Pétale fantôme :** la cible devient temporairement _Vulnérable_.\n• **Spore tombale :** la cible doit aussi cocher un Stress.\n• **Herbe sangsue :** vous infligez **1d6** dégâts supplémentaires lors de cette attaque.\n\nLorsque vous faites un long repos, effacez tous les jetons non dépensés."
+				"description": "**Cochez un Stress** pour placer **1d4+1** jetons sur cette carte. Lorsque vous réussissez une attaque d'arme, vous pouvez dépenser un jeton pour infliger un poison à la cible. Vous connaissez ces poisons :\n• **Pétale fantôme :** la cible devient temporairement _Vulnérable_.\n• **Spore tombale :** la cible doit aussi cocher un Stress.\n• **Herbe sangsue :** vous infligez **1d6** dégâts supplémentaires lors de cette attaque.\n\nLorsque vous prenez un long repos, effacez tous les jetons non dépensés."
 			}
 		],
 		"spellcastTrait": "Savoir",
@@ -78,7 +78,7 @@
 		"specialization": [
 			{
 				"name": "Encerclé",
-				"description": "Lorsque vous faites une attaque avec une arme de mêlée, vous pouvez **dépenser autant d'Espoir que vous le souhaitez** pour cibler un nombre égal de créatures supplémentaires en Mêlée."
+				"description": "Lorsque vous effectuez une attaque avec une arme de mêlée, vous pouvez **dépenser autant d'Espoir que vous le souhaitez** pour cibler un nombre égal de créatures supplémentaires en Mêlée."
 			},
 			{
 				"name": "Œil pour œil",
@@ -130,7 +130,7 @@
 		"foundation": [
 			{
 				"name": "Manteau du patron",
-				"description": "**Dépensez une Faveur** pour vous draper dans un aspect terrifiant de votre patron, jusqu'à ce que vous subissiez des dégâts Graves ou que la scène prenne fin. Tant que cet effet est actif, vous gagnez un bonus à vos seuils de dégâts égal à votre palier et vous avez l'avantage aux jets d'action visant à intimider une cible."
+				"description": "**Dépensez une Faveur** pour vous draper dans un aspect terrifiant de votre patron, jusqu'à ce que vous subissiez des dégâts Graves ou que la scène prenne fin. Tant que cet effet est actif, vous gagnez un bonus à vos seuils de dégâts égal à votre palier et vous avez un avantage sur les jets d'action visant à intimider une cible."
 			},
 			{
 				"name": "Étreinte immortelle",
@@ -179,7 +179,7 @@
 			},
 			{
 				"name": "Affaiblir mes ennemis",
-				"description": "Lorsque vous réussissez avec l'Espoir un jet d'action contre une cible, vous pouvez **dépenser autant de Faveurs que vous le souhaitez** pour forcer la cible à cocher un nombre égal de Stress."
+				"description": "Lorsque vous réussissez un jet d'action avec Espoir contre une cible, vous pouvez **dépenser autant de Faveurs que vous le souhaitez** pour forcer la cible à cocher un nombre égal de Stress."
 			}
 		],
 		"mastery": [
@@ -213,13 +213,13 @@
 			},
 			{
 				"name": "Malédiction irritante",
-				"description": "Vous avez l'avantage aux attaques contre les créatures _Maudites_."
+				"description": "Vous avez un avantage sur les attaques contre les créatures _Maudites_."
 			}
 		],
 		"mastery": [
 			{
 				"name": "Cercle de pouvoir",
-				"description": "Une fois par repos, tracez sur le sol un cercle délimitant une zone à Très Courte portée autour de vous, et placez sur cette carte un nombre de jetons égal à votre trait d'incantation. Tant que vous êtes dans ce cercle, vous et vos alliés gagnez un bonus de +2 aux seuils de dégâts, aux jets d'attaque et à l'Esquive. Retirez un jeton chaque fois que vous ou un allié dans le cercle faites un jet d'action ou esquivez une attaque. Ce sort dure jusqu'à ce que le dernier jeton soit retiré ou que vous quittiez le cercle."
+				"description": "Une fois par repos, tracez sur le sol un cercle délimitant une zone à Très Courte portée autour de vous, et placez sur cette carte un nombre de jetons égal à votre trait d'incantation. Tant que vous êtes dans ce cercle, vous et vos alliés gagnez un bonus de +2 aux seuils de dégâts, aux jets d'attaque et à l'Esquive. Retirez un jeton chaque fois que vous ou un allié dans le cercle effectuez un jet d'action ou esquivez une attaque. Ce sort dure jusqu'à ce que le dernier jeton soit retiré ou que vous quittiez le cercle."
 			}
 		]
 	},
@@ -228,7 +228,7 @@
 		"foundation": [
 			{
 				"name": "Glamour de la nuit",
-				"description": "Faites un **jet d'Incantation (13)** pour vous draper d'un _Glamour_, une façade envoûtante. Tant que vous êtes sous _Glamour_, vous avez l'avantage aux jets qui exploitent votre apparence illusoire. De plus, les adversaires à Courte portée doivent cocher un Stress pour vous attaquer.\n\nÀ moins de **cocher un Stress** pour maintenir votre _Glamour_, il se dissipe lorsque vous cochez un Point de Blessure ou infligez des dégâts."
+				"description": "Faites un **jet d'Incantation (13)** pour vous draper d'un _Glamour_, une façade envoûtante. Tant que vous êtes sous _Glamour_, vous avez un avantage sur les jets qui exploitent votre apparence illusoire. De plus, les adversaires à Courte portée doivent cocher un Stress pour vous attaquer.\n\nÀ moins de **cocher un Stress** pour maintenir votre _Glamour_, il se dissipe lorsque vous cochez un Point de Blessure ou infligez des dégâts."
 			}
 		],
 		"spellcastTrait": "Instinct",

@@ -60,7 +60,7 @@
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Perche pliante",
-		"text": "Vous pouvez démonter cette perche de 18 pieds en six segments emboîtés de 3 pieds."
+		"text": "Vous pouvez démonter cette perche de 5,5 m en six segments emboîtés de 0,9 m."
 	},
 	{
 		"id": "HF-IT010",
@@ -81,7 +81,7 @@
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Monture du creuset",
-		"text": "Ces lunettes révèlent les points faibles des objets et des créatures. Trois fois par repos, vous pouvez dépenser un Espoir pour avoir l'avantage sur un jet d'attaque."
+		"text": "Ces lunettes révèlent les points faibles des objets et des créatures. Trois fois par repos, vous pouvez dépenser un Espoir pour avoir un avantage sur un jet d'attaque."
 	},
 	{
 		"id": "HF-IT013",
@@ -123,7 +123,7 @@
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Disque de force",
-		"text": "Ce disque bidimensionnel scintillant de force magique mesure 4 pieds de diamètre et est relié magiquement à un caillou. Le disque flotte toujours à 3 pieds au nord du caillou, à la même altitude. Le caillou a une masse égale au centième de la masse totale portée par le disque."
+		"text": "Ce disque bidimensionnel scintillant de force magique mesure 1,2 m de diamètre et est relié magiquement à un caillou. Le disque flotte toujours à 0,9 m au nord du caillou, à la même altitude. Le caillou a une masse égale au centième de la masse totale portée par le disque."
 	},
 	{
 		"id": "HF-IT019",
@@ -165,7 +165,7 @@
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Grappin",
-		"text": "Vous avez l'avantage aux jets d'action pour escalader des surfaces à pic."
+		"text": "Vous avez un avantage sur les jets d'action pour escalader des surfaces à pic."
 	},
 	{
 		"id": "HF-IT025",
@@ -228,7 +228,7 @@
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Dés pipés",
-		"text": "Vous pouvez choisir le résultat de ce jeu de dés lestés en réussissant un jet de Finesse (14). Si vous lancez avec la Peur, tous ceux qui regardent savent que les dés sont pipés."
+		"text": "Vous pouvez choisir le résultat de ce jeu de dés lestés en réussissant un jet de Finesse (14). Si vous lancez avec Peur, tous ceux qui regardent savent que les dés sont pipés."
 	},
 	{
 		"id": "HF-IT034",
@@ -333,7 +333,7 @@
 		"rarity": "Hope & Fear",
 		"subtype": "Butin",
 		"name": "Couteau pliant de Silee",
-		"text": "Le tranchant de cette lame de 3 pouces coupe sans effort tout, sauf le manche dans lequel elle est rangée."
+		"text": "Le tranchant de cette lame de 7,6 cm coupe sans effort tout, sauf le manche dans lequel elle est rangée."
 	},
 	{
 		"id": "HF-IT049",

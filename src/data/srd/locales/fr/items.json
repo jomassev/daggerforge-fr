@@ -144,7 +144,7 @@
 		"rarity": "Peu courant",
 		"name": "Lutin conseiller",
 		"subtype": "Général",
-		"text": "Ce minuscule lutin se niche au creux de votre conduit auditif et vous chuchote de précieux conseils en combat. Une fois par court repos, vous pouvez obtenir l'avantage sur un jet d'attaque."
+		"text": "Ce minuscule lutin se niche au creux de votre conduit auditif et vous chuchote de précieux conseils en combat. Une fois par court repos, vous pouvez obtenir un avantage sur un jet d'attaque."
 	},
 	{
 		"id": "IT022",
@@ -179,7 +179,7 @@
 		"rarity": "Rare",
 		"name": "Pierre de grandeur",
 		"subtype": "Accessoire d'arme",
-		"text": "Vous pouvez fixer cette pierre sur une arme qui n'a pas encore de capacité. L'arme gagne la capacité suivante. Puissant : en cas d'attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas."
+		"text": "Vous pouvez fixer cette pierre sur une arme qui n'a pas encore de capacité. L'arme gagne la capacité suivante. Puissant : sur une attaque réussie, lancez un dé de dégâts supplémentaire et ignorez le résultat le plus bas."
 	},
 	{
 		"id": "IT027",

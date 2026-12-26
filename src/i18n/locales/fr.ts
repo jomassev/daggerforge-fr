@@ -97,7 +97,7 @@ export const fr: Record<TranslationKey, string> = {
 	"srd.armorMeta": "Seuils {minor}/{major} · Valeur {score}",
 	"srd.tierLabel": "Palier",
 	"creation.startingInventory":
-		"Torche, 50 pieds de corde, provisions de base, une potion de soin mineure ou une potion d'endurance mineure",
+		"Torche, 15,2 m de corde, provisions de base, une potion de soin mineure ou une potion d'endurance mineure",
 	"creation.mixedAncestry": "Ascendance mixte : {primary} et {secondary}.",
 	"creation.maxHp": "PB max : {hp} ({class})",
 	"creation.classItems": "Objets de classe : {items}",
@@ -435,7 +435,7 @@ export const fr: Record<TranslationKey, string> = {
 	"ui.when.your.companion.would.take.any.amount.of.damage.they.mark.a.stress.when.they.mark.their.last.stress.they.drop.out.of.the.scene.by.hiding.fleeing.or.a.similar.action.they.remain.unavailable.until.the.start.of.your.next.long.rest.where.they.return.with.1.stress.cleared":
 		"Quand votre compagnon subit des dégâts, quel qu'en soit le montant, il coche un Stress. Quand il coche son dernier Stress, il quitte la scène (en se cachant, en fuyant ou par une action similaire). Il reste indisponible jusqu'au début de votre prochain long repos, où il revient avec 1 Stress effacé.",
 	"ui.when.you.choose.a.downtime.move.that.clears.stress.on.yourself.your.companion.clears.an.equal.number.of.stress":
-		"Quand vous choisissez une acte de pause qui efface du Stress sur vous-même, votre compagnon efface le même nombre de Stress.",
+		"Quand vous choisissez un acte de pause qui efface du Stress sur vous-même, votre compagnon efface le même nombre de Stress.",
 	"ui.training": "Dressage",
 	"ui.when.your.character.levels.up.choose.one.available.option.for.your.companion.from.the.following.list.and.mark.it.here":
 		"Quand votre personnage monte de niveau, choisissez pour votre compagnon une option disponible dans la liste suivante et cochez-la ici.",

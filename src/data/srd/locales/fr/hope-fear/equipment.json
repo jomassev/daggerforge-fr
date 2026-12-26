@@ -40,7 +40,7 @@
 		{
 			"id": "HF-W009",
 			"name": "Hachette",
-			"feature": "Enchaînement : en cas d'attaque réussie avec votre arme principale en Mêlée, vous pouvez cocher un Stress pour gagner un bonus de +1 à votre Compétence pour cette attaque."
+			"feature": "Enchaînement : sur une attaque réussie avec votre arme principale en Mêlée, vous pouvez cocher un Stress pour gagner un bonus de +1 à votre Compétence pour cette attaque."
 		},
 		{
 			"id": "HF-W010",
@@ -105,7 +105,7 @@
 		{
 			"id": "HF-W023",
 			"name": "Scalpel du cyrurgien",
-			"feature": "Effrayant : en cas d'attaque réussie, la cible doit cocher un Stress."
+			"feature": "Effrayant : sur une attaque réussie, la cible doit cocher un Stress."
 		},
 		{
 			"id": "HF-W024",
@@ -120,7 +120,7 @@
 		{
 			"id": "HF-W026",
 			"name": "Luth enchanté",
-			"feature": "Revigorant : en cas d'attaque réussie, lancez un d4. Sur un résultat de 4, effacez un Stress."
+			"feature": "Revigorant : sur une attaque réussie, lancez un d4. Sur un résultat de 4, effacez un Stress."
 		},
 		{
 			"id": "HF-W027",
@@ -167,7 +167,7 @@
 		{
 			"id": "HF-W036",
 			"name": "Hachette (améliorée)",
-			"feature": "Enchaînement : en cas d'attaque réussie avec votre arme principale en Mêlée, vous pouvez cocher un Stress pour gagner un bonus de +1 à votre Compétence pour cette attaque."
+			"feature": "Enchaînement : sur une attaque réussie avec votre arme principale en Mêlée, vous pouvez cocher un Stress pour gagner un bonus de +1 à votre Compétence pour cette attaque."
 		},
 		{
 			"id": "HF-W037",
@@ -227,7 +227,7 @@
 		{
 			"id": "HF-W049",
 			"name": "Fil rasoir",
-			"feature": "Bloquant : en cas d'attaque réussie avec votre arme principale contre une cible à Très Courte portée, vous pouvez dépenser un Espoir pour rendre la cible temporairement Vulnérable."
+			"feature": "Bloquant : sur une attaque réussie avec votre arme principale contre une cible à Très Courte portée, vous pouvez dépenser un Espoir pour rendre la cible temporairement Vulnérable."
 		},
 		{
 			"id": "HF-W050",
@@ -283,7 +283,7 @@
 		{
 			"id": "HF-W061",
 			"name": "Hachette (avancée)",
-			"feature": "Enchaînement : en cas d'attaque réussie avec votre arme principale en Mêlée, vous pouvez cocher un Stress pour gagner un bonus de +1 à votre Compétence pour cette attaque."
+			"feature": "Enchaînement : sur une attaque réussie avec votre arme principale en Mêlée, vous pouvez cocher un Stress pour gagner un bonus de +1 à votre Compétence pour cette attaque."
 		},
 		{
 			"id": "HF-W062",
@@ -365,7 +365,7 @@
 		{
 			"id": "HF-W079",
 			"name": "Maillet-fusée",
-			"feature": "Percutant : en cas d'attaque réussie, vous pouvez dépenser un Espoir pour repousser la cible à Longue portée."
+			"feature": "Percutant : sur une attaque réussie, vous pouvez dépenser un Espoir pour repousser la cible à Longue portée."
 		},
 		{
 			"id": "HF-W080",
@@ -380,12 +380,12 @@
 		{
 			"id": "HF-W082",
 			"name": "Chaîne d'âme",
-			"feature": "Drain : en cas d'attaque réussie, vous pouvez dépenser un Espoir pour forcer la cible à cocher un Stress. Si elle le fait, vous effacez un Stress."
+			"feature": "Drain : sur une attaque réussie, vous pouvez dépenser un Espoir pour forcer la cible à cocher un Stress. Si elle le fait, vous effacez un Stress."
 		},
 		{
 			"id": "HF-W083",
 			"name": "Bâton d'Augma",
-			"feature": "Catalytique : en cas d'attaque réussie, vous pouvez cocher un Stress pour donner à un allié à Courte portée un bonus de +3 à son prochain jet d'attaque."
+			"feature": "Catalytique : sur une attaque réussie, vous pouvez cocher un Stress pour donner à un allié à Courte portée un bonus de +3 à son prochain jet d'attaque."
 		},
 		{
 			"id": "HF-W084",
@@ -419,12 +419,12 @@
 		{
 			"id": "HF-W090",
 			"name": "Serpentine à poudre noire",
-			"feature": "Incendiaire : -1 à l'Agilité ; en cas d'attaque réussie, toutes les créatures à Très Courte portée de la cible doivent cocher un PB."
+			"feature": "Incendiaire : -1 à l'Agilité ; sur une attaque réussie, toutes les créatures à Très Courte portée de la cible doivent cocher un PB."
 		},
 		{
 			"id": "HF-W091",
 			"name": "Vrille de sang noir",
-			"feature": "Empoisonné : quand une cible coche un nombre quelconque de PB à cause d'une attaque que vous avez lancée avec la Peur, elle coche un nombre égal de Stress."
+			"feature": "Empoisonné : quand une cible coche un nombre quelconque de PB à cause d'une attaque que vous avez lancée avec Peur, elle coche un nombre égal de Stress."
 		},
 		{
 			"id": "HF-W092",
@@ -491,7 +491,7 @@
 		{
 			"id": "HF-W105",
 			"name": "Hachette (légendaire)",
-			"feature": "Enchaînement : en cas d'attaque réussie avec votre arme principale en Mêlée, vous pouvez cocher un Stress pour gagner un bonus de +1 à votre Compétence pour cette attaque."
+			"feature": "Enchaînement : sur une attaque réussie avec votre arme principale en Mêlée, vous pouvez cocher un Stress pour gagner un bonus de +1 à votre Compétence pour cette attaque."
 		},
 		{
 			"id": "HF-W106",
@@ -545,7 +545,7 @@
 		{
 			"id": "HF-W117",
 			"name": "Griffe de dragon tranchée",
-			"feature": "Destructeur : -1 à l'Agilité ; en cas d'attaque réussie, tous les adversaires à Très Courte portée doivent cocher un Stress."
+			"feature": "Destructeur : -1 à l'Agilité ; sur une attaque réussie, tous les adversaires à Très Courte portée doivent cocher un Stress."
 		},
 		{
 			"id": "HF-W118",
@@ -666,7 +666,7 @@
 		{
 			"id": "HF-AR021",
 			"name": "Vêtements astraux",
-			"feature": "Stellaire : cochez un Stress pour avoir l'avantage sur un jet d'Incantation."
+			"feature": "Stellaire : cochez un Stress pour avoir un avantage sur un jet d'Incantation."
 		},
 		{
 			"id": "HF-AR022",
@@ -681,7 +681,7 @@
 		{
 			"id": "HF-AR024",
 			"name": "Armure de corail forgée dans les profondeurs",
-			"feature": "Aquatique : vous pouvez respirer sous l'eau et avez l'avantage aux jets d'Agilité lorsque vous êtes immergé."
+			"feature": "Aquatique : vous pouvez respirer sous l'eau et avez un avantage sur les jets d'Agilité lorsque vous êtes immergé."
 		},
 		{
 			"id": "HF-AR025",

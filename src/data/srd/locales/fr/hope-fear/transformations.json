@@ -59,11 +59,11 @@
 		"features": [
 			{
 				"name": "Changer de forme",
-				"description": "Pendant un repos, vous pouvez utiliser une acte de pause pour échanger votre ascendance actuelle contre une autre. Dans ce cas, décrivez comment votre apparence change."
+				"description": "Pendant un repos, vous pouvez utiliser un acte de pause pour échanger votre ascendance actuelle contre une autre. Dans ce cas, décrivez comment votre apparence change."
 			},
 			{
 				"name": "Simple apparence",
-				"description": "Vous ne bénéficiez que d'une seule des capacités de l'ascendance choisie, que vous sélectionnez lorsque vous la choisissez. Vous pouvez utiliser une acte de pause pour choisir une autre capacité de cette ascendance."
+				"description": "Vous ne bénéficiez que d'une seule des capacités de l'ascendance choisie, que vous sélectionnez lorsque vous la choisissez. Vous pouvez utiliser un acte de pause pour choisir une autre capacité de cette ascendance."
 			}
 		]
 	},
@@ -76,11 +76,11 @@
 		"features": [
 			{
 				"name": "Crocs",
-				"description": "Faites une attaque avec un trait de votre choix pour mordre une cible en Mêlée. Sur un succès, infligez **d6** dégâts physiques en utilisant votre Compétence."
+				"description": "Effectuez une attaque avec un trait de votre choix pour mordre une cible en Mêlée. Sur un succès, infligez **d6** dégâts physiques en utilisant votre Compétence."
 			},
 			{
 				"name": "Se nourrir",
-				"description": "Lors d'une attaque de « Crocs » réussie contre une créature qui peut saigner, vous pouvez **cocher un Stress** pour vous nourrir. Placez sur cette carte un nombre de jetons égal au nombre de Points de Blessure que la cible coche. Vous pouvez détenir jusqu'à 6 jetons à la fois. Avant de faire un jet d'action, vous pouvez dépenser un jeton pour que votre dé de Peur devienne un **d20**. Lorsque vous faites un long repos, retirez un jeton. Tant qu'il n'y a aucun jeton sur cette carte, vous faites vos jets d'action et de réaction avec désavantage."
+				"description": "Lors d'une attaque de « Crocs » réussie contre une créature qui peut saigner, vous pouvez **cocher un Stress** pour vous nourrir. Placez sur cette carte un nombre de jetons égal au nombre de Points de Blessure que la cible coche. Vous pouvez détenir jusqu'à 6 jetons à la fois. Avant de faire un jet d'action, vous pouvez dépenser un jeton pour que votre dé de Peur devienne un **d20**. Lorsque vous prenez un long repos, retirez un jeton. Tant qu'il n'y a aucun jeton sur cette carte, vous faites vos jets d'action et de réaction avec désavantage."
 			}
 		]
 	},
@@ -93,7 +93,7 @@
 		"features": [
 			{
 				"name": "Forme de loup",
-				"description": "Lorsque vous cochez 1 Point de Blessure ou plus, vous pouvez **cocher un Stress** pour adopter votre Forme de loup. Sous cette forme, vous gagnez un bonus de **1d10** à vos jets d'attaque et de dégâts. Lorsque vous obtenez un résultat avec l'Espoir sous Forme de loup, vous devez cocher un Stress. Votre Forme de loup dure jusqu'à ce que vous entriez dans votre « Furie hurlante » ou que vous fassiez un repos."
+				"description": "Lorsque vous cochez 1 Point de Blessure ou plus, vous pouvez **cocher un Stress** pour adopter votre Forme de loup. Sous cette forme, vous gagnez un bonus de **1d10** à vos jets d'attaque et de dégâts. Lorsque vous obtenez un résultat avec Espoir sous Forme de loup, vous devez cocher un Stress. Votre Forme de loup dure jusqu'à ce que vous entriez dans votre « Furie hurlante » ou que vous fassiez un repos."
 			},
 			{
 				"name": "Furie hurlante",

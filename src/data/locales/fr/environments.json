@@ -1080,7 +1080,7 @@
 					"Laquelle considérez-vous comme le « vrai » vous ?"
 				],
 				"name": "Expérience extracorporelle",
-				"richContent": "<p>Comme le groupe n’est pas physiquement dans ce royaume, les jets de Force, d’Agilité et de Finesse échouent automatiquement. De plus, quand un personnage devrait cocher un PB, il doit à la place perdre un Espoir ou cocher un Stress. Si un personnage ne peut pas cocher de Stress, il doit faire une acte de mort.</p>"
+				"richContent": "<p>Comme le groupe n’est pas physiquement dans ce royaume, les jets de Force, d’Agilité et de Finesse échouent automatiquement. De plus, quand un personnage devrait cocher un PB, il doit à la place perdre un Espoir ou cocher un Stress. Si un personnage ne peut pas cocher de Stress, il doit faire un acte de mort.</p>"
 			},
 			{
 				"type": "Passive",
@@ -1126,7 +1126,7 @@
 					"Vous rappelle-t-il un lieu où vous êtes déjà allé ?"
 				],
 				"name": "Détente",
-				"richContent": "<p>Le groupe se trouve dans un lieu où les soucis et les conflits du monde extérieur s’évanouissent. Quand les PJ se reposent ici, ils gagnent une acte de pause supplémentaire, le MJ ne gagne pas de Peur, et aucun compte à rebours à long terme n’avance.</p>"
+				"richContent": "<p>Le groupe se trouve dans un lieu où les soucis et les conflits du monde extérieur s’évanouissent. Quand les PJ se reposent ici, ils gagnent un acte de pause supplémentaire, le MJ ne gagne pas de Peur, et aucun compte à rebours à long terme n’avance.</p>"
 			},
 			{
 				"type": "Passive",
@@ -1198,7 +1198,7 @@
 					"Quels autres aperçus d’une beauté surprenante les PJ rencontrent-ils ici ?"
 				],
 				"name": "Lueurs dansantes",
-				"richContent": "<p>Au début d’un repos, vous pouvez dépenser une Peur pour que des orbes flottants envoûtent les plus fatigués et attirent un PJ plus profondément dans le marais. Un autre PJ peut utiliser une acte de pause pour faire un jet d’action afin de partir à sa recherche. Sur une réussite, les deux PJ reviennent au camp et peuvent choisir leurs actes de pause normalement. Sur un échec, ou si personne ne le cherche, le PJ égaré revient des heures plus tard, couvert de boue et pire encore, et ne peut pas choisir d’actes de pause avant son prochain repos.</p>"
+				"richContent": "<p>Au début d’un repos, vous pouvez dépenser une Peur pour que des orbes flottants envoûtent les plus fatigués et attirent un PJ plus profondément dans le marais. Un autre PJ peut utiliser un acte de pause pour faire un jet d’action afin de partir à sa recherche. Sur une réussite, les deux PJ reviennent au camp et peuvent choisir leurs actes de pause normalement. Sur un échec, ou si personne ne le cherche, le PJ égaré revient des heures plus tard, couvert de boue et pire encore, et ne peut pas choisir d’actes de pause avant son prochain repos.</p>"
 			}
 		],
 		"name": "Marais corrompu",
@@ -1217,7 +1217,7 @@
 					"Que se passe-t-il si leur rituel tourne mal ?"
 				],
 				"name": "Une place pour un de plus",
-				"richContent": "<p>Si un PJ coche son dernier PB dans le cimetière, il devient un Spectre au lieu de faire une acte de mort. Tant qu’il est un Spectre, un PJ peut communiquer avec les vivants mais ne peut pas interagir avec le monde physique, et il doit rester à portée Courte de son cadavre ou franchir le voile de la mort. Cet état est effacé quand le PJ efface un PB.</p>"
+				"richContent": "<p>Si un PJ coche son dernier PB dans le cimetière, il devient un Spectre au lieu de faire un acte de mort. Tant qu’il est un Spectre, un PJ peut communiquer avec les vivants mais ne peut pas interagir avec le monde physique, et il doit rester à portée Courte de son cadavre ou franchir le voile de la mort. Cet état est effacé quand le PJ efface un PB.</p>"
 			},
 			{
 				"type": "Passive",
@@ -1830,7 +1830,7 @@
 					"Les formes dans lesquelles la tristesse les estompe suivent-elles un schéma ?"
 				],
 				"name": "Habitants marqués par la mort",
-				"richContent": "<p>Toutes les créatures mortelles finissent par passer par ce lieu sur le chemin de l’au-delà, mais celles qui s’attardent ou errent sont déformées et mutées par la tristesse. Tous les adversaires que le groupe rencontre ici sont Estompés. Décrivez comment leur séjour ici les a transformés en quelque chose de pire que morts. Quand un PJ subit des dégâts d’une attaque d’un adversaire Estompé, il doit aussi cocher un Stress. Si un PJ est vaincu ici, il devient un adversaire Estompé contrôlé par le MJ au lieu de faire une acte de mort.</p>"
+				"richContent": "<p>Toutes les créatures mortelles finissent par passer par ce lieu sur le chemin de l’au-delà, mais celles qui s’attardent ou errent sont déformées et mutées par la tristesse. Tous les adversaires que le groupe rencontre ici sont Estompés. Décrivez comment leur séjour ici les a transformés en quelque chose de pire que morts. Quand un PJ subit des dégâts d’une attaque d’un adversaire Estompé, il doit aussi cocher un Stress. Si un PJ est vaincu ici, il devient un adversaire Estompé contrôlé par le MJ au lieu de faire un acte de mort.</p>"
 			},
 			{
 				"type": "Action",
@@ -2033,7 +2033,7 @@
 					"Comment les PJ recueillent-ils et transportent-ils l’eau qu’ils trouvent ?"
 				],
 				"name": "Réserve d’eau",
-				"richContent": "<p>Quand le groupe entame son voyage, placez sur ce profil un nombre de jetons égal à 1 + le nombre de PJ dans la scène. Retirez un jeton à la fin de chaque long repos ou quand un PJ échoue à un jet d’action pour s’orienter dans le désert. Quand un jeton devrait être retiré mais qu’il n’en reste aucun, chaque PJ doit cocher un PB et un Stress. Un PJ peut ajouter un jeton à ce profil en utilisant une acte de pause et en réussissant un jet de Savoir pour chercher de l’eau.</p>"
+				"richContent": "<p>Quand le groupe entame son voyage, placez sur ce profil un nombre de jetons égal à 1 + le nombre de PJ dans la scène. Retirez un jeton à la fin de chaque long repos ou quand un PJ échoue à un jet d’action pour s’orienter dans le désert. Quand un jeton devrait être retiré mais qu’il n’en reste aucun, chaque PJ doit cocher un PB et un Stress. Un PJ peut ajouter un jeton à ce profil en utilisant un acte de pause et en réussissant un jet de Savoir pour chercher de l’eau.</p>"
 			},
 			{
 				"type": "Passive",
@@ -2164,7 +2164,7 @@
 					"Comment ce mur est-il arrivé là : ont-ils un druide ou un rôdeur parmi eux ?"
 				],
 				"name": "Palissade d’épines",
-				"text": "Faites une attaque contre une cible à portée Courte. Sur une réussite, infligez 1d8+4 dégâts physiques et attirez la cible au corps à corps."
+				"text": "Effectuez une attaque contre une cible à portée Courte. Sur une réussite, infligez 1d8+4 dégâts physiques et attirez la cible au corps à corps."
 			},
 			{
 				"type": "Passive",
@@ -2440,7 +2440,7 @@
 					"Quel son ou quelle chanson de votre enfance ce lieu évoque-t-il ?"
 				],
 				"name": "Résonance harmonique",
-				"text": "Les cristaux d’ici vibrent d’énergie magique. Un PJ peut faire une acte de pause pour tenter de s’Accorder à l’environnement avec un jet d'Incantation réussi. Les jets d'Incantation d’un PJ Accordé à l’intérieur du Désert de cristal ont l’avantage. Un PJ efface l’état quand il quitte le désert."
+				"text": "Les cristaux d’ici vibrent d’énergie magique. Un PJ peut faire un acte de pause pour tenter de s’Accorder à l’environnement avec un jet d'Incantation réussi. Les jets d'Incantation d’un PJ Accordé à l’intérieur du Désert de cristal ont l’avantage. Un PJ efface l’état quand il quitte le désert."
 			},
 			{
 				"type": "Action",

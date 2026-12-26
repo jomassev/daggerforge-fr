@@ -39,7 +39,7 @@
 		"id": "domain-card-arcana-3-flight",
 		"name": "Vol",
 		"type": "Sort",
-		"text": "Faites un **jet d'Incantation (15)**. Sur un succès, placez sur cette carte un nombre de jetons égal à votre Agilité (minimum 1). Quand vous faites un jet d'action en vol, dépensez un jeton de cette carte. Une fois l'action qui dépense le dernier jeton résolue, vous redescendez au sol, juste en dessous de vous."
+		"text": "Faites un **jet d'Incantation (15)**. Sur un succès, placez sur cette carte un nombre de jetons égal à votre Agilité (minimum 1). Quand vous effectuez un jet d'action en vol, dépensez un jeton de cette carte. Une fois l'action qui dépense le dernier jeton résolue, vous redescendez au sol, juste en dessous de vous."
 	},
 	{
 		"id": "domain-card-arcana-4-blink-out",
@@ -87,7 +87,7 @@
 		"id": "domain-card-arcana-7-cloaking-blast",
 		"name": "Sort camoufleur",
 		"type": "Sort",
-		"text": "Quand vous réussissez un **jet d'Incantation** pour lancer un autre sort, vous pouvez **dépenser un Espoir** pour devenir _Dissimulé_. Tant que vous êtes _Dissimulé_, vous restez invisible si vous êtes immobile quand un adversaire se déplace là où il vous verrait normalement. Quand vous entrez dans le champ de vision d'un adversaire, vous vous y déplacez ou vous faites une attaque, vous n'êtes plus _Dissimulé_."
+		"text": "Quand vous réussissez un **jet d'Incantation** pour lancer un autre sort, vous pouvez **dépenser un Espoir** pour devenir _Dissimulé_. Tant que vous êtes _Dissimulé_, vous restez invisible si vous êtes immobile quand un adversaire se déplace là où il vous verrait normalement. Quand vous entrez dans le champ de vision d'un adversaire, vous vous y déplacez ou vous effectuez une attaque, vous n'êtes plus _Dissimulé_."
 	},
 	{
 		"id": "domain-card-arcana-8-arcane-reflection",
@@ -195,7 +195,7 @@
 		"id": "domain-card-blade-6-battle-hardened",
 		"name": "Endurci par les batailles",
 		"type": "Capacité",
-		"text": "Une fois par long repos, quand vous allez faire une acte de mort, vous pouvez **dépenser un Espoir** pour effacer un PB à la place."
+		"text": "Une fois par long repos, quand vous allez faire un acte de mort, vous pouvez **dépenser un Espoir** pour effacer un PB à la place."
 	},
 	{
 		"id": "domain-card-blade-6-rage-up",
@@ -219,7 +219,7 @@
 		"id": "domain-card-blade-8-battle-cry",
 		"name": "Cri de guerre",
 		"type": "Capacité",
-		"text": "Une fois par long repos, quand vous vous élancez vers le danger, vous pouvez lancer un appel vibrant qui galvanise vos alliés. Tous les alliés qui vous entendent effacent chacun un Stress et gagnent un Espoir. De plus, vos alliés ont l'avantage à leurs jets d'attaque jusqu'à ce que vous ou un allié obteniez un échec avec la Peur."
+		"text": "Une fois par long repos, quand vous vous élancez vers le danger, vous pouvez lancer un appel vibrant qui galvanise vos alliés. Tous les alliés qui vous entendent effacent chacun un Stress et gagnent un Espoir. De plus, vos alliés ont un avantage sur leurs jets d'attaque jusqu'à ce que vous ou un allié obteniez un échec avec Peur."
 	},
 	{
 		"id": "domain-card-blade-8-frenzy",
@@ -279,7 +279,7 @@
 		"id": "domain-card-bone-2-strategic-approach",
 		"name": "Approche stratégique",
 		"type": "Capacité",
-		"text": "Après un long repos, placez sur cette carte un nombre de jetons égal à votre Savoir (minimum 1). La première fois que vous vous déplacez à Courte portée d'un adversaire et faites une attaque contre lui, vous pouvez dépenser un jeton pour choisir l'une des options suivantes :\n\n- Vous faites l'attaque avec avantage.\n- Vous effacez un Stress à un allié en Mêlée de l'adversaire.\n- Vous ajoutez **1d8** à votre jet de dégâts.\n\nQuand vous faites un long repos, retirez tous les jetons non dépensés."
+		"text": "Après un long repos, placez sur cette carte un nombre de jetons égal à votre Savoir (minimum 1). La première fois que vous vous déplacez à Courte portée d'un adversaire et effectuez une attaque contre lui, vous pouvez dépenser un jeton pour choisir l'une des options suivantes :\n\n- Vous faites l'attaque avec avantage.\n- Vous effacez un Stress à un allié en Mêlée de l'adversaire.\n- Vous ajoutez **1d8** à votre jet de dégâts.\n\nQuand vous prenez un long repos, retirez tous les jetons non dépensés."
 	},
 	{
 		"id": "domain-card-bone-3-brace",
@@ -291,7 +291,7 @@
 		"id": "domain-card-bone-3-tactician",
 		"name": "Tacticien",
 		"type": "Capacité",
-		"text": "Quand vous aidez un allié, il peut dépenser un Espoir pour ajouter l'une de vos Expériences à son jet, en plus de votre dé d'avantage.\n\nQuand vous faites un jet d'Équipe, vous pouvez lancer **1d20** comme dé d'Espoir."
+		"text": "Quand vous aidez un allié, il peut dépenser un Espoir pour ajouter l'une de vos Expériences à son jet, en plus de votre dé d'avantage.\n\nQuand vous effectuez un jet d'Équipe, vous pouvez lancer **1d20** comme dé d'Espoir."
 	},
 	{
 		"id": "domain-card-bone-4-boost",
@@ -327,7 +327,7 @@
 		"id": "domain-card-bone-6-recovery",
 		"name": "Récupération",
 		"type": "Capacité",
-		"text": "Pendant un court repos, vous pouvez choisir à la place une acte de pause de long repos. Vous pouvez **dépenser un Espoir** pour permettre à un allié d'en faire autant."
+		"text": "Pendant un court repos, vous pouvez choisir à la place un acte de pause de long repos. Vous pouvez **dépenser un Espoir** pour permettre à un allié d'en faire autant."
 	},
 	{
 		"id": "domain-card-bone-7-bone-touched",
@@ -351,7 +351,7 @@
 		"id": "domain-card-bone-8-wrangle",
 		"name": "Repositionnement",
 		"type": "Capacité",
-		"text": "Faites un jet d'Agilité contre toutes les cibles à Courte portée. **Dépensez un Espoir** pour déplacer les cibles contre lesquelles vous réussissez, ainsi que tous les alliés consentants à Courte portée, vers un autre point à Courte portée."
+		"text": "Effectuez un jet d'Agilité contre toutes les cibles à Courte portée. **Dépensez un Espoir** pour déplacer les cibles contre lesquelles vous réussissez, ainsi que tous les alliés consentants à Courte portée, vers un autre point à Courte portée."
 	},
 	{
 		"id": "domain-card-bone-9-on-the-brink",
@@ -363,7 +363,7 @@
 		"id": "domain-card-bone-9-splintering-strike",
 		"name": "Frappe répartie",
 		"type": "Capacité",
-		"text": "**Dépensez un Espoir** et faites une attaque contre tous les adversaires à portée de votre arme. Une fois par long repos, sur un succès contre une ou plusieurs cibles, lancez les dégâts de votre arme et répartissez-les comme vous le souhaitez entre les cibles contre lesquelles vous avez réussi. Avant d'infliger les dégâts à chaque cible, lancez un dé de dégâts supplémentaire et ajoutez son résultat aux dégâts que vous lui infligez."
+		"text": "**Dépensez un Espoir** et effectuez une attaque contre tous les adversaires à portée de votre arme. Une fois par long repos, sur un succès contre une ou plusieurs cibles, lancez les dégâts de votre arme et répartissez-les comme vous le souhaitez entre les cibles contre lesquelles vous avez réussi. Avant d'infliger les dégâts à chaque cible, lancez un dé de dégâts supplémentaire et ajoutez son résultat aux dégâts que vous lui infligez."
 	},
 	{
 		"id": "domain-card-bone-10-deathrun",
@@ -423,7 +423,7 @@
 		"id": "domain-card-codex-4-book-of-exota",
 		"name": "Livre d'Exota",
 		"type": "Grimoire",
-		"text": "_Désaveu :_ Vous pouvez interrompre un effet magique en cours. Faites un jet de réaction avec votre trait d'incantation. Une fois par repos, sur un succès, l'effet cesse et ses conséquences sont évitées.\n\n_Création d'un golem :_ **Dépensez un Espoir** pour choisir un groupe d'objets autour de vous et en faire un golem animé qui obéit à des ordres simples. Faites un **jet d'Incantation** pour lui ordonner d'agir. Au besoin, il partage votre Esquive et vos traits, et ses attaques infligent **2d10+3** dégâts physiques. Vous ne pouvez maintenir qu'un seul golem à la fois, et il se désagrège dès qu'il subit des dégâts, quels qu'ils soient."
+		"text": "_Désaveu :_ Vous pouvez interrompre un effet magique en cours. Effectuez un jet de réaction avec votre trait d'incantation. Une fois par repos, sur un succès, l'effet cesse et ses conséquences sont évitées.\n\n_Création d'un golem :_ **Dépensez un Espoir** pour choisir un groupe d'objets autour de vous et en faire un golem animé qui obéit à des ordres simples. Faites un **jet d'Incantation** pour lui ordonner d'agir. Au besoin, il partage votre Esquive et vos traits, et ses attaques infligent **2d10+3** dégâts physiques. Vous ne pouvez maintenir qu'un seul golem à la fois, et il se désagrège dès qu'il subit des dégâts, quels qu'ils soient."
 	},
 	{
 		"id": "domain-card-codex-4-book-of-grynn",
@@ -435,7 +435,7 @@
 		"id": "domain-card-codex-5-manifest-wall",
 		"name": "Lever un mur",
 		"type": "Sort",
-		"text": "Faites un **jet d'Incantation (15)**. Une fois par repos, sur un succès, **dépensez un Espoir** pour créer un mur magique temporaire entre deux points à Longue portée. Il peut mesurer jusqu'à 50 pieds de haut et se former selon n'importe quel angle. Les créatures ou objets sur son tracé sont repoussés d'un côté de votre choix. Le mur reste dressé jusqu'à votre prochain repos ou jusqu'à ce que vous lanciez de nouveau Mur manifeste."
+		"text": "Faites un **jet d'Incantation (15)**. Une fois par repos, sur un succès, **dépensez un Espoir** pour créer un mur magique temporaire entre deux points à Longue portée. Il peut mesurer jusqu'à 15,2 m de haut et se former selon n'importe quel angle. Les créatures ou objets sur son tracé sont repoussés d'un côté de votre choix. Le mur reste dressé jusqu'à votre prochain repos ou jusqu'à ce que vous lanciez de nouveau Mur manifeste."
 	},
 	{
 		"id": "domain-card-codex-5-teleport",
@@ -447,7 +447,7 @@
 		"id": "domain-card-codex-6-banish",
 		"name": "Bannissement",
 		"type": "Sort",
-		"text": "Faites un **jet d'Incantation** contre une cible à Courte portée. Sur un succès, lancez un nombre de **d20** égal à votre trait d'incantation. La cible doit faire un jet de réaction dont la Difficulté est égale à votre meilleur résultat. Sur un succès, la cible doit cocher un Stress mais n'est pas bannie. Une fois par repos, sur un échec, elle est bannie de ce royaume.\n\nQuand les PJ font un jet avec la Peur, la Difficulté subit un malus de -1 et la cible fait un autre jet de réaction. Sur un succès, elle revient de son bannissement."
+		"text": "Faites un **jet d'Incantation** contre une cible à Courte portée. Sur un succès, lancez un nombre de **d20** égal à votre trait d'incantation. La cible doit faire un jet de réaction dont la Difficulté est égale à votre meilleur résultat. Sur un succès, la cible doit cocher un Stress mais n'est pas bannie. Une fois par repos, sur un échec, elle est bannie de ce royaume.\n\nQuand les PJ font un jet avec Peur, la Difficulté subit un malus de -1 et la cible fait un autre jet de réaction. Sur un succès, elle revient de son bannissement."
 	},
 	{
 		"id": "domain-card-codex-6-sigil-of-retribution",
@@ -477,7 +477,7 @@
 		"id": "domain-card-codex-8-safe-haven",
 		"name": "Refuge",
 		"type": "Sort",
-		"text": "Quand vous disposez de quelques minutes de calme pour vous concentrer, vous pouvez **dépenser 2 Espoirs** pour invoquer votre Refuge sûr, une vaste demeure interdimensionnelle où vous et vos alliés pouvez vous abriter. Une porte magique apparaît alors quelque part à Courte portée. Seules les créatures de votre choix peuvent y entrer. Une fois à l'intérieur, vous pouvez rendre l'entrée invisible. Vous et toute autre personne à l'intérieur pouvez toujours en sortir. Une fois que vous êtes parti, la porte doit être invoquée de nouveau.\n\nQuand vous faites un repos dans votre propre Refuge sûr, vous pouvez choisir une acte de pause supplémentaire."
+		"text": "Quand vous disposez de quelques minutes de calme pour vous concentrer, vous pouvez **dépenser 2 Espoirs** pour invoquer votre Refuge sûr, une vaste demeure interdimensionnelle où vous et vos alliés pouvez vous abriter. Une porte magique apparaît alors quelque part à Courte portée. Seules les créatures de votre choix peuvent y entrer. Une fois à l'intérieur, vous pouvez rendre l'entrée invisible. Vous et toute autre personne à l'intérieur pouvez toujours en sortir. Une fois que vous êtes parti, la porte doit être invoquée de nouveau.\n\nQuand vous faites un repos dans votre propre Refuge sûr, vous pouvez choisir un acte de pause supplémentaire."
 	},
 	{
 		"id": "domain-card-codex-9-book-of-ronin",
@@ -495,7 +495,7 @@
 		"id": "domain-card-codex-10-book-of-yarrow",
 		"name": "Livre de Yarrow",
 		"type": "Grimoire",
-		"text": "_Brouilleur de temps :_ Faites un **jet d'Incantation (18)**. Sur un succès, le temps s'arrête temporairement pour tous ceux qui se trouvent à Longue portée, sauf vous. Il reprend la prochaine fois que vous faites un jet d'action ciblant une autre créature.\n\n_Immunité magique :_ **Dépensez 5 Espoirs** pour devenir immunisé contre les dégâts magiques jusqu'à votre prochain repos."
+		"text": "_Brouilleur de temps :_ Faites un **jet d'Incantation (18)**. Sur un succès, le temps s'arrête temporairement pour tous ceux qui se trouvent à Longue portée, sauf vous. Il reprend la prochaine fois que vous effectuez un jet d'action ciblant une autre créature.\n\n_Immunité magique :_ **Dépensez 5 Espoirs** pour devenir immunisé contre les dégâts magiques jusqu'à votre prochain repos."
 	},
 	{
 		"id": "domain-card-codex-10-transcendent-union",
@@ -507,7 +507,7 @@
 		"id": "domain-card-grace-1-deft-deceiver",
 		"name": "Escroc habile",
 		"type": "Capacité",
-		"text": "**Dépensez un Espoir** pour obtenir l'avantage sur un jet visant à tromper quelqu'un ou à lui faire croire un mensonge que vous lui racontez."
+		"text": "**Dépensez un Espoir** pour obtenir un avantage sur un jet visant à tromper quelqu'un ou à lui faire croire un mensonge que vous lui racontez."
 	},
 	{
 		"id": "domain-card-grace-1-enrapture",
@@ -519,7 +519,7 @@
 		"id": "domain-card-grace-1-inspirational-words",
 		"name": "Paroles inspirantes",
 		"type": "Capacité",
-		"text": "Votre parole est empreinte de pouvoir. Après un long repos, placez sur cette carte un nombre de jetons égal à votre Présence. Quand vous parlez à un allié, vous pouvez dépenser un jeton de cette carte pour lui accorder l'un des avantages suivants :\n\n- Votre allié efface un Stress.\n- Votre allié efface un PB.\n- Votre allié gagne un Espoir.\n\nQuand vous faites un long repos, retirez tous les jetons non dépensés."
+		"text": "Votre parole est empreinte de pouvoir. Après un long repos, placez sur cette carte un nombre de jetons égal à votre Présence. Quand vous parlez à un allié, vous pouvez dépenser un jeton de cette carte pour lui accorder l'un des avantages suivants :\n\n- Votre allié efface un Stress.\n- Votre allié efface un PB.\n- Votre allié gagne un Espoir.\n\nQuand vous prenez un long repos, retirez tous les jetons non dépensés."
 	},
 	{
 		"id": "domain-card-grace-2-tell-no-lies",
@@ -561,7 +561,7 @@
 		"id": "domain-card-grace-5-thought-delver",
 		"name": "Plongée dans les pensées",
 		"type": "Sort",
-		"text": "Vous pouvez jeter un œil dans l'esprit des autres. **Dépensez un Espoir** pour lire les pensées vagues et superficielles d'une cible à Longue portée. Faites un **jet d'Incantation** contre la cible pour fouiller des pensées plus profondes et plus secrètes.\n\nSur un jet avec la Peur, la cible peut, à la discrétion du MJ, s'apercevoir que vous lisez ses pensées."
+		"text": "Vous pouvez jeter un œil dans l'esprit des autres. **Dépensez un Espoir** pour lire les pensées vagues et superficielles d'une cible à Longue portée. Faites un **jet d'Incantation** contre la cible pour fouiller des pensées plus profondes et plus secrètes.\n\nSur un jet avec Peur, la cible peut, à la discrétion du MJ, s'apercevoir que vous lisez ses pensées."
 	},
 	{
 		"id": "domain-card-grace-5-words-of-discord",
@@ -621,7 +621,7 @@
 		"id": "domain-card-grace-10-encore",
 		"name": "Encore",
 		"type": "Sort",
-		"text": "Quand un allié à Courte portée inflige des dégâts à un adversaire, vous pouvez faire un **jet d'Incantation** contre cette même cible. Sur un succès, vous infligez à la cible les mêmes dégâts que votre allié. Si votre jet d'Incantation réussit avec la Peur, placez cette carte dans votre caveau."
+		"text": "Quand un allié à Courte portée inflige des dégâts à un adversaire, vous pouvez faire un **jet d'Incantation** contre cette même cible. Sur un succès, vous infligez à la cible les mêmes dégâts que votre allié. Si votre jet d'Incantation réussit avec Peur, placez cette carte dans votre caveau."
 	},
 	{
 		"id": "domain-card-grace-10-notorious",
@@ -633,7 +633,7 @@
 		"id": "domain-card-midnight-1-pick-and-pull",
 		"name": "Crocheter et subtiliser",
 		"type": "Capacité",
-		"text": "Vous avez l'avantage aux jets d'action pour crocheter des serrures non magiques, désarmer des pièges non magiques ou dérober des objets à une cible (par la ruse ou par la force)."
+		"text": "Vous avez un avantage sur les jets d'action pour crocheter des serrures non magiques, désarmer des pièges non magiques ou dérober des objets à une cible (par la ruse ou par la force)."
 	},
 	{
 		"id": "domain-card-midnight-1-rain-of-blades",
@@ -645,7 +645,7 @@
 		"id": "domain-card-midnight-1-uncanny-disguise",
 		"name": "Habile déguisement",
 		"type": "Sort",
-		"text": "Quand vous disposez de quelques minutes pour vous préparer, vous pouvez **cocher un Stress** pour revêtir l'apparence de n'importe quel humanoïde que vous pouvez se représenter clairement. Déguisé, vous avez l'avantage aux jets de Présence pour échapper à l'examen.\n\nPlacez sur cette carte un nombre de jetons égal à votre trait d'incantation. Quand vous entreprenez une action sous déguisement, dépensez un jeton de cette carte. Une fois l'action qui dépense le dernier jeton résolue, le déguisement tombe."
+		"text": "Quand vous disposez de quelques minutes pour vous préparer, vous pouvez **cocher un Stress** pour revêtir l'apparence de n'importe quel humanoïde que vous pouvez se représenter clairement. Déguisé, vous avez un avantage sur les jets de Présence pour échapper à l'examen.\n\nPlacez sur cette carte un nombre de jetons égal à votre trait d'incantation. Quand vous entreprenez une action sous déguisement, dépensez un jeton de cette carte. Une fois l'action qui dépense le dernier jeton résolue, le déguisement tombe."
 	},
 	{
 		"id": "domain-card-midnight-2-midnight-spirit",
@@ -669,7 +669,7 @@
 		"id": "domain-card-midnight-3-veil-of-night",
 		"name": "Voile nocturne",
 		"type": "Sort",
-		"text": "Faites un **jet d'Incantation (13)**. Sur un succès, vous pouvez créer un rideau d'obscurité temporaire entre deux points à Longue portée. Vous seul pouvez voir à travers cette obscurité. Vous êtes considéré comme _Caché_ aux yeux des adversaires situés de l'autre côté du voile, et vous avez l'avantage aux attaques que vous faites à travers l'obscurité. Le voile demeure jusqu'à ce que vous lanciez un autre sort."
+		"text": "Faites un **jet d'Incantation (13)**. Sur un succès, vous pouvez créer un rideau d'obscurité temporaire entre deux points à Longue portée. Vous seul pouvez voir à travers cette obscurité. Vous êtes considéré comme _Caché_ aux yeux des adversaires situés de l'autre côté du voile, et vous avez un avantage sur les attaques que vous faites à travers l'obscurité. Le voile demeure jusqu'à ce que vous lanciez un autre sort."
 	},
 	{
 		"id": "domain-card-midnight-4-glyph-of-nightfall",
@@ -681,7 +681,7 @@
 		"id": "domain-card-midnight-4-stealth-expertise",
 		"name": "Expert en discrétion",
 		"type": "Capacité",
-		"text": "Quand vous faites un jet avec la Peur en tentant de traverser discrètement une zone dangereuse, vous pouvez **cocher un Stress** pour que le jet soit avec l'Espoir à la place.\n\nSi un allié à Courte portée tente lui aussi de passer inaperçu et fait un jet avec la Peur, vous pouvez **cocher un Stress** pour changer son résultat en jet avec l'Espoir."
+		"text": "Quand vous effectuez un jet avec Peur en tentant de traverser discrètement une zone dangereuse, vous pouvez **cocher un Stress** pour que le jet soit avec Espoir à la place.\n\nSi un allié à Courte portée tente lui aussi de passer inaperçu et fait un jet avec Peur, vous pouvez **cocher un Stress** pour changer son résultat en jet avec Espoir."
 	},
 	{
 		"id": "domain-card-midnight-5-hush",
@@ -705,7 +705,7 @@
 		"id": "domain-card-midnight-6-mass-disguise",
 		"name": "Déguisement de masse",
 		"type": "Sort",
-		"text": "Quand vous disposez de quelques minutes de silence pour vous concentrer, vous pouvez **cocher un Stress** pour changer l'apparence de toutes les créatures consentantes à Courte portée. Leurs nouvelles formes doivent avoir une structure corporelle et une taille semblables, et peuvent être celles de quelqu'un ou de quelque chose que vous avez déjà vu, ou entièrement inventées. Une créature déguisée a l'avantage aux jets de Présence pour échapper à l'examen.\n\nActivez un compte à rebours (8). Il décroît selon une conséquence choisie par le MJ. Quand il se déclenche, les déguisements tombent."
+		"text": "Quand vous disposez de quelques minutes de silence pour vous concentrer, vous pouvez **cocher un Stress** pour changer l'apparence de toutes les créatures consentantes à Courte portée. Leurs nouvelles formes doivent avoir une structure corporelle et une taille semblables, et peuvent être celles de quelqu'un ou de quelque chose que vous avez déjà vu, ou entièrement inventées. Une créature déguisée a un avantage sur les jets de Présence pour échapper à l'examen.\n\nActivez un compte à rebours (8). Il décroît selon une conséquence choisie par le MJ. Quand il se déclenche, les déguisements tombent."
 	},
 	{
 		"id": "domain-card-midnight-7-midnight-touched",
@@ -717,7 +717,7 @@
 		"id": "domain-card-midnight-7-vanishing-dodge",
 		"name": "Esquiver et disparaître",
 		"type": "Sort",
-		"text": "Quand une attaque faite contre vous qui infligerait des dégâts physiques échoue, vous pouvez **dépenser un Espoir** pour vous envelopper d'ombre, devenant _Caché_ et vous téléportant vers un point à Courte portée de l'attaquant. Vous restez _Caché_ jusqu'à la prochaine fois que vous faites un jet d'action."
+		"text": "Quand une attaque faite contre vous qui infligerait des dégâts physiques échoue, vous pouvez **dépenser un Espoir** pour vous envelopper d'ombre, devenant _Caché_ et vous téléportant vers un point à Courte portée de l'attaquant. Vous restez _Caché_ jusqu'à la prochaine fois que vous effectuez un jet d'action."
 	},
 	{
 		"id": "domain-card-midnight-8-shadowhunter",
@@ -747,7 +747,7 @@
 		"id": "domain-card-midnight-10-eclipse",
 		"name": "Éclipse",
 		"type": "Sort",
-		"text": "Faites un **jet d'Incantation (16)**. Une fois par long repos, sur un succès, plongez toute la zone à Longue portée dans une obscurité totale que seuls vous et vos alliés pouvez percer du regard. Les jets d'attaque ont un désavantage quand ils vous visent ou visent un allié dans cette ombre.\n\nDe plus, quand vous ou un allié réussissez avec l'Espoir contre un adversaire dans cette ombre, la cible doit cocher un Stress.\n\nCe sort dure jusqu'à ce que le MJ dépense une Peur pendant son tour pour mettre fin à cet effet ou que vous subissiez des dégâts Graves."
+		"text": "Faites un **jet d'Incantation (16)**. Une fois par long repos, sur un succès, plongez toute la zone à Longue portée dans une obscurité totale que seuls vous et vos alliés pouvez percer du regard. Les jets d'attaque ont un désavantage quand ils vous visent ou visent un allié dans cette ombre.\n\nDe plus, quand vous ou un allié réussissez avec Espoir contre un adversaire dans cette ombre, la cible doit cocher un Stress.\n\nCe sort dure jusqu'à ce que le MJ dépense une Peur pendant son tour pour mettre fin à cet effet ou que vous subissiez des dégâts Graves."
 	},
 	{
 		"id": "domain-card-midnight-10-specter-of-the-dark",
@@ -765,7 +765,7 @@
 		"id": "domain-card-sage-1-nature-s-tongue",
 		"name": "Langage de la nature",
 		"type": "Capacité",
-		"text": "Vous pouvez parler la langue du monde naturel. Quand vous voulez parler aux plantes et aux animaux qui vous entourent, faites un **jet d'Instinct (12)**. Sur un succès, ils vous donnent les informations qu'ils connaissent. Sur un jet avec la Peur, leur savoir peut être limité ou avoir un prix.\n\nDe plus, avant de faire un jet d'Incantation dans un environnement naturel, vous pouvez **dépenser un Espoir** pour gagner un bonus de +2 au jet."
+		"text": "Vous pouvez parler la langue du monde naturel. Quand vous voulez parler aux plantes et aux animaux qui vous entourent, faites un **jet d'Instinct (12)**. Sur un succès, ils vous donnent les informations qu'ils connaissent. Sur un jet avec Peur, leur savoir peut être limité ou avoir un prix.\n\nDe plus, avant de faire un jet d'Incantation dans un environnement naturel, vous pouvez **dépenser un Espoir** pour gagner un bonus de +2 au jet."
 	},
 	{
 		"id": "domain-card-sage-1-vicious-entangle",
@@ -837,7 +837,7 @@
 		"id": "domain-card-sage-7-sage-touched",
 		"name": "Béni par la Sagesse",
 		"type": "Capacité",
-		"text": "Quand 4 cartes de domaine ou plus de votre équipement actif proviennent du domaine Sagesse, vous gagnez les avantages suivants :\n\n- Tant que vous êtes dans un environnement naturel, vous gagnez un bonus de +2 à vos jets d'Incantation.\n- Une fois par repos, vous pouvez doubler votre Agilité ou votre Instinct quand vous faites un jet qui utilise ce trait. Vous devez faire ce choix avant de lancer les dés."
+		"text": "Quand 4 cartes de domaine ou plus de votre équipement actif proviennent du domaine Sagesse, vous gagnez les avantages suivants :\n\n- Tant que vous êtes dans un environnement naturel, vous gagnez un bonus de +2 à vos jets d'Incantation.\n- Une fois par repos, vous pouvez doubler votre Agilité ou votre Instinct quand vous effectuez un jet qui utilise ce trait. Vous devez faire ce choix avant de lancer les dés."
 	},
 	{
 		"id": "domain-card-sage-7-wild-surge",
@@ -861,7 +861,7 @@
 		"id": "domain-card-sage-9-fane-of-the-wilds",
 		"name": "Sanctuaire sauvage",
 		"type": "Capacité",
-		"text": "Après un long repos, placez sur cette carte un nombre de jetons égal au nombre de cartes du domaine Sagesse dans votre équipement actif et votre caveau.\n\nQuand vous allez faire un jet d'Incantation, vous pouvez dépenser autant de jetons que vous le souhaitez après le jet pour gagner un bonus de +1 par jeton dépensé.\n\nQuand vous réussissez de façon critique un jet d'Incantation pour un sort du domaine Sagesse, gagnez un jeton.\n\nQuand vous faites un long repos, retirez tous les jetons non dépensés."
+		"text": "Après un long repos, placez sur cette carte un nombre de jetons égal au nombre de cartes du domaine Sagesse dans votre équipement actif et votre caveau.\n\nQuand vous allez faire un jet d'Incantation, vous pouvez dépenser autant de jetons que vous le souhaitez après le jet pour gagner un bonus de +1 par jeton dépensé.\n\nQuand vous réussissez de façon critique un jet d'Incantation pour un sort du domaine Sagesse, gagnez un jeton.\n\nQuand vous prenez un long repos, retirez tous les jetons non dépensés."
 	},
 	{
 		"id": "domain-card-sage-9-plant-dominion",
@@ -903,7 +903,7 @@
 		"id": "domain-card-splendor-2-final-words",
 		"name": "Dernières paroles",
 		"type": "Sort",
-		"text": "Vous pouvez insuffler un instant de vie à un cadavre pour lui parler. Faites un **jet d'Incantation (13)**. Sur un succès avec l'Espoir, le cadavre répond à jusqu'à trois questions. Sur un succès avec la Peur, le cadavre répond à une question. Le cadavre répond sincèrement, mais ne peut pas transmettre d'informations qu'il ignorait de son vivant. Sur un échec, ou une fois que le cadavre a fini de répondre à vos questions, le corps tombe en poussière."
+		"text": "Vous pouvez insuffler un instant de vie à un cadavre pour lui parler. Faites un **jet d'Incantation (13)**. Sur un succès avec Espoir, le cadavre répond à jusqu'à trois questions. Sur un succès avec Peur, le cadavre répond à une question. Le cadavre répond sincèrement, mais ne peut pas transmettre d'informations qu'il ignorait de son vivant. Sur un échec, ou une fois que le cadavre a fini de répondre à vos questions, le corps tombe en poussière."
 	},
 	{
 		"id": "domain-card-splendor-2-healing-hands",
@@ -915,13 +915,13 @@
 		"id": "domain-card-splendor-3-second-wind",
 		"name": "Second souffle",
 		"type": "Capacité",
-		"text": "Une fois par repos, quand vous réussissez une attaque contre un adversaire, vous pouvez effacer 3 Stress ou un PB. Sur un succès avec l'Espoir, vous effacez aussi 3 Stress ou un PB à un allié à Courte portée de vous."
+		"text": "Une fois par repos, quand vous réussissez une attaque contre un adversaire, vous pouvez effacer 3 Stress ou un PB. Sur un succès avec Espoir, vous effacez aussi 3 Stress ou un PB à un allié à Courte portée de vous."
 	},
 	{
 		"id": "domain-card-splendor-3-voice-of-reason",
 		"name": "Voix de la raison",
 		"type": "Capacité",
-		"text": "Vous parlez avec une puissance et une autorité inégalées. Vous avez l'avantage aux jets d'action pour désamorcer des situations violentes ou convaincre quelqu'un de suivre votre exemple.\n\nDe plus, vous vous transcendez dans les moments d'épreuve. Quand tous vos emplacements de Stress sont cochés, vous gagnez un bonus de +1 à votre Compétence pour les jets de dégâts."
+		"text": "Vous parlez avec une puissance et une autorité inégalées. Vous avez un avantage sur les jets d'action pour désamorcer des situations violentes ou convaincre quelqu'un de suivre votre exemple.\n\nDe plus, vous vous transcendez dans les moments d'épreuve. Quand tous vos emplacements de Stress sont cochés, vous gagnez un bonus de +1 à votre Compétence pour les jets de dégâts."
 	},
 	{
 		"id": "domain-card-splendor-4-divination",
@@ -933,7 +933,7 @@
 		"id": "domain-card-splendor-4-life-ward",
 		"name": "Protection vitale",
 		"type": "Sort",
-		"text": "**Dépensez 3 Espoirs** et choisissez un allié à Courte portée. Il est marqué d'un sceau protecteur lumineux. Quand cet allié doit faire une acte de mort, il efface un PB à la place.\n\nCet effet prend fin quand il sauve la cible d'une acte de mort, que vous lancez Sceau de vie sur une autre cible ou que vous faites un long repos."
+		"text": "**Dépensez 3 Espoirs** et choisissez un allié à Courte portée. Il est marqué d'un sceau protecteur lumineux. Quand cet allié doit faire un acte de mort, il efface un PB à la place.\n\nCet effet prend fin quand il sauve la cible d'un acte de mort, que vous lancez Sceau de vie sur une autre cible ou que vous prenez un long repos."
 	},
 	{
 		"id": "domain-card-splendor-5-shape-material",
@@ -951,7 +951,7 @@
 		"id": "domain-card-splendor-6-restoration",
 		"name": "Restauration",
 		"type": "Sort",
-		"text": "Après un long repos, placez sur cette carte un nombre de jetons égal à votre trait d'incantation. Touchez une créature et dépensez autant de jetons que vous le souhaitez pour effacer 2 PB ou 2 Stress par jeton dépensé.\n\nVous pouvez aussi dépenser un jeton de cette carte en touchant une créature pour lever l'état _Vulnérable_ ou soigner un mal physique ou magique (le MJ peut exiger des jetons supplémentaires selon la gravité du mal).\n\nQuand vous faites un long repos, retirez tous les jetons non dépensés."
+		"text": "Après un long repos, placez sur cette carte un nombre de jetons égal à votre trait d'incantation. Touchez une créature et dépensez autant de jetons que vous le souhaitez pour effacer 2 PB ou 2 Stress par jeton dépensé.\n\nVous pouvez aussi dépenser un jeton de cette carte en touchant une créature pour lever l'état _Vulnérable_ ou soigner un mal physique ou magique (le MJ peut exiger des jetons supplémentaires selon la gravité du mal).\n\nQuand vous prenez un long repos, retirez tous les jetons non dépensés."
 	},
 	{
 		"id": "domain-card-splendor-6-zone-of-protection",
@@ -1017,7 +1017,7 @@
 		"id": "domain-card-valor-1-forceful-push",
 		"name": "Puissante poussée",
 		"type": "Capacité",
-		"text": "Faites une attaque avec votre arme principale contre une cible en Mêlée. Sur un succès, vous infligez des dégâts et la repoussez à Courte portée. Sur un succès avec l'Espoir, ajoutez **1d6** à votre jet de dégâts.\n\nDe plus, vous pouvez **dépenser un Espoir** pour la rendre temporairement _Vulnérable_."
+		"text": "Effectuez une attaque avec votre arme principale contre une cible en Mêlée. Sur un succès, vous infligez des dégâts et la repoussez à Courte portée. Sur un succès avec Espoir, ajoutez **1d6** à votre jet de dégâts.\n\nDe plus, vous pouvez **dépenser un Espoir** pour la rendre temporairement _Vulnérable_."
 	},
 	{
 		"id": "domain-card-valor-1-i-am-your-shield",
@@ -1035,7 +1035,7 @@
 		"id": "domain-card-valor-2-bold-presence",
 		"name": "Présence audacieuse",
 		"type": "Capacité",
-		"text": "Quand vous faites un jet de Présence, vous pouvez **dépenser un Espoir** pour ajouter votre Force au jet.\n\nDe plus, une fois par repos, quand vous devriez subir un état, vous pouvez décrire comment votre présence audacieuse vous aide dans la situation et éviter de subir cet état."
+		"text": "Quand vous effectuez un jet de Présence, vous pouvez **dépenser un Espoir** pour ajouter votre Force au jet.\n\nDe plus, une fois par repos, quand vous devriez subir un état, vous pouvez décrire comment votre présence audacieuse vous aide dans la situation et éviter de subir cet état."
 	},
 	{
 		"id": "domain-card-valor-3-critical-inspiration",
@@ -1113,7 +1113,7 @@
 		"id": "domain-card-valor-9-hold-the-line",
 		"name": "Tenir la position",
 		"type": "Capacité",
-		"text": "Décrivez la posture défensive que vous adoptez et **dépensez un Espoir**. Si un adversaire s'approche à Très Courte portée, il est attiré en Mêlée et _Bloqué_.\n\nCet état dure jusqu'à ce que vous vous déplaciez ou ratiez un jet avec la Peur, ou que le MJ dépense 2 Peurs pendant son tour pour y mettre fin."
+		"text": "Décrivez la posture défensive que vous adoptez et **dépensez un Espoir**. Si un adversaire s'approche à Très Courte portée, il est attiré en Mêlée et _Bloqué_.\n\nCet état dure jusqu'à ce que vous vous déplaciez ou ratiez un jet avec Peur, ou que le MJ dépense 2 Peurs pendant son tour pour y mettre fin."
 	},
 	{
 		"id": "domain-card-valor-9-lead-by-example",
@@ -1125,7 +1125,7 @@
 		"id": "domain-card-valor-10-unbreakable",
 		"name": "Indestructible",
 		"type": "Capacité",
-		"text": "Quand vous cochez votre dernier PB, au lieu de faire une acte de mort, vous pouvez lancer **1d6** et effacer un nombre de PB égal au résultat. Placez ensuite cette carte dans votre caveau."
+		"text": "Quand vous cochez votre dernier PB, au lieu de faire un acte de mort, vous pouvez lancer **1d6** et effacer un nombre de PB égal au résultat. Placez ensuite cette carte dans votre caveau."
 	},
 	{
 		"id": "domain-card-valor-10-unyielding-armor",
